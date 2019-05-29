@@ -1,28 +1,29 @@
 # Application Development
 ## Front-End Items
 
-* [Angular](angular)
-* React
-* React Native
-* RxJS
-* JQuery
-* JavaScript
-* Lodash
-* Gulp
-* Webpack
-* Resources
+* [Angular](Angular)
+* [React](React)
+* [React Native](React Native)
+* [RxJS](RxJs)
+* [JQuery](JQuery)
+* [JavaScript](JavaScript)
+* [Lodash](Lodash)
+* [Gulp](Gulp)
+* [Webpack](Webpack)
+* [Resources](Resources)
 
 ## Back-End Items
 
-* Spring Boot
-* Spring Cloud
-* Spring Security
-* Java
-* Python
-* NodeJS
-* NestJS
-* Express
-* GraphQL
+* [Spring Boot](Spring Boot)
+* [Spring Cloud](Spring Cloud)
+* [Spring Security](Spring Security)
+* [Java](Java)
+* [Python](Python)
+* [NodeJS](NodeJS)
+* [NestJS](NestJS)
+* [Express](Express)
+* [GraphQL](GraphQL)
+
 * Micro Services and API
 * OpenSSL
 
