@@ -14,9 +14,9 @@
 
 ## Back-End Items
 
-* [Spring Boot](Spring Boot)
-* [Spring Cloud](Spring Cloud)
-* [Spring Security](Spring Security)
+* [Spring Boot](Spring-Boot)
+* [Spring Cloud](Spring-Cloud)
+* [Spring Security](Spring-Security)
 * [Java](Java)
 * [Python](Python)
 * [NodeJS](NodeJS)
