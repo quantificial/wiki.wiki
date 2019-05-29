@@ -4,7 +4,7 @@
 * [Angular](Angular)
 * [React](React)
 * [React Native](React-Native)
-* [RxJS](RxJs)
+* [RxJS](RxJS)
 * [JQuery](JQuery)
 * [JavaScript](JavaScript)
 * [Lodash](Lodash)
