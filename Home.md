@@ -3,7 +3,7 @@
 
 * [Angular](Angular)
 * [React](React)
-* [React Native](React Native)
+* [React Native](React-Native)
 * [RxJS](RxJs)
 * [JQuery](JQuery)
 * [JavaScript](JavaScript)
