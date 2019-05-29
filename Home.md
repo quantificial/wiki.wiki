@@ -1,7 +1,7 @@
 # Application Development
 ## Front-End Items
 
-* Angular
+* [Angular](angular)
 * React
 * React Native
 * RxJS
