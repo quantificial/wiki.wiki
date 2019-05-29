@@ -1,39 +1,43 @@
-Application Development
-Front-End Items
+# Application Development
+## Front-End Items
 
-Angular
-React
-React Native
-RxJS
-JQuery
-JavaScript
-Lodash
-Gulp
-Webpack
-Resources
-Back-End Items
+* Angular
+* React
+* React Native
+* RxJS
+* JQuery
+* JavaScript
+* Lodash
+* Gulp
+* Webpack
+* Resources
 
-Spring Boot
-Spring Cloud
-Spring Security
-Java
-Python
-NodeJS
-NestJS
-Express
-GraphQL
-Micro Services and API
-OpenSSL
-Database
+## Back-End Items
 
-MongoDB
-Redis
-Big Data EcoSystem
+* Spring Boot
+* Spring Cloud
+* Spring Security
+* Java
+* Python
+* NodeJS
+* NestJS
+* Express
+* GraphQL
+* Micro Services and API
+* OpenSSL
 
-Spark
-Hadoop
-Kafka
-Cassandra
+## Database
+
+* MongoDB
+* Redis
+
+## Big Data EcoSystem
+
+* Spark
+* Hadoop
+* Kafka
+* Cassandra
+
 Others
 
 Stress and Performance Testing
