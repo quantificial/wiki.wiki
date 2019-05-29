@@ -38,7 +38,7 @@
 * Kafka
 * Cassandra
 
-Others
+## Others
 
 Stress and Performance Testing
 Online IDE
@@ -52,23 +52,26 @@ Functional Programming
 Git
 Virtualization
 System Infrastructure
-Containers as a service (CaaS)
+
+## Containers as a service (CaaS)
 
 Docker
 Kubernetes
 Nginx
-Games Development
+
+## Games Development
 …
 
-Operation System
+## Operation System
 …
 
-Artificial Intelligence & Machine Learning
-PyTorch
-Deep Learning
-Resources
-Data Science & BIg Data
-Resources
+## Artificial Intelligence & Machine Learning
+* PyTorch
+* Deep Learning
+* Resources
+* Data Science & BIg Data
+
+## Resources
 
 mainland resources
 
@@ -78,11 +81,11 @@ big data learning path
 
 http://lxw1234.com/archives/2016/11/779.htm
 
-Investment
+## Investment
 …..
 
-External Links
-Resources
+## External Links
+### Resources
 
 Quantificial Blog
 
