@@ -40,24 +40,24 @@
 
 ## Others
 
-Stress and Performance Testing
-Online IDE
-Code Quality
-Development Environments
-Build Tools
-Coding Standard
-CI CD Pipeline
-Unit and Integration Testing
-Functional Programming
-Git
-Virtualization
-System Infrastructure
+* Stress and Performance Testing
+* Online IDE
+* Code Quality
+* Development Environments
+* Build Tools
+* Coding Standard
+* CI CD Pipeline
+* Unit and Integration Testing
+* Functional Programming
+* Git
+* Virtualization
+* System Infrastructure
 
 ## Containers as a service (CaaS)
 
-Docker
-Kubernetes
-Nginx
+* Docker
+* Kubernetes
+* Nginx
 
 ## Games Development
 …
