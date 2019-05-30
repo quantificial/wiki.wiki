@@ -48,3 +48,51 @@ https://dotblogs.com.tw/swater111/2017/01/16/183653
 Docker Introduction
 
 https://philipzheng.gitbooks.io/docker_practice/content/data_management/volume.html
+
+Docker學習筆記
+
+https://peihsinsu.gitbooks.io/docker-note-book/docker-save-image.html
+
+Get Docker for Windows
+
+https://store.docker.com/editions/community/docker-ce-desktop-windows
+
+Introduction and Tutorials
+
+https://github.com/twtrubiks/docker-tutorial
+
+Docker Command
+
+http://www.runoob.com/docker/docker-exec-command.html
+
+Docker Jenkins example
+
+https://oomusou.io/docker/jenkins/
+
+Install Java 8
+
+https://www.atlassian.com/blog/software-teams/deploy-java-apps-with-docker-awesome
+
+Install Docker in Linux (Bash Command Line History) for Redhat 7.5
+
+```
+  348  yum install docker
+  349  docker
+  350  sudo yum-config-manager --add-repo https://download.docker.com/linux/centos/docker-ce.repo
+  351  yum install docker-ce
+  352  yum install docker
+  353  sudo yum remove docker docker-common docker-selinux docker-engine-selinux docker-engine docker-ce
+  355  sudo yum-config-manager --add-repo https://download.docker.com/linux/centos/docker-ce.repo
+  356  sudo yum install docker-ce
+  359  sudo yum -y install docker-ce
+  360  sudo yum erase docker-engine-selinux
+  361  yum install -y --setopt=obsoletes=0   docker-ce-18.03.1.ce-1.el7.centos   docker-ce-selinux-18.03.1.ce-1.el7.centos
+  362  yum install docker-ce-selinux-17.03.1.ce-1.el7.centos
+  363  yum install docker-ce-selinux-18.03.1.ce-1.el7.centos
+  364   yum install -y --setopt=obsoletes=0   docker-ce-17.03.1.ce-1.el7.centos   docker-ce-selinux-17.03.1.ce-1.el7.centos
+  365  docker
+  367  docker run hello-world
+  368  service docker start
+  369  docker run hello-world
+  371  docker run hello-world
+```
