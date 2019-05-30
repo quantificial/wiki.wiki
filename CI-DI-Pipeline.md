@@ -35,6 +35,40 @@
       * remote directory
       * exec command (for deployment)
 
+Execute command example (from eSmart Project) for deploying the application to websphere.
+
+```
+cd /usr/IBM/WebSphere/AppServer/profiles/AppSrv01/xxx_target/
+ls -al
+rm -rf build
+mkdir build
+
+tar -xvf xxx.tar -C build
+
+cd build
+ls -al
+
+/usr/IBM/WebSphere/AppServer/bin/stopServer.sh server1 -user xxx -password xxx
+
+rm -rf /usr/IBM/WebSphere/AppServer/profiles/AppSrv01/installedApps/xxxNode01Cell/xxx_war.ear/xxx.war/WEB-INF
+rm -rf /usr/IBM/WebSphere/AppServer/profiles/AppSrv01/installedApps/xxxNode01Cell/xxx_war.ear/xxx.war/common
+rm -rf /usr/IBM/WebSphere/AppServer/profiles/AppSrv01/installedApps/xxxNode01Cell/xxx_war.ear/xxx.war/error
+rm -rf /usr/IBM/WebSphere/AppServer/profiles/AppSrv01/installedApps/xxxNode01Cell/xxx_war.ear/xxx.war/menu
+rm -rf /usr/IBM/WebSphere/AppServer/profiles/AppSrv01/installedApps/xxxNode01Cell/xxx_war.ear/xxx.war/resources
+rm -rf /usr/IBM/WebSphere/AppServer/profiles/AppSrv01/installedApps/xxxNode01Cell/xxx_war.ear/xxx.war/index.jsp
+
+cd /usr/IBM/WebSphere/AppServer/profiles/AppSrv01/xxx_target/build
+
+cp -r WEB-INF /usr/IBM/WebSphere/AppServer/profiles/AppSrv01/installedApps/xxxNode01Cell/xxx_war.ear/xxx.war/
+cp -r common /usr/IBM/WebSphere/AppServer/profiles/AppSrv01/installedApps/xxxNode01Cell/xxx_war.ear/xxx.war/
+cp -r error /usr/IBM/WebSphere/AppServer/profiles/AppSrv01/installedApps/xxxNode01Cell/xxx_war.ear/xxx.war/
+cp -r menu /usr/IBM/WebSphere/AppServer/profiles/AppSrv01/installedApps/xxxNode01Cell/xxx_war.ear/xxx.war/
+cp -r resources /usr/IBM/WebSphere/AppServer/profiles/AppSrv01/installedApps/xxxNode01Cell/xxx_war.ear/xxx.war/
+cp -r index.jsp /usr/IBM/WebSphere/AppServer/profiles/AppSrv01/installedApps/xxxNode01Cell/xxx_war.ear/xxx.war
+
+/usr/IBM/WebSphere/AppServer/bin/startServer.sh server1
+
+```
 
 ## Resources
 
