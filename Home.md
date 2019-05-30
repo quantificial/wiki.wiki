@@ -29,6 +29,8 @@
 * [Micro Services and API](Micro-Services-And-API)
 * [OpenSSL](OpenSSL)
 * [OpenCV](OpenCV)
+* [MQ](MQ)
+* [Clustering)[Clustering)
 
 
 ## Database & Servers
