@@ -18,6 +18,7 @@
 * [Spring Boot](Spring-Boot)
 * [Spring Cloud](Spring-Cloud)
 * [Spring Security](Spring-Security)
+* [Spring JPA](Spring-JPA)
 * [Java](Java)
 * [Vaadin](Vaadin)
 * [Python](Python)
