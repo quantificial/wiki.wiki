@@ -50,6 +50,7 @@
 * [Code Quality](Code-Quality)
 * [Development Environments](Development-Environments)
 * [Build Tools](Build-Tools)
+* [Maven](Maven)
 * [Coding Standard](Coding-Standard)
 * [CI CD Pipeline](CI-CD-Pipeline)
 * [Unit and Integration Testing](Unit-and-Integration-Testing)
