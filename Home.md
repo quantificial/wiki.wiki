@@ -28,6 +28,7 @@
 * [GraphQL](GraphQL)
 * [Micro Services and API](Micro-Services-And-API)
 * [OpenSSL](OpenSSL)
+* [OpenCV](OpenCV)
 
 
 ## Database & Servers
