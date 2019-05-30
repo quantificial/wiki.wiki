@@ -74,7 +74,9 @@
 
 * [Docker](Docker)
 * [Kubernetes](Kubernetes)
+* [OpenShift](OpenShift)
 * [Nginx](Nginx)
+
 
 ## Games Development
 …
