@@ -54,7 +54,7 @@
 
 ## Others
 
-* [Stress and Performance Testing](Stree-and-Performance-Testing)
+* [Stress and Performance Testing](Stress-and-Performance-Testing)
 * [Online IDE](Online-IDE)
 * [Code Quality](Code-Quality)
 * [Development Environments](Development-Environments)
