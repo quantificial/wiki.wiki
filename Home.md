@@ -70,9 +70,9 @@
 * [PyTorch](PyTorch)
 * [Deep Learning](Deep-Learning)
 * [AI Resources](AI-Resources)
-* [Data Science and Big Data](Data-Science-and-Big-Data)
 
-## Resources
+## Data Science and Big Data
+### Resources
 
 mainland resources
 
