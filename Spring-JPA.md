@@ -1,0 +1,31 @@
+## Resources
+
+Hibernate large records set handling
+
+https://dzone.com/articles/bulk-fetching-hibernate
+
+JPA large records set handling
+
+https://stackoverflow.com/questions/5067619/jpa-what-is-the-proper-pattern-for-iterating-over-large-result-sets
+
+JPA / Spring Data - apply JPA specification
+
+https://spring.io/blog/2011/04/26/advanced-spring-data-jpa-specifications-and-querydsl/
+
+JPA Criteria
+
+https://jverhoelen.github.io/spring-data-queries-jpa-criteria-api/
+
+https://spring.io/blog/2011/04/26/advanced-spring-data-jpa-specifications-and-querydsl/
+
+http://www.waitingforcode.com/spring-data-jpa/repositories-with-criteria-queries-in-spring-data/read
+
+Compound Key
+
+http://www.thejavageek.com/2014/05/01/jpa-embeddedid-example/
+
+https://stackoverflow.com/questions/35708682/composite-primary-key-usage-in-rest-spring-boot
+
+Join Tables
+
+https://gigsterous.github.io/engineering/2016/09/25/spring-boot-2.html
