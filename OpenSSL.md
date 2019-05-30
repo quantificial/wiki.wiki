@@ -1,0 +1,105 @@
+
+## X.509 Public and Private Key - Generate the keys
+
+`openssl req -x509 -nodes -sha256 -days 365 -newkey rsa:2048 -keyout private.key -out private.crt`
+
+https://stackoverflow.com/questions/16480846/x-509-private-public-key
+
+https://community.microfocus.com/microfocus/corba/visibroker_-_world_class_middleware/w/knowledge_base/14104/how-to-generate-x509-certificates-used-in-the-bank-ssl-example
+
+http://users.skynet.be/pascalbotte/art/server-cert.htm
+
+openssl genrsa -out private.key 1024
+openssl req -new -x509 -key private.key -out publickey.cer -days 365
+openssl pkcs12 -export -out public_privatekey.pfx -inkey private.key -in publickey.cer
+
+Generate CSR for CA to Sign
+
+```
+openssl req -new -newkey rsa:2048 -nodes -keyout server.key -out server.csr
+
+openssl req -x509 -new -newkey rsa:2048 -nodes -keyout server.key -out server.csr -days 365
+```
+
+Self Sign the key
+
+```
+openssl x509 -req -days 365 -in server.csr -extfile v3.ext -CA ca_crt.pem -CAkey ca.key -CAcreateserial -out server.crt
+```
+
+v3.ext
+
+```
+authorityKeyIdentifier=keyid,issuer
+basicConstraints=CA:FALSE
+keyUsage = digitalSignature, nonRepudiation, keyEncipherment, dataEncipherment
+```
+
+## Quick generate self signed Key and Certificate
+
+openssl req -newkey rsa:2048 -nodes -keyout key.pem -x509 -days 365 -out certificate.pem
+
+openssl x509 -text -noout -in certificate.pem
+
+https://www.ibm.com/support/knowledgecenter/en/SSWHYP_4.0.0/com.ibm.apimgmt.cmc.doc/task_apionprem_gernerate_self_signed_openSSL.html
+
+## Verify and Convert the Key Format
+
+View PEM
+
+```
+openssl x509 -in cert.pem -text -noout
+openssl x509 -in cert.cer -text -noout
+openssl x509 -in cert.crt -text -noout
+```
+
+View DER
+
+```
+openssl x509 -in certificate.der -inform der -text -noout
+```
+
+PEM to DER
+
+```
+openssl x509 -in cert.crt -outform der -out cert.der
+```
+
+DER to PEM
+
+```
+openssl x509 -in cert.crt -inform der -outform pem -out cert.pem
+```
+
+* Generate Key for SSH Access
+  * existing key in ~/.ssh/id_*
+* it could be re-used
+  * backup old ssh keys
+
+cp id_rsa* to some backup folders
+
+## generate the key
+
+```
+ssh-keygen -t rsa -C "your_email@example.com"
+```
+
+and then copy to the required login server and added to the ~/.ssh/authorized_keys
+
+```
+scp -p your_pub_key.pub user@host:
+ssh user@host
+host$ cat id_dsa.pub>> ~/.ssh/authorized_keys
+```
+
+or using
+
+```
+cat ~/.ssh/id_rsa.pub | ssh user@hostname 'cat>> .ssh/authorized_keys'
+```
+
+or using
+
+```
+ssh-copy-id user@hostname
+```
