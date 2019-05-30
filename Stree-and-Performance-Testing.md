@@ -1,2 +1,48 @@
 ## Resources
 https://www.sitespeed.io/
+
+## Apache JMeter
+
+Web Application Performance Testing Tools
+
+* use new template - recording the step
+* setup the cert in firefox and also set the proxy to use JMeter proxy
+* start the recording and JMeter will be able to log down the request
+
+CRSF Handling (for eSmart Phase1B)
+
+* User Defined Variables
+  * add crsfToken
+  * add the hostname
+* Cookie Manager
+  * add the XSRF-TOKEN and set a dummy value
+* Regular Expression Extractor
+  * setup to extract the cookie value for the XSRF-TOKEN
+    * name: Regular Expression Extractor
+    * created variable: csrfToken
+    * Field to Check: Response Header
+
+```
+Regular Expression:
+Set-Cookie: XSRF-TOKEN=(.+?); Path=/; Secure
+Template: $1$
+```
+
+BeanShell PreProcessorCSRFToken
+```
+name: BeanShell PreProcessorCSRFToken
+```
+
+```
+import org.apache.jmeter.protocol.http.control.Header;
+
+sampler.getHeaderManager().removeHeaderNamed("X-XSRF-TOKEN");
+newValue=vars.get("csrfToken");
+sampler.getHeaderManager().add(new Header("X-XSRF-TOKEN",newValue));
+```
+
+Need to download and add plugin manager
+
+* add the jp@gc plugin
+
+
