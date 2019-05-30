@@ -67,10 +67,10 @@
 …
 
 ## Artificial Intelligence & Machine Learning
-* PyTorch
-* Deep Learning
-* Resources
-* Data Science & BIg Data
+* [PyTorch](PyTorch)
+* [Deep Learning](Deep-Learning)
+* [Resources](Resources)
+* [Data Science and Big Data](Data-Science-and-Big-Data)
 
 ## Resources
 
