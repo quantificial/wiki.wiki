@@ -52,9 +52,9 @@
 * [Functional Programming](Functional-Programming)
 * [Git](Git)
 * [Virtualization](Virtualization)
-* [System Infrastructure](System-Infrastructure)
 
-## Containers as a service (CaaS)
+## System Infrastructure
+### Containers as a service (CaaS)
 
 * [Docker](Docker)
 * [Kubernetes](Kubernetes)
