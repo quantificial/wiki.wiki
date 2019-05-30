@@ -1,5 +1,52 @@
 ## Quick Start
-Callback, Promise and Observable
+
+### Basic Command
+```
+$ npm install express --save
+$ npm install body-parser --save
+$ npm install cookie-parser --save
+$ npm install multer --save
+```
+
+How simple Node.js is ?
+
+```
+var express = require('express');
+var app = express();
+var fs = require("fs");
+
+app.get('/listUsers', function (req, res) {
+   fs.readFile( __dirname + "/" + "users.json", 'utf8', function (err, data) {
+       console.log( data );
+       res.end( data );
+   });
+})
+
+var server = app.listen(8081, function () {
+
+  var host = server.address().address
+  var port = server.address().port
+
+  console.log("Example app listening at http://%s:%s", host, port)
+
+})
+```
+
+Version Checking
+
+```
+node -v
+npm -version
+```
+
+nvm (node version manager) is a CLI to install different version of NodeJS
+
+npm (node package manager) is a CLI for managing the node modues
+
+
+
+
+### Callback, Promise and Observable
 
 * callback - callbacks youtell the executing function what to do when the asynchronous task completes
 * promise - with promises the executing function returns a special object to you (the promise) and then you tell the promise what to do when the asynchronous task completes
@@ -123,3 +170,12 @@ https://github.com/quantificial/demo-node-simple
 Express Boilerplate
 
 https://github.com/w3tecch/express-typescript-boilerplate
+
+Simple Restful Web Services
+
+https://www.tutorialspoint.com/nodejs/nodejs_restful_api.htm
+
+Securing Nodejs restful api
+
+https://medium.freecodecamp.org/securing-node-js-restful-apis-with-json-web-tokens-9f811a92bb52
+
