@@ -45,13 +45,15 @@ make sure the following zip files exists and extract the zip files.
 
 install the installation manager from the file agent.installer.win32_x86_64.1.8.5
 
-need to add the unzipped files above to the repository in the installation manager
+in the installation manager, it's required to add the unzipped files above to the repository, for the java part1, part2 and part3, they should be grouped and unzipped into one folder
 
 and then install the WebSphere and also the Customization Toolbox
 
 once, the WebSphere application server have been installed, it is required to create the profile.
 
-if the cell is selected to created, Dmgr and AppSrv01 server profiles will be created.
+Use WebSphere Customization Toolbox to create the profile
+
+if cell is selected to created, Dmgr and AppSrv01 server profiles will be created.
 
 normally, the node agent and the cell/server will be added as services to start.
 
