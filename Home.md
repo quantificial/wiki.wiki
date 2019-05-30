@@ -49,7 +49,7 @@
 * [Development Environments](Development-Environments)
 * [Build Tools](Build-Tools)
 * [Coding Standard](Coding-Standard)
-* [CI CD Pipeline](CI-DI-Pipeline)
+* [CI CD Pipeline](CI-CD-Pipeline)
 * [Unit and Integration Testing](Unit-and-Integration-Testing)
 * [Functional Programming](Functional-Programming)
 * [Git](Git)
