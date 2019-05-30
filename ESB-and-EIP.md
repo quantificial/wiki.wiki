@@ -18,21 +18,37 @@ https://www.toptal.com/apache/apache-camel-tutorial
 
 https://cleverbuilder.com/articles/camel-tutorial/
 
-https://dzone.com/articles/exploring-apache-camel-core-2 [ file processing ]
+file processing
 
-https://stackoverflow.com/questions/10656541/apache-camel-integration-with-spring-batch [ trigger spring-batch ]
+https://dzone.com/articles/exploring-apache-camel-core-2 
 
-https://dzone.com/articles/how-to-integrate-spring-boot-and-apache-camel [ integrated with spring boot simple example with using ProducerTemplate ]
+trigger spring-batch
 
-http://www.sixtree.com.au/articles/2016/microservices-springboot-camel-docker/ [ microservice with camel ]
+https://stackoverflow.com/questions/10656541/apache-camel-integration-with-spring-batch 
 
-https://stackoverflow.com/questions/23298249/send-email-to-myself-using-smtp-and-apache-camel [ simple mail ]
+integrated with spring boot simple example with using ProducerTemplate
 
-https://dzone.com/articles/camel-working-email [ email with attachment ]
+https://dzone.com/articles/how-to-integrate-spring-boot-and-apache-camel 
 
-https://stackoverflow.com/questions/12008472/get-and-format-yesterdays-date-in-camels-expression-language [ use camel expression by applying bean]
+microservice with camel
 
-https://cleverbuilder.com/articles/bean-return-value/ [ use value from bean ]
+http://www.sixtree.com.au/articles/2016/microservices-springboot-camel-docker/ 
+
+simple mail
+
+https://stackoverflow.com/questions/23298249/send-email-to-myself-using-smtp-and-apache-camel 
+
+email with attachment
+
+https://dzone.com/articles/camel-working-email 
+
+use camel expression by applying bean
+
+https://stackoverflow.com/questions/12008472/get-and-format-yesterdays-date-in-camels-expression-language 
+
+use value from bean
+
+https://cleverbuilder.com/articles/bean-return-value/ 
 
 Spring Integration
 
@@ -52,24 +68,43 @@ List Services: http://localhost:8040/services
 
 https Endpoint Port: https://localhost:9001/services/SystemServices?wsdl
 
-Simple Tutorial: http://download-mirror1.talend.com/esb/user-guide-download/V621/TalendOpenStudio_ESB_GettingStarted_6.2.1_EN.pdf
+Simple Tutorial
 
-Karaf Command Prompt Login: https://community.talend.com/t5/Installing-and-Upgrading/Unable-to-login-to-Runtime-ESBse-v7-0-1-using-karaf-client/td-p/117792
+http://download-mirror1.talend.com/esb/user-guide-download/V621/TalendOpenStudio_ESB_GettingStarted_6.2.1_EN.pdf
 
-Build Job for Rest: https://help.talend.com/reader/PVed0_uMunPl8l_z0jaibw/ExuA1d66Ol9sbivXfV5aVQ
+Karaf Command Prompt Login 
 
-Build Simple Rest: https://help.talend.com/reader/akzLCJX2jurKtvXycoNGyQ/t0Dmfkg4yVYRj19mBr5n1Q
+https://community.talend.com/t5/Installing-and-Upgrading/Unable-to-login-to-Runtime-ESBse-v7-0-1-using-karaf-client/td-p/117792
 
-Default Talend Rest Service Port: http://localhost:8090/user/2/
+Build Job for Rest
 
-Deploy Reset Service: https://help.talend.com/reader/akzLCJX2jurKtvXycoNGyQ/Ij~7tBlW8im63rAGnGHT3A
+https://help.talend.com/reader/PVed0_uMunPl8l_z0jaibw/ExuA1d66Ol9sbivXfV5aVQ
 
-Talend Restful Service: https://talendtricks.com/2016/02/01/talend-esb-restful-service/
+Build Simple Rest
 
-Change Context Value in OSGi: https://community.talend.com/t5/Design-and-Development/how-to-change-context-values-of-a-deployed-job-as-osgi/m-p/67026
+https://help.talend.com/reader/akzLCJX2jurKtvXycoNGyQ/t0Dmfkg4yVYRj19mBr5n1Q
 
-Create another ESB container: https://help.talend.com/reader/akzLCJX2jurKtvXycoNGyQ/zOczPWm3KuUqQw78e5doMw
+Default Talend Rest Service Port
+
+http://localhost:8090/user/2/
+
+Deploy Reset Service
+
+https://help.talend.com/reader/akzLCJX2jurKtvXycoNGyQ/Ij~7tBlW8im63rAGnGHT3A
+
+Talend Restful Service
+
+https://talendtricks.com/2016/02/01/talend-esb-restful-service/
+
+Change Context Value in OSGi
+
+https://community.talend.com/t5/Design-and-Development/how-to-change-context-values-of-a-deployed-job-as-osgi/m-p/67026
+
+Create another ESB container
+
+https://help.talend.com/reader/akzLCJX2jurKtvXycoNGyQ/zOczPWm3KuUqQw78e5doMw
 
 Kubernetes and fabric8 for Microservices
 
 https://sleeplessinslc.blogspot.com/2017/08/fabric8-spring-boot-microservice.html
+
