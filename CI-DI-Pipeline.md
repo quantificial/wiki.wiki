@@ -1,3 +1,41 @@
+## Pipeline in Jenkins
+
+### Basic Setup - Manage Jenkins after login to the administrative page
+
+* Configure System
+  * Publish over SSH
+    * add SSH Severs
+* Global Tool Configuration
+  * JDK installation
+  * Ant installation
+  * Maven installation
+* Plugin Manager
+  * install the required plugin
+
+
+### Jenkins Project Setup
+
+* Configuration, either from New Item or Existing Items
+* General
+  * Project Name
+  * set discard old builds
+* Source Code Management
+  * add the svn repository
+* Build Triggers
+  * all unchecked
+* Build Environment
+  * Set build environment, such as ant etc..
+* Build
+  * Set build, such as ant
+* Post-build Actions
+  * SSH Publishers
+    * set the transfer set
+      * source files, such as target\application.tar
+      * remove prefix, target\
+      * remote directory
+      * exec command (for deployment)
+
+
 ## Resources
 
 Jenkins and Ansible 30 Days
