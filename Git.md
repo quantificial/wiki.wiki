@@ -52,6 +52,24 @@ sudo git config –global user.name “name”
 sudo git config –global user.email “email”
 ```
 
+### Solve SSL Issues for cloning projects from github
+
+```
+git -c http.sslVerify=false clone https://github.com/xxxx/xxxxx
+
+create gitc.bat file under the folder contains git.exe
+
+@echo on
+git -c http.sslVerify=false %1 %2 %3 %4 %5 %6 %7 %8 %9
+https://stackoverflow.com/questions/11621768/how-can-i-make-git-accept-a-self-signed-certificate
+```
+
+If the repository is completely under your control, you can apply the following command to remove ssl verficiation:
+
+```
+git config http.sslVerify false
+```
+
 ## Resources
 
 gitkraken
