@@ -33,6 +33,7 @@
 * [MQ](MQ)
 * [Clustering](Clustering)
 * [ESB and EIP](ESB-and-EIP)
+* [Google Guava](Google-Guava)
 
 
 ## Database & Servers
