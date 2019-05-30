@@ -70,6 +70,11 @@ cp -r index.jsp /usr/IBM/WebSphere/AppServer/profiles/AppSrv01/installedApps/xxx
 
 ```
 
+### Required Plugin
+skip-certificate-check
+
+This is a plugin that makes JVM bypass all the HTTPS certificate checks. Convenient if you deal with self-signed certificates and so on. Use with caution.
+
 ## Resources
 
 Jenkins and Ansible 30 Days
