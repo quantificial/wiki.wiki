@@ -19,6 +19,7 @@
 * [Spring Cloud](Spring-Cloud)
 * [Spring Security](Spring-Security)
 * [Java](Java)
+* [Vaadin](Vaadin)
 * [Python](Python)
 * [NodeJS](NodeJS)
 * [NestJS](NestJS)
@@ -26,6 +27,7 @@
 * [GraphQL](GraphQL)
 * [Micro Services and API](Micro-Services-And-API)
 * [OpenSSL](OpenSSL)
+
 
 ## Database & Servers
 
