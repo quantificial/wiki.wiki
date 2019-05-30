@@ -34,6 +34,7 @@
 * [Oracle](Oracle)
 * [WebSphere](WebSphere)
 * [Azure Cloud](Azure-Cloud)
+* [Talend](Talend)
 
 ## Big Data EcoSystem
 
