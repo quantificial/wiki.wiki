@@ -46,6 +46,7 @@
 * [Azure Cloud](Azure-Cloud)
 * [Talend](Talend)
 * [MSSQL](MSSQL)
+* [Nginx](Nginx)
 
 ## Big Data EcoSystem
 
@@ -75,8 +76,6 @@
 * [Docker](Docker)
 * [Kubernetes](Kubernetes)
 * [OpenShift](OpenShift)
-* [Nginx](Nginx)
-
 
 ## Games Development
 …
