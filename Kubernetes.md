@@ -1,5 +1,9 @@
 ### Resources
 
+Basic Introduction
+
+https://blog.gcp.expert/kubernetes-gke-introduction/
+
 Baisc Tutorial
 
 https://ithelp.ithome.com.tw/articles/10192490
