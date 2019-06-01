@@ -83,6 +83,10 @@
 ## Operation System
 …
 
+Install Zsh
+
+https://medium.com/statementdog-engineering/prettify-your-zsh-command-line-prompt-3ca2acc967f
+
 ## Artificial Intelligence & Machine Learning
 * [PyTorch](PyTorch)
 * [Deep Learning](Deep-Learning)
