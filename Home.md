@@ -36,7 +36,6 @@
 * [Google Guava](Google-Guava)
 * [Lexer and Parser](Lexer-and-Parser)
 
-
 ## Database & Servers
 
 * [MongoDB](MongoDB)
@@ -47,6 +46,14 @@
 * [Talend](Talend)
 * [MSSQL](MSSQL)
 * [Nginx](Nginx)
+
+## DevOps
+
+* [Git](Git)
+* [GitLab](GitLab)
+* [CI CD Pipeline](CI-CD-Pipeline)
+* [Build Tools](Build-Tools)
+* [Maven](Maven)
 
 ## Big Data EcoSystem
 
@@ -61,13 +68,9 @@
 * [Online IDE](Online-IDE)
 * [Code Quality](Code-Quality)
 * [Development Environments](Development-Environments)
-* [Build Tools](Build-Tools)
-* [Maven](Maven)
 * [Coding Standard](Coding-Standard)
-* [CI CD Pipeline](CI-CD-Pipeline)
 * [Unit and Integration Testing](Unit-and-Integration-Testing)
 * [Functional Programming](Functional-Programming)
-* [Git](Git)
 * [Virtualization](Virtualization)
 
 ## System Infrastructure
