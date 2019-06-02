@@ -54,6 +54,7 @@
 * [CI CD Pipeline](CI-CD-Pipeline)
 * [Build Tools](Build-Tools)
 * [Maven](Maven)
+* [Puppet](Puppet)
 
 ## Big Data EcoSystem
 
