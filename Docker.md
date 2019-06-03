@@ -31,7 +31,18 @@ docker run --memory 512MB --name nginx3 -d nginx
 docker run --cpu-period=1000000 --cpu-quota=500000 --name cputest2 -it cento
 ```
 
+### 
+
+
 ### Resources
+
+Configure Docker project for different environments using Docker Compose 3
+
+https://medium.com/vteam/configure-docker-project-for-different-environments-using-docker-compose-3-bfbef37d951c
+
+Run Different Environments
+
+https://staxmanade.com/2016/07/run-multiple-docker-environments--qa--beta--prod--from-the-same-docker-compose-file-/
 
 Spring Boot + Build Docker Image
 

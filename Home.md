@@ -28,6 +28,7 @@
 * [Express](Express)
 * [GraphQL](GraphQL)
 * [Micro Services and API](Micro-Services-And-API)
+* [Apache Thrift](Apache-Thrift)
 * [OpenSSL](OpenSSL)
 * [OpenCV](OpenCV)
 * [MQ](MQ)
@@ -51,9 +52,9 @@
 
 * [Git](Git)
 * [GitLab](GitLab)
-* [CI CD Pipeline](CI-CD-Pipeline)
 * [Build Tools](Build-Tools)
 * [Maven](Maven)
+* [CI CD Pipeline](CI-CD-Pipeline)
 * [Puppet](Puppet)
 
 ## Big Data EcoSystem
