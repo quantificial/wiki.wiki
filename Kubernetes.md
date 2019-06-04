@@ -5,11 +5,11 @@ docker build .
 
 docker build . -t foosi/demo:v2
 
-### run the docker with port mapping -p <local>:<container>
-docker run -p 3000:3000 -it <<image-id>>
+### run the docker with port mapping -p local:container
+docker run -p 3000:3000 -it image-id
 
 ### tag the image
-docker tag <<image-id>> foosi/docker-demo
+docker tag image-id foosi/docker-demo
 
 ### push to docker hub
 docker push foosi/docker-demo
@@ -30,7 +30,7 @@ kubectl get pods
 
 ### check pods information
 
-kubectl describe pods <<pods>>
+kubectl describe pods [pods]
 
 ### expose the port
 
