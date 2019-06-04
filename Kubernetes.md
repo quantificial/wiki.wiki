@@ -3,6 +3,8 @@
 ### build docker using Dockerfile
 docker build .
 
+docker build . -t foosi/demo:v2
+
 ### run the docker
 docker run -p 3000:3000 -it <<image-id>>
 
