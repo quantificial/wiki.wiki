@@ -99,6 +99,27 @@ client => load balance => node / node / node / ... => iptable => [kubelet | kube
 kubelet is node agent and use to communicate with master node
 kube-proxy is used to update iptable with the latest pod information
 
+### define rc yaml
+```
+apiVersion: v1
+kind: ReplicationController
+metadata:
+  name: my-replication-controller
+spec:
+  replicas: 3
+  selector:
+    app: hello-pod-v1
+  template:
+    metadata:
+      labels:
+        app: hello-pod-v1
+    spec:
+      containers:
+      - name: my-pod
+        image: zxcvbnius/docker-demo
+        ports:
+        - containerPort: 3000
+```
 
 ### check rc
 kubectl get rc
@@ -108,6 +129,57 @@ kubectl scale --replicas=4 -f ./my-replication-controller.yaml
 
 ### use deployment instead of directly using rc or rs
 ### check deployment
+
+### define replica
+```
+apiVersion: apps/v1 # for kubectl versions >= 1.9.0 use apps/v1
+kind: ReplicaSet
+metadata:
+  name: my-replica-set
+spec:
+  replicas: 3
+  selector:
+    matchLabels:
+      env: dev
+    matchExpressions:
+      - {key: env, operator: In, values: [dev]}
+      - {key: env, operator: NotIn, values: [prod]}
+  template:
+    metadata:
+      labels:
+        app: hello-pod-v1
+        env: dev
+        version: v1
+    spec:
+      containers:
+      - name: my-pod
+        image: zxcvbnius/docker-demo
+        ports:
+        - containerPort: 3000
+```
+
+### define deployment
+```
+apiVersion: apps/v1 # for kubectl versions >= 1.9.0 use apps/v1
+kind: Deployment
+metadata:
+  name: hello-deployment
+spec:
+  replicas: 3
+  selector:
+    matchLabels:
+      app: my-deployment
+  template:
+    metadata:
+      labels:
+        app: my-deployment
+    spec:
+      containers:
+      - name: my-pod
+        image: zxcvbnius/docker-demo:latest
+        ports:
+        - containerPort: 3000
+```
 
 kubectl describe deployment [deployment-id]
 
