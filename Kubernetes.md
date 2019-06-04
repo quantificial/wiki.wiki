@@ -5,7 +5,7 @@ docker build .
 
 docker build . -t foosi/demo:v2
 
-### run the docker
+### run the docker with port mapping -p <local>:<container>
 docker run -p 3000:3000 -it <<image-id>>
 
 ### tag the image
