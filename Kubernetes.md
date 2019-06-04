@@ -5,8 +5,17 @@ docker build .
 
 docker build . -t foosi/demo:v2
 
-### run the docker with port mapping -p local:container
-docker run -p 3000:3000 -it image-id
+```
+FROM node:6.2.2
+WORKDIR /app
+ADD ./app /app
+RUN npm install
+EXPOSE 3000
+CMD npm start
+```
+
+### run the docker with port mapping -p [local]:[container]
+docker run -p 3000:3000 -it [image-id]
 
 ### tag the image
 docker tag image-id foosi/docker-demo
@@ -21,9 +30,26 @@ docker pull nginx
 one pod contains more than one container
 
 ### define pod by using yaml
+```
+# my-first-pod.yaml
+apiVersion: v1
+kind: Pod
+metadata:
+  name: my-pod
+  labels:
+    app: webserver
+spec:
+  containers:
+  - name: pod-demo
+    image: zxcvbnius/docker-demo
+    ports:
+    - containerPort: 3000
+```
 
 ### use k8s to run the container
 kubectl create -f my-first-pod.yaml 
+
+
 
 ### check pods
 kubectl get pods
@@ -43,10 +69,10 @@ kubectl expose pod my-pod --type=NodePort --name=my-pod-service
 kubectl get services
 
 ### attach to the pod
-kubectl attach <<pod-name>> -i
+kubectl attach [pod-name] -i
 
 ### exec command
-kubectl exec <pod> -- ls
+kubectl exec [pod] -- ls
 
 ### check label
 kubectl get pods --show-labels
@@ -83,7 +109,7 @@ kubectl scale --replicas=4 -f ./my-replication-controller.yaml
 ### use deployment instead of directly using rc or rs
 ### check deployment
 
-kubectl describe deployment <deployment-id>
+kubectl describe deployment [deployment-id]
 
 kubectl get all
 
