@@ -36,6 +36,7 @@
 * [ESB and EIP](ESB-and-EIP)
 * [Google Guava](Google-Guava)
 * [Lexer and Parser](Lexer-and-Parser)
+* [Etcd](Etcd)
 
 ## Database & Servers
 
