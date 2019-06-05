@@ -109,7 +109,7 @@ big data learning path
 http://lxw1234.com/archives/2016/11/779.htm
 
 ## Investment
-…..
+…
 
 ## External Links
 ### Resources
