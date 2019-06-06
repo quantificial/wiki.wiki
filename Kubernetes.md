@@ -78,6 +78,10 @@ kubectl attach [pod-name] -i
 ### exec command
 kubectl exec [pod] -- ls
 
+define the container name if more than one containers in the pod
+
+kubectl exec -it hello-deployment-67f4dc5cf-7g9kr --container my-alpine -- bash
+
 ### check label
 kubectl get pods --show-labels
 
