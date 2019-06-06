@@ -36,6 +36,7 @@
 * [ESB and EIP](ESB-and-EIP)
 * [Google Guava](Google-Guava)
 * [Lexer and Parser](Lexer-and-Parser)
+* [etcd](etcd)
 
 ## Database & Servers
 
@@ -110,7 +111,7 @@ big data learning path
 http://lxw1234.com/archives/2016/11/779.htm
 
 ## Investment
-…..
+…
 
 ## External Links
 ### Resources
