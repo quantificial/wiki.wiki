@@ -37,6 +37,7 @@
 * [Google Guava](Google-Guava)
 * [Lexer and Parser](Lexer-and-Parser)
 * [etcd](etcd)
+* [Consul](Consul)
 
 ## Database & Servers
 
