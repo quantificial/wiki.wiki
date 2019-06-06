@@ -212,7 +212,97 @@ kubectl rollout history deploy hello-deployment
 ### undo
 kubectl rollout undo deployment hello-deployment
 
-### Resources
+### define service
+
+```
+apiVersion: v1
+kind: Service
+metadata:
+  name: hello-service
+spec:
+  type: NodePort
+  ports:
+  - port: 3000
+    nodePort: 30390
+    protocol: TCP
+    targetPort: 3000
+  selector:
+    app: my-deployment
+```
+
+the service is created for the deployment with the label app: my-deployment
+
+### define pod with labels and also with node selector
+
+```
+### ResourcesapiVersion: v1
+kind: Pod
+metadata:
+  name: my-pod
+  labels:
+    app: webserver
+    tier: backend
+  annotations:
+    version: latest
+    release_date: 2017/12/28
+    contact: zxcvbnius@gmail.com
+spec:
+  containers:
+  - name: pod-demo
+    image: zxcvbnius/docker-demo
+    ports:
+    - containerPort: 3000
+  nodeSelector:
+    hardware: high-memory
+```
+
+the node must have the label hardware: high-memory
+
+apply the label to node 
+
+    kubectl label node minikube hardware=high-memory
+
+### create deployment with health checking
+
+```
+apiVersion: apps/v1beta2 # for kubectl versions >= 1.9.0 use apps/v1
+kind: Deployment
+metadata:
+  name: hello-deployment
+spec:
+  replicas: 3
+  selector:
+    matchLabels:
+      app: my-deployment
+  template:
+    metadata:
+      labels:
+        app: my-deployment
+    spec:
+      containers:
+      - name: webapp
+        image: zxcvbnius/docker-demo
+        ports:
+        - name: webapp-port
+          containerPort: 3000
+        livenessProbe:
+          httpGet:
+            path: /
+            port: webapp-port
+          initialDelaySeconds: 15
+          periodSeconds: 15
+          timeoutSeconds: 30  
+          successThreshold: 1
+          failureThreshold: 3
+```
+
+use http to check the health status 
+
+in production, there is an end-point, for example, /health to return the status
+
+
+
+## Resources
 
 Basic Introduction
 
