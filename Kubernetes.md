@@ -300,6 +300,243 @@ use http to check the health status
 
 in production, there is an end-point, for example, /health to return the status
 
+### secret
+
+from command
+
+```
+kubectl create secret generic demo-secret-from-literal \
+> --from-literal=username=root \
+> --from-literal=password=rootpass
+```
+
+from yaml
+
+```
+apiVersion: v1
+kind: Secret
+metadata:
+  name: demo-secret-from-yaml
+type: Opaque
+data:
+  username: cm9vdA==
+  password: cm9vdHBhc3M=
+```
+
+apply the secret to pod environment variable
+
+```
+apiVersion: v1
+kind: Pod
+metadata:
+  name: my-pod
+  labels:
+    app: webserver
+spec:
+  containers:
+  - name: demo-pod
+    image: zxcvbnius/docker-demo
+    ports:
+    - containerPort: 3000
+    env:
+    - name: SECRET_USERNAME
+      valueFrom:
+        secretKeyRef:
+          name: demo-secret-from-yaml
+          key: username
+    - name: SECRET_PASSWORD
+      valueFrom:
+        secretKeyRef:
+          name: demo-secret-from-yaml
+          key: password
+```
+
+apply the secret to volume
+
+```
+apiVersion: v1
+kind: Pod
+metadata:
+  name: my-pod-with-mounting-secret
+  labels:
+    app: webserver
+spec:
+  containers:
+  - name: demo-pod
+    image: zxcvbnius/docker-demo
+    ports:
+    - containerPort: 3000
+    volumeMounts:
+    - name: secret-volume
+      mountPath: /etc/creds
+      readOnly: true
+  volumes:
+  - name: secret-volume
+    secret:
+      secretName: demo-secret-from-yaml
+```
+
+### example to install wordpress to k8s environment
+
+define secret for mysql root password
+
+```
+apiVersion: v1
+kind: Secret
+metadata:
+  name: wordpress-secret
+type: Opaque
+data:
+  # echo -n "rootpass" | base64
+  db-password: cm9vdHBhc3M=
+```
+
+apply the deployment
+
+```
+apiVersion: apps/v1beta2
+kind: Deployment
+metadata:
+  name: wordpress-app
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: wordpress-deployment
+  template:
+    metadata:
+      labels:
+        app: wordpress-deployment
+    spec:
+      containers:
+      - name: wordpress
+        image: wordpress:4-php7.0
+        ports:
+        - name: wordpress-port
+          containerPort: 80
+        env:
+        - name: WORDPRESS_DB_PASSWORD
+          valueFrom:
+            secretKeyRef:
+              name: wordpress-secret
+              key: db-password
+        - name: WORDPRESS_DB_HOST
+          value: 127.0.0.1
+      - name: mysql
+        image: mysql:5.7
+        ports:
+        - name: mysql-port
+          containerPort: 3306
+        env:
+        - name: MYSQL_ROOT_PASSWORD
+          valueFrom:
+            secretKeyRef:
+              name: wordpress-secret
+              key: db-password
+```
+
+### enable dashboard in minikube
+
+minikube dashboard
+
+### use kops to manage aws
+
+refer to the ithelp tutorial
+
+### k8s service discovery dns
+
+kube-dns or coredns helps pods to find each other by using the service name
+
+after expose the service, just need to use service name to find each other
+
+example:
+
+create mysql
+
+```
+apiVersion: v1
+kind: Pod
+metadata: 
+  name: mysql-server
+  labels:
+    app: mysql-server
+spec:
+  containers:
+  - name: mysql-server
+    image: mysql:5.7
+    ports: 
+    - name: mysql-port
+      containerPort: 3306
+    env:
+    - name: MYSQL_ROOT_PASSWORD
+      valueFrom:
+        secretKeyRef:
+          name: mysql-secret
+          key: db-root-password
+```
+
+create mysql service mysql-server-service
+
+```
+apiVersion: v1
+kind: Service
+metadata:
+  name: mysql-server-service
+spec:
+  ports:
+  - port: 3306
+    protocol: TCP
+  selector:
+    app: mysql-server
+  type: NodePort
+```
+
+create the worldpress web service and then connect to the database using the mysql service name
+
+```
+
+apiVersion: v1
+kind: Pod
+metadata:
+  name: wordpress
+  labels:
+    app: wordpress
+spec:
+  containers:
+  - name: wordpress
+    image: wordpress:4-php7.0
+    ports:
+    - name: wordpress-port
+      containerPort: 80
+    env:
+    - name: WORDPRESS_DB_PASSWORD
+      valueFrom:
+        secretKeyRef:
+          name: mysql-secret
+          key: db-root-password
+    - name: WORDPRESS_DB_HOST
+      value: mysql-server-service
+```
+
+expose the deployment
+
+```
+apiVersion: v1
+kind: Service
+metadata:
+  name: wordpress-service
+spec:
+  ports:
+  - port: 3000
+    nodePort: 30300
+    protocol: TCP
+    targetPort: wordpress-port
+  selector:
+    app: wordpress
+  type: NodePort
+```
+
+
 
 
 ## Resources
