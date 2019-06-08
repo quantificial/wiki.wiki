@@ -536,6 +536,122 @@ spec:
   type: NodePort
 ```
 
+### using config map to store configuration for pods
+
+nginx example
+
+define a nginx config and store to the config map
+
+```
+server {
+    listen            80;
+    server_name       localhost;
+
+    location / {
+        proxy_bind 127.0.0.1;
+        proxy_pass http://127.0.0.1:3000;
+    }
+
+    error_page 500 502 503 504    /50x.html;
+    location = /50x.html {
+        root    /usr/share/nginx/html;
+    }
+}
+
+```
+
+create the config map
+
+kubectl create configmap nginx-conf --from-file=./my-nginx.conf
+
+define the pod which use the nodejs image and also the nginx and apply the config from config map to nginx
+
+```
+apiVersion: v1
+kind: Pod
+metadata:
+  name: apiserver
+  labels:
+    app: webserver
+    tier: backend
+spec:
+  containers:
+  - name: nodejs-app
+    image: zxcvbnius/docker-demo
+    ports:
+    - containerPort: 3000
+  - name: nginx
+    image: nginx:1.13
+    ports:
+    - containerPort: 80
+    volumeMounts:
+    - name: nginx-conf-volume
+      mountPath: /etc/nginx/conf.d
+  volumes:
+  - name: nginx-conf-volume
+    configMap:
+      name: nginx-conf
+      items:
+      - key: my-nginx.conf
+        path: my-nginx.conf
+```
+
+expose the svc for of port 80
+
+kubectl expose pod apiserver --port=80 --type=NodePort
+
+### use ingress controller for the load balancing
+
+maybe classify ingress as load balancing is not very correct
+
+it should be used to route the inbound traffic according to the rules to the specific services
+
+route /test to the service test 
+
+```
+apiVersion: extensions/v1beta1
+kind: Ingress
+metadata:
+  name: example-1
+spec:
+  rules:
+  - http:
+      paths:
+      - path: /test
+        backend:
+          serviceName: test
+          servicePort: 80
+```
+
+route  helloworld-v1.example.com and helloworld-v2.example.com to the corresponding services
+
+
+```
+apiVersion: extensions/v1beta1
+kind: Ingress
+metadata:
+  name: example-2
+spec:
+  rules:
+  - host: helloworld-v1.example.com
+    http:
+      paths:
+      - path: /
+        backend:
+          serviceName: hellworld-v1
+          servicePort: 80
+  - host: helloworld-v2.example.com
+    http:
+      paths:
+      - path: /
+        backend:
+          serviceName: helloworld-v2
+          servicePort: 80
+```
+
+### use namespace to create a virtual cluster to seperate the pods and containers
+
+
 
 
 
