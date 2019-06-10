@@ -41,4 +41,8 @@ https://blog.csdn.net/ZYC88888/article/details/81453647
 
 https://tonybai.com/2015/07/06/implement-distributed-services-registery-and-discovery-by-consul/
 
+使用Consul做服务发现的若干姿势
+
+https://cloud.tencent.com/developer/article/1368802
+
 
