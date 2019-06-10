@@ -2,6 +2,8 @@
 
 consul agent -server -bootstrap-expect 1 -data-dir consul-data -node n1 -u1
 
+consul agent -server -bootstrap-expect 1 -data-dir consul-data -node=n1 -datacenter=dc1 -ui -bind=127.0.0.1
+
 consul members
 
 try register services and perform query
