@@ -104,3 +104,7 @@ https://blog.csdn.net/qq_15037231/article/details/79804269
 Docker结合Consul实现的服务发现（一）
 
 https://www.open-open.com/lib/view/open1464481918133.html
+
+Api Gateway Part 3: Zuul & Consul
+
+https://medium.com/@nepalBrothers/api-gateway-part-3-zuul-consul-1ae5824126ff
