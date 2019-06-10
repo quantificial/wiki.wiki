@@ -45,6 +45,35 @@ svHealth.start();//开始监听服务
 
 ```
 
+dns method for the service lookup, set the dns server as consul server in the docker
+
+```
+frontend-1:  
+    image: josdirksen/demo-service
+    container_name: Frontend1
+    ports:
+      - 8090:8090
+    environment:
+      - "constraint:node==nb1"
+      - SERVER_ID=1
+      - SERVERNAME=Server1
+      - PORT=8090
+    command: /entrypoint.sh --type frontend
+    dns: 192.168.99.106
+    dns_search: service.consul
+
+
+# 从容器外部检查被调用的后端服务所注册的IP地址
+$ dig @nb-consul.local backend-service.service.consul +short
+10.0.9.7  
+10.0.9.8  
+10.0.9.6  
+# 如果从容器内部的话，我们可以单纯的只做这一件事情
+docker exec -ti nb2/Frontend2 ping backend-service  
+PING backend-service.service.consul (10.0.9.8): 56 data bytes  
+64 bytes from 10.0.9.8: icmp_seq=0 ttl=64 time=0.809 ms  
+
+```
 
 ## Resources
 
@@ -71,3 +100,7 @@ https://cloud.tencent.com/developer/article/1368802
 深入学习consul
 
 https://blog.csdn.net/qq_15037231/article/details/79804269
+
+Docker结合Consul实现的服务发现（一）
+
+https://www.open-open.com/lib/view/open1464481918133.html
