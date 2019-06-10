@@ -23,6 +23,29 @@ use consul join to form the cluster
 
 consul join [ip address]
 
+### perform services registration and discovery by using com.orbitz.consul
+
+```
+<dependency>  
+     <groupId>com.orbitz.consul</groupId>  
+      <artifactId>consul-client</artifactId>  
+      <version>0.12.3</version>  
+</dependency>  
+
+Consul client = Consul.builder().build();  
+String serviceName = UUID.randomUUID().toString();  
+String serviceId = UUID.randomUUID().toString();  
+client.agentClient().register(8080, new URL("http://localhost:1337/health"), 1000L, serviceName, serviceId);  
+
+HealthClient healthClient = Consul.newClient().healthClient();  
+ConsulResponse<List<ServiceHealth>> response = client2.healthClient().getHealthyServiceInstances(serviceName);//获取健康的服务  
+ServiceHealthCache svHealth = ServiceHealthCache.newCache(healthClient, serviceName);//创建今天服务  
+svHealth.start();//开始监听服务  
+
+
+```
+
+
 ## Resources
 
 spring cloud: 使用consul来替换eureka
@@ -45,4 +68,6 @@ https://tonybai.com/2015/07/06/implement-distributed-services-registery-and-disc
 
 https://cloud.tencent.com/developer/article/1368802
 
+深入学习consul
 
+https://blog.csdn.net/qq_15037231/article/details/79804269
