@@ -1,5 +1,21 @@
 ## Quick Start
 
+consul agent -server -bootstrap-expect 1 -data-dir consul-data -node n1 -u1
+
+consul members
+
+try register services and perform query
+```
+curl -X PUT -d '{"Datacenter": "sz-1", "Node": "mysql-1", "Address": \
+"mysql-1.node.consul","Service": {"Service": "mysql", "tags": ["master","v1"], \
+"Port": 3306}}' http://127.0.0.1:8500/v1/catalog/register
+
+curl -X PUT -d '{"Datacenter": "sz-1", "Node": "mysql-2", "Address": \
+"mysql-2.node.consul","Service": {"Service": "mysql", "tags": ["slave","v1"],\
+"Port": 3306}}' http://127.0.0.1:8500/v1/catalog/register
+
+curl http://127.0.0.1:8500/v1/catalog/service/mysql
+```
 
 
 ## Resources
