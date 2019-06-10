@@ -1,5 +1,9 @@
 ## Spring Boot
 
+Spring Session Redis - Distributed Model
+
+https://my.oschina.net/wangmengjun/blog/816571
+
 springboot(二十)：使用spring-boot-admin對spring-boot服務進行監控
 
 https://itw01.com/S85GEWX.html
