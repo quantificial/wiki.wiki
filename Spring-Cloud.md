@@ -50,3 +50,7 @@
 Handle Security in Zuul, with OAuth2 and JWT
 
 https://www.baeldung.com/spring-security-zuul-oauth-jwt
+
+Spring Cloud下基于OAUTH2认证授权的实现
+
+https://github.com/wiselyman/uaa-zuul
