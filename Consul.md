@@ -36,3 +36,9 @@ https://zhuanlan.zhihu.com/p/40176945
 Spring Cloud Eureka Consul使用和对比
 
 https://blog.csdn.net/ZYC88888/article/details/81453647
+
+使用consul实现分布式服务注册和发现
+
+https://tonybai.com/2015/07/06/implement-distributed-services-registery-and-discovery-by-consul/
+
+
