@@ -19,6 +19,9 @@ curl -X PUT -d '{"Datacenter": "sz-1", "Node": "mysql-2", "Address": \
 curl http://127.0.0.1:8500/v1/catalog/service/mysql
 ```
 
+use consul join to form the cluster
+
+consul join [ip address]
 
 ## Resources
 
