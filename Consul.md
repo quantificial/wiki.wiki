@@ -108,3 +108,7 @@ https://www.open-open.com/lib/view/open1464481918133.html
 Api Gateway Part 3: Zuul & Consul
 
 https://medium.com/@nepalBrothers/api-gateway-part-3-zuul-consul-1ae5824126ff
+
+Load Balancing Microservices using Zuul and Consul
+
+https://taagung.com/load-balancing-microservices-zuul-consul/
