@@ -1,10 +1,10 @@
 ## Quick Start
 
-<<<<<<< HEAD
+
 start consul in windows / linux
 
-./consul agent -server -bootstrap-expect=1 -data-dir=consul-data -ui -bind=127.0.0.1
-=======
+consul agent -server -bootstrap-expect=1 -data-dir=consul-data -ui -bind=127.0.0.1
+
 consul agent -server -bootstrap-expect 1 -data-dir consul-data -node n1 -u1
 
 consul agent -server -bootstrap-expect 1 -data-dir consul-data -node=n1 -datacenter=dc1 -ui -bind=127.0.0.1
@@ -79,7 +79,6 @@ PING backend-service.service.consul (10.0.9.8): 56 data bytes
 64 bytes from 10.0.9.8: icmp_seq=0 ttl=64 time=0.809 ms  
 
 ```
->>>>>>> 5722ea28302f49f284adf57cdff57fd0298e36e0
 
 ## Resources
 
@@ -99,7 +98,6 @@ Spring Cloud Eureka Consul使用和对比
 
 https://blog.csdn.net/ZYC88888/article/details/81453647
 
-<<<<<<< HEAD
 Keep your secrets away from code (Consul + Spring boot)
 
 https://blog.imaginea.com/integrate-consul-with-spring-boot-2-0-5-release/
@@ -111,7 +109,7 @@ https://howtodoinjava.com/spring-cloud/consul-service-registration-discovery/
 springcloud(十三)：注册中心 Consul 使用详解
 
 http://www.ityouknow.com/springcloud/2018/07/20/spring-cloud-consul.html
-=======
+
 使用consul实现分布式服务注册和发现
 
 https://tonybai.com/2015/07/06/implement-distributed-services-registery-and-discovery-by-consul/
@@ -135,4 +133,3 @@ https://medium.com/@nepalBrothers/api-gateway-part-3-zuul-consul-1ae5824126ff
 Load Balancing Microservices using Zuul and Consul
 
 https://taagung.com/load-balancing-microservices-zuul-consul/
->>>>>>> 5722ea28302f49f284adf57cdff57fd0298e36e0
