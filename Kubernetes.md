@@ -684,3 +684,7 @@ https://github.com/kubernetes/minikube
 kubernetes interactive tutorial
 
 https://www.katacoda.com/courses/kubernetes
+
+Deploying Java Applications with Docker and Kubernetes
+
+https://www.oreilly.com/ideas/how-to-manage-docker-containers-in-kubernetes-with-java
