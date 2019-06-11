@@ -1,8 +1,85 @@
 ## Quick Start
 
+<<<<<<< HEAD
 start consul in windows / linux
 
 ./consul agent -server -bootstrap-expect=1 -data-dir=consul-data -ui -bind=127.0.0.1
+=======
+consul agent -server -bootstrap-expect 1 -data-dir consul-data -node n1 -u1
+
+consul agent -server -bootstrap-expect 1 -data-dir consul-data -node=n1 -datacenter=dc1 -ui -bind=127.0.0.1
+
+consul members
+
+try register services and perform query
+```
+curl -X PUT -d '{"Datacenter": "sz-1", "Node": "mysql-1", "Address": \
+"mysql-1.node.consul","Service": {"Service": "mysql", "tags": ["master","v1"], \
+"Port": 3306}}' http://127.0.0.1:8500/v1/catalog/register
+
+curl -X PUT -d '{"Datacenter": "sz-1", "Node": "mysql-2", "Address": \
+"mysql-2.node.consul","Service": {"Service": "mysql", "tags": ["slave","v1"],\
+"Port": 3306}}' http://127.0.0.1:8500/v1/catalog/register
+
+curl http://127.0.0.1:8500/v1/catalog/service/mysql
+```
+
+use consul join to form the cluster
+
+consul join [ip address]
+
+### perform services registration and discovery by using com.orbitz.consul
+
+```
+<dependency>  
+     <groupId>com.orbitz.consul</groupId>  
+      <artifactId>consul-client</artifactId>  
+      <version>0.12.3</version>  
+</dependency>  
+
+Consul client = Consul.builder().build();  
+String serviceName = UUID.randomUUID().toString();  
+String serviceId = UUID.randomUUID().toString();  
+client.agentClient().register(8080, new URL("http://localhost:1337/health"), 1000L, serviceName, serviceId);  
+
+HealthClient healthClient = Consul.newClient().healthClient();  
+ConsulResponse<List<ServiceHealth>> response = client2.healthClient().getHealthyServiceInstances(serviceName);//获取健康的服务  
+ServiceHealthCache svHealth = ServiceHealthCache.newCache(healthClient, serviceName);//创建今天服务  
+svHealth.start();//开始监听服务  
+
+
+```
+
+dns method for the service lookup, set the dns server as consul server in the docker
+
+```
+frontend-1:  
+    image: josdirksen/demo-service
+    container_name: Frontend1
+    ports:
+      - 8090:8090
+    environment:
+      - "constraint:node==nb1"
+      - SERVER_ID=1
+      - SERVERNAME=Server1
+      - PORT=8090
+    command: /entrypoint.sh --type frontend
+    dns: 192.168.99.106
+    dns_search: service.consul
+
+
+# 从容器外部检查被调用的后端服务所注册的IP地址
+$ dig @nb-consul.local backend-service.service.consul +short
+10.0.9.7  
+10.0.9.8  
+10.0.9.6  
+# 如果从容器内部的话，我们可以单纯的只做这一件事情
+docker exec -ti nb2/Frontend2 ping backend-service  
+PING backend-service.service.consul (10.0.9.8): 56 data bytes  
+64 bytes from 10.0.9.8: icmp_seq=0 ttl=64 time=0.809 ms  
+
+```
+>>>>>>> 5722ea28302f49f284adf57cdff57fd0298e36e0
 
 ## Resources
 
@@ -22,6 +99,7 @@ Spring Cloud Eureka Consul使用和对比
 
 https://blog.csdn.net/ZYC88888/article/details/81453647
 
+<<<<<<< HEAD
 Keep your secrets away from code (Consul + Spring boot)
 
 https://blog.imaginea.com/integrate-consul-with-spring-boot-2-0-5-release/
@@ -33,3 +111,28 @@ https://howtodoinjava.com/spring-cloud/consul-service-registration-discovery/
 springcloud(十三)：注册中心 Consul 使用详解
 
 http://www.ityouknow.com/springcloud/2018/07/20/spring-cloud-consul.html
+=======
+使用consul实现分布式服务注册和发现
+
+https://tonybai.com/2015/07/06/implement-distributed-services-registery-and-discovery-by-consul/
+
+使用Consul做服务发现的若干姿势
+
+https://cloud.tencent.com/developer/article/1368802
+
+深入学习consul
+
+https://blog.csdn.net/qq_15037231/article/details/79804269
+
+Docker结合Consul实现的服务发现（一）
+
+https://www.open-open.com/lib/view/open1464481918133.html
+
+Api Gateway Part 3: Zuul & Consul
+
+https://medium.com/@nepalBrothers/api-gateway-part-3-zuul-consul-1ae5824126ff
+
+Load Balancing Microservices using Zuul and Consul
+
+https://taagung.com/load-balancing-microservices-zuul-consul/
+>>>>>>> 5722ea28302f49f284adf57cdff57fd0298e36e0

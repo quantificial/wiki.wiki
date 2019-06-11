@@ -38,6 +38,7 @@
 * [Lexer and Parser](Lexer-and-Parser)
 * [etcd](etcd)
 * [Consul](Consul)
+* [Ambassador](Ambassador)
 * [Go Language](Go-Language)
 * [Kong](Kong)
 
@@ -50,6 +51,10 @@
 * [Azure Cloud](Azure-Cloud)
 * [Talend](Talend)
 * [MSSQL](MSSQL)
+* [TiDB](TiDB)
+* [Mongo](Mongo)
+* [CEPH](CEPH)
+* [Neo4J](Neo4J)
 * [Nginx](Nginx)
 
 ## DevOps
@@ -79,6 +84,7 @@
 * [Unit and Integration Testing](Unit-and-Integration-Testing)
 * [Functional Programming](Functional-Programming)
 * [Virtualization](Virtualization)
+* [Notes](Notes)
 
 ## System Infrastructure
 ### Containers as a service (CaaS)
