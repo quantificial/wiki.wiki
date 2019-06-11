@@ -83,6 +83,7 @@
 * [Unit and Integration Testing](Unit-and-Integration-Testing)
 * [Functional Programming](Functional-Programming)
 * [Virtualization](Virtualization)
+* [Notes](Notes)
 
 ## System Infrastructure
 ### Containers as a service (CaaS)
