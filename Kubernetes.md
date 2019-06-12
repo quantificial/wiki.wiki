@@ -688,3 +688,7 @@ https://www.katacoda.com/courses/kubernetes
 Deploying Java Applications with Docker and Kubernetes
 
 https://www.oreilly.com/ideas/how-to-manage-docker-containers-in-kubernetes-with-java
+
+使用Kubernetes和Ambassador API Gateway部署Java应用程序
+
+https://cloud.tencent.com/developer/article/1367191
