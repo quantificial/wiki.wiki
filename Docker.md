@@ -36,6 +36,10 @@ docker run --cpu-period=1000000 --cpu-quota=500000 --name cputest2 -it cento
 
 ### Resources
 
+Entry Point vs CMD
+
+https://goinbigdata.com/docker-run-vs-cmd-vs-entrypoint/
+
 Configure Docker project for different environments using Docker Compose 3
 
 https://medium.com/vteam/configure-docker-project-for-different-environments-using-docker-compose-3-bfbef37d951c
