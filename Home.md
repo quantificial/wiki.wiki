@@ -125,10 +125,6 @@ http://lxw1234.com/archives/2016/11/779.htm
 ## External Links
 ### Resources
 
-Quantificial Blog
-
-https://www.quantificial.com
-
 資訊人筆記
 
 https://wiki.kshuang.xyz/doku.php/start
