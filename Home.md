@@ -19,7 +19,7 @@
 * [Spring Cloud](Spring-Cloud)
 * [Spring Security](Spring-Security)
 * [Spring JPA](Spring-JPA)
-* [Soap Service](Soap-Service)
+* [SOAP Web Service](SOAP-Web-Service)
 * [Swagger](Swagger)
 * [Java](Java)
 * [Vaadin](Vaadin)
