@@ -7,6 +7,7 @@
   * methods annotated @PayloadRoot become the method accepting incoming request
   * attribute _namespace_ used to specify the payload namespace
   * attribute _localPart _used to specify the payload root element
+* use CXF for the contract-last approach
 
 ## Resources
 
@@ -17,3 +18,7 @@ https://www.baeldung.com/spring-boot-soap-web-service
 Spring Boot SOAP Web Service Example
 
 https://www.concretepage.com/spring-boot/spring-boot-soap-web-service-example
+
+SpringBoot + CXF快速实现SOAP WebService（支持Basic Auth）
+
+https://www.cnblogs.com/lichmama/p/8728262.html
