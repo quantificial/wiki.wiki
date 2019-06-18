@@ -6,7 +6,7 @@
 * The class annotated by _@Endpoint_ become the web service end point
   * methods annotated @PayloadRoot become the method accepting incoming request
   * attribute _namespace_ used to specify the payload namespace
-  * attribute _localPart _used to specify the payload root element
+  * attribute _localPart_ used to specify the payload root element
 * use CXF for the contract-last approach
   * demo
   * https://github.com/quantificial/demo-cxf
