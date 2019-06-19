@@ -39,6 +39,7 @@
 * [Lexer and Parser](Lexer-and-Parser)
 * [etcd](etcd)
 * [Consul](Consul)
+* [ZooKeeper](ZooKeeper)
 * [Ambassador](Ambassador)
 * [Go Language](Go-Language)
 * [Kong](Kong)
