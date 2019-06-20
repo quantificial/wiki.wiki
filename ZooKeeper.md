@@ -5,7 +5,7 @@ ZooKeeper本身是一個分布式應用程序，為寫入分布式應用程序�
 Apache ZooKeeper是由集群（節點組）使用的一種服務，用於在自身之間協調，並通過穩健的同步技術維護共享數據。
 
 
-**Simple Testing**
+**Simple Testing Through Docker**
 
 ```
 # create zookeeper and the required port is 2181
