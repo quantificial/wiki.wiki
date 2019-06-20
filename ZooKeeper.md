@@ -50,3 +50,7 @@ Kafka and Zookeeper with Docker
 
 https://medium.com/rahasak/kafka-and-zookeeper-with-docker-65cff2c2c34f
 
+Kafka/Zookeeper cluster on kubernetes
+
+https://medium.com/rahasak/kafka-zookeeper-cluster-on-kubernetes-43a4aaf27dbb
+
