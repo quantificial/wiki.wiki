@@ -70,3 +70,8 @@ Zookeeper CLI
 
 https://m.w3cschool.cn/zookeeper/zookeeper_cli.html
 https://medium.com/develbyte/zookeeper-namespace-and-operations-4bdbbee5ab37
+
+How To Install and Configure an Apache ZooKeeper Cluster on Ubuntu 18.04
+
+https://www.digitalocean.com/community/tutorials/how-to-install-and-configure-an-apache-zookeeper-cluster-on-ubuntu-18-04
+
