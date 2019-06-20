@@ -35,6 +35,18 @@ bin/zkCli.sh -server 127.0.0.1:2181
 # access the key value in zookeeper cli
 ls /
 
+# create node
+create /path /data
+
+# create node with value
+create /mytest1 value1
+
+# set node value
+set /mytest1 value2
+
+# show stats
+stat /mytest1
+
 # check zookeeper status 
 ./zkServer.sh status
 
@@ -54,3 +66,7 @@ Kafka/Zookeeper cluster on kubernetes
 
 https://medium.com/rahasak/kafka-zookeeper-cluster-on-kubernetes-43a4aaf27dbb
 
+Zookeeper CLI
+
+https://m.w3cschool.cn/zookeeper/zookeeper_cli.html
+https://medium.com/develbyte/zookeeper-namespace-and-operations-4bdbbee5ab37
