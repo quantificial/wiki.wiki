@@ -35,6 +35,9 @@ bin/zkCli.sh -server 127.0.0.1:2181
 # access the key value in zookeeper cli
 ls /
 
+# check zookeeper status 
+./zkServer.sh status
+
 ```
 
 ## Resources
@@ -46,3 +49,4 @@ https://medium.com/@toofun/apache-zookeeper-%E4%BB%8B%E7%B4%B9-387ea3097e7c
 Kafka and Zookeeper with Docker
 
 https://medium.com/rahasak/kafka-and-zookeeper-with-docker-65cff2c2c34f
+
