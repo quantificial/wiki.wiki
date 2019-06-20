@@ -130,3 +130,7 @@ http://lxw1234.com/archives/2016/11/779.htm
 資訊人筆記
 
 https://wiki.kshuang.xyz/doku.php/start
+
+Master Card Integration
+
+https://ap-gateway.mastercard.com/api/documentation/integrationGuidelines/hostedSession/integrationModelHostedSession.html
