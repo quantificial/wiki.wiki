@@ -75,3 +75,6 @@ How To Install and Configure an Apache ZooKeeper Cluster on Ubuntu 18.04
 
 https://www.digitalocean.com/community/tutorials/how-to-install-and-configure-an-apache-zookeeper-cluster-on-ubuntu-18-04
 
+ZooKeeper, Curator and how microservices load balancing works
+
+http://tomaszdziurko.com/2014/07/zookeeper-curator-and-microservices-load-balancing/
