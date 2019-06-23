@@ -61,7 +61,7 @@ build source from local and update the pod
 $ oc start-build blog --from-dir=. --wait
 ```
 
-### summary
+### Summary
 ```
 oc new-app <image:tag>~<source-code> --name <name>: Deploy an application from source code hosted on a Git repository using the specified S2I builder image.
 
