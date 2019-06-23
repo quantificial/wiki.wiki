@@ -36,6 +36,13 @@ svc/parksmap-katacoda - 172.30.215.210:8080
 View details with 'oc describe <resource>/<name>' or list everything with 'oc get all'.
 ```
 
+### deploy application from source
+
+this can be done through source-to-image S2I, it is a tools of openshift to produce docker image
+
+- add to project
+- select catalogs and choose the required runtime environment
+- input the github source url
 
 
 ## Resources
