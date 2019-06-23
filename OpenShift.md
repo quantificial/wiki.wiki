@@ -8,6 +8,33 @@ Foundations of OpenShift
 
 https://www.katacoda.com/openshift/courses/introduction
 
+### Console Command
+
+```
+oc login
+oc whoami
+```
+
+### Using Dashboard
+
+- create the project
+- add to the project
+  - use sample image openshiftroadshow/parksmap-katacoda:1.0.0 to create the 
+
+```
+$ oc project myproject
+Now using project "myproject" on server "https://172.17.0.71:8443".
+$ oc status
+In project myproject on server https://172.17.0.71:8443
+
+svc/parksmap-katacoda - 172.30.215.210:8080
+  dc/parksmap-katacoda deploys istag/parksmap-katacoda:1.0.0
+    deployment #1 deployed 38 seconds ago - 1 pod
+
+View details with 'oc describe <resource>/<name>' or list everything with 'oc get all'.
+```
+
+
 
 ## Resources
 
