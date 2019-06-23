@@ -55,6 +55,10 @@ $ oc get all --selector [label]=[value]
 $oc new-app python:latest~https://github.com/openshift-katacoda/blog-django-py --name blog
 
 $oc new-app https://github.com/openshift-katacoda/blog-django-py --name blog2
+
+build source from local and update the pod
+
+$ oc start-build blog --from-dir=. --wait
 ```
 
 
