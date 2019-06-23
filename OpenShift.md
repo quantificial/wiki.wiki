@@ -1,5 +1,9 @@
 ## Quick Start
 
+How To Setup Local OpenShift Origin (OKD) Cluster on CentOS 7
+
+https://computingforgeeks.com/setup-openshift-origin-local-cluster-on-centos/
+
 
 ## Resources
 
