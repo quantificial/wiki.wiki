@@ -61,7 +61,14 @@ build source from local and update the pod
 $ oc start-build blog --from-dir=. --wait
 ```
 
-### Summary
+### usd odo to develop and build application
+
+```
+mvn package
+odo create java backend --binary target/xxxxx.jar
+```
+
+### summary
 ```
 oc new-app <image:tag>~<source-code> --name <name>: Deploy an application from source code hosted on a Git repository using the specified S2I builder image.
 
