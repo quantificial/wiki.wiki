@@ -45,6 +45,11 @@ this can be done through source-to-image S2I, it is a tools of openshift to prod
 - input the github source url
 
 
+### select resource by label
+```
+$ oc get all --selector [label]=[value]
+```
+
 ## Resources
 
 minishift
