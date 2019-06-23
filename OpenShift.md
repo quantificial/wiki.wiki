@@ -19,7 +19,9 @@ oc whoami
 
 - create the project
 - add to the project
-  - use sample image openshiftroadshow/parksmap-katacoda:1.0.0 to create the 
+  - use sample image openshiftroadshow/parksmap-katacoda:1.0.0 to create the pod
+
+further using console command to check the status
 
 ```
 $ oc project myproject
