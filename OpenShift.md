@@ -50,6 +50,14 @@ this can be done through source-to-image S2I, it is a tools of openshift to prod
 $ oc get all --selector [label]=[value]
 ```
 
+### deploy application from source by using command line
+```
+$oc new-app python:latest~https://github.com/openshift-katacoda/blog-django-py --name blog
+
+$oc new-app https://github.com/openshift-katacoda/blog-django-py --name blog2
+```
+
+
 ## Resources
 
 minishift
