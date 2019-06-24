@@ -1,4 +1,17 @@
-## Information
+## Quick Start
+
+WebSphere Docker Tutorial
+
+https://github.com/WASdev/ci.docker.tutorials
+
+IBM WebSphere Application Server (WAS) V9.0 Tutorial
+
+https://mindmajix.com/ibm-was-tutorial
+
+WebSphere Application Server Introduction and Concepts for Beginners (concept of node, node agent, DMGR and cell have been explained in this document)
+
+http://www-01.ibm.com/support/docview.wss?uid=tss1tc000018&aid=1
+
 
 ### Log Location
 ```
