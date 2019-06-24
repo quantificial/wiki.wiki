@@ -4,6 +4,10 @@ https://ithelp.ithome.com.tw/articles/10193232
 
 https://ithelp.ithome.com.tw/articles/10202177
 
+JD Story
+
+https://kubernetes.io/blog/2017/02/inside-jd-com-shift-to-kubernetes-from-openstack/
+
 ### build docker using Dockerfile
 docker build .
 
