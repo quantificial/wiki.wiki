@@ -2,6 +2,10 @@ Apache Kafka is publish-subscribe based fault tolerant messaging system.
 
 ## Resources
 
+Kafka in a nutshell
+
+https://sookocheff.com/post/kafka/kafka-in-a-nutshell/
+
 Basic Tutorial
 
 https://www.tutorialspoint.com/apache_kafka/index.htm
