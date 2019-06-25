@@ -9,3 +9,7 @@ https://www.tutorialspoint.com/apache_kafka/index.htm
 Partition and Factors
 
 https://www.quora.com/Whats-the-difference-between-partition-number-and-replication-factor-in-Kafka
+
+How to Set Up Kafka
+
+https://dzone.com/articles/kafka-setup
