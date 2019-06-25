@@ -1,5 +1,14 @@
 Apache Kafka is publish-subscribe based fault tolerant messaging system.
 
+## Quick Start
+
+setup zookeeper and use the port 2181
+setup kafka server and use the port 9092 and also connect to the zookeeper
+
+demo springboot program
+
+https://github.com/quantificial/demo-kafka
+
 ## Resources
 
 Kafka in a nutshell
