@@ -13,3 +13,7 @@ https://www.quora.com/Whats-the-difference-between-partition-number-and-replicat
 How to Set Up Kafka
 
 https://dzone.com/articles/kafka-setup
+
+How to Setup Kafka Cluster
+
+https://dzone.com/articles/how-to-setup-kafka-cluster
