@@ -101,6 +101,9 @@ https://codesandbox.io/s/new
 * [Kubernetes](Kubernetes)
 * [OpenShift](OpenShift)
 
+### Virtualization
+* [ESXi](ESXi)
+
 ## Games Development
 …
 
