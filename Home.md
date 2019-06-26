@@ -134,3 +134,8 @@ https://wiki.kshuang.xyz/doku.php/start
 Master Card Integration
 
 https://ap-gateway.mastercard.com/api/documentation/integrationGuidelines/hostedSession/integrationModelHostedSession.html
+
+SSL Security Test Tools
+
+https://www.ssllabs.com/ssltest/index.html
+
