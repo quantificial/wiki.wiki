@@ -139,3 +139,7 @@ SSL Security Test Tools
 
 https://www.ssllabs.com/ssltest/index.html
 
+Test API
+
+https://reqres.in/
+
