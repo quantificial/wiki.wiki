@@ -90,6 +90,10 @@ oc get pods --watch: Monitor any activity related to pods in the project. This w
 
 ## Resources
 
+理解OpenShift（1）：网络之 Router 和 Route
+
+https://www.cnblogs.com/sammyliu/p/10013461.html
+
 minishift
 
 https://www.okd.io/minishift/
