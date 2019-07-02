@@ -149,3 +149,11 @@ http://www.codejava.net/frameworks/spring/spring-mvc-with-jdbctemplate-example
 https://stackoverflow.com/questions/7152829/classpathxmlapplicationcontext-cannot-find-the-xml-file
 
 spring bean xml and connection properties files location
+
+從零開始通過 Artifactory 搭建公網的 maven 倉庫
+
+https://www.itread01.com/articles/1498723209.html
+
+How to setup new local artifactory for maven?
+
+https://stackoverflow.com/questions/14657957/how-to-setup-new-local-artifactory-for-maven
