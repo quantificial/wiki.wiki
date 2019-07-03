@@ -159,3 +159,7 @@ https://www.itread01.com/articles/1498723209.html
 How to setup new local artifactory for maven?
 
 https://stackoverflow.com/questions/14657957/how-to-setup-new-local-artifactory-for-maven
+
+如何在不允许联网的环境下使用Maven开发
+
+https://blog.csdn.net/achilles12345/article/details/9263295
