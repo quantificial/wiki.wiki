@@ -148,7 +148,9 @@ download and using jetty-runner
 
 java -jar target/dependency/jetty-runner.jar target/*.war
 ```
+apache-jetty connection
 
+https://wiki.eclipse.org/Jetty/Tutorial/Apache#Configuring_mod_proxy_http
 
 ### Reference Links
 
