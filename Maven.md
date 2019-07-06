@@ -98,6 +98,29 @@ https://stackoverflow.com/questions/6111408/maven2-missing-artifact-but-jars-are
 
 https://stackoverflow.com/questions/14807869/eclipse-does-not-recognize-existing-resolved-maven-dependencies
 
+### Using Jetty
+
+need to apply and use the maven jetty plugin
+
+```
+      <!-- jetty-maven-plugin -->
+      <plugin>
+        <groupId>org.eclipse.jetty</groupId>
+        <artifactId>jetty-maven-plugin</artifactId>
+        <version>${jetty-maven-plugin.version}</version>
+        <configuration>
+          <scanIntervalSeconds>5</scanIntervalSeconds>
+          <httpConnector>
+            <port>9090</port>
+          </httpConnector>
+          <webApp>
+            <contextPath>/codenotfound</contextPath>
+          </webApp>
+        </configuration>
+      </plugin>
+```
+
+
 ### Reference Links
 
 Web Development Tutorial
