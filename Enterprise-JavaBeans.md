@@ -7,3 +7,7 @@
 EJB 3 : Eclipse + Maven 3 + Wildfly 9
 
 http://letsprog.com/ejb-3-2-eclipse-maven-3-wildfly-9/
+
+Integration Guide for Spring and EJB
+
+https://www.baeldung.com/spring-ejb
