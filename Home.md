@@ -12,6 +12,7 @@ https://codesandbox.io/s/new
 * [React Native](React-Native)
 * [RxJS](RxJS)
 * [JSF](JSF)
+* [Struts2](Struts2)
 * [JQuery](JQuery)
 * [JavaScript](JavaScript)
 * [Lodash](Lodash)
