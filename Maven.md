@@ -120,6 +120,35 @@ need to apply and use the maven jetty plugin
       </plugin>
 ```
 
+download and using jetty-runner
+
+```
+      <!-- jetty-runner -->
+      <plugin>
+          <groupId>org.apache.maven.plugins</groupId>
+          <artifactId>maven-dependency-plugin</artifactId>
+          <version>2.3</version>
+          <executions>
+            <execution>
+              <phase>package</phase>
+              <goals><goal>copy</goal></goals>
+              <configuration>
+                <artifactItems>
+                  <artifactItem>
+                    <groupId>org.eclipse.jetty</groupId>
+                    <artifactId>jetty-runner</artifactId>
+                    <version>9.3.3.v20150827</version>
+                    <destFileName>jetty-runner.jar</destFileName>
+                  </artifactItem>
+                </artifactItems>
+              </configuration>
+            </execution>
+          </executions>
+        </plugin>
+
+java -jar target/dependency/jetty-runner.jar target/*.war
+```
+
 
 ### Reference Links
 
