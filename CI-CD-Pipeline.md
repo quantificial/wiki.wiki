@@ -11,7 +11,7 @@
   * Maven installation
 * Plugin Manager
   * install the required plugin
-  * need to install the ssh, maven integration etc... , plugins
+  * need to install the ssh, maven integration, Publish Over SSH, Deploy WebLogic, WildFly Deployer, etc... , plugins
 
 
 ### Jenkins Project Setup
