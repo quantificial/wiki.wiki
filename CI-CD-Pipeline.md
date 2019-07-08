@@ -82,6 +82,10 @@ jenkins自動部署到tomcat/weblogic
 
 https://www.itread01.com/content/1548659193.html
 
+Jenkins——应用篇——插件使用——Publish over SSH
+
+https://blog.csdn.net/houyefeng/article/details/51027885
+
 Jenkins and Ansible 30 Days
 
 https://ithelp.ithome.com.tw/articles/10193903
