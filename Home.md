@@ -5,7 +5,7 @@ Code Sand Box Editor (Front End)
 
 https://codesandbox.io/s/new
 
-Bash Alias
+bash alias
 
 `alias p="cd /home/users/projects"`
 
