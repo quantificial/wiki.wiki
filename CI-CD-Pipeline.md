@@ -77,6 +77,10 @@ This is a plugin that makes JVM bypass all the HTTPS certificate checks. Conveni
 
 ## Resources
 
+jenkins自動部署到tomcat/weblogic
+
+https://www.itread01.com/content/1548659193.html
+
 Jenkins and Ansible 30 Days
 
 https://ithelp.ithome.com.tw/articles/10193903
