@@ -4,6 +4,11 @@ Vagrant is a tool for building and managing virtual machine environments in a si
 
 https://www.vagrantup.com/downloads.html
 
+
+Oracle Boxes Port Forward
+EM: https://localhost:5500/
+Database Port: 1521
+
 ## Resources
 
 Oracle Boxes
