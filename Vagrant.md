@@ -9,6 +9,20 @@ Oracle Boxes Port Forward
 EM: https://localhost:5500/
 Database Port: 1521
 
+how to use x-windows, comment the lines below from Vagrantfile
+```
+config.vm.provider :virtualbox do |vb|
+  vb.gui = true
+end
+```
+
+and then vagrant ssh and run the following commands
+```
+sudo apt-get update
+sudo apt-get install xfce4
+sudo startxfce4&
+```
+
 ## Resources
 
 Oracle Boxes
