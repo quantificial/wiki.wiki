@@ -112,6 +112,7 @@ bash alias
 
 ### Virtualization
 * [ESXi](ESXi)
+* [Vagrant](Vagrant)
 
 ## Games Development
 …
