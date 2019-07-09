@@ -19,3 +19,6 @@ How to setup oracle box
 
 https://dzone.com/articles/creating-an-oracle-database-vagrant-box
 
+如何安装具有GUI(gnome,kde,…)的Vagrant Linux盒？
+
+https://codeday.me/bug/20190505/1058703.html
