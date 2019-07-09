@@ -6,7 +6,9 @@ https://www.vagrantup.com/downloads.html
 
 
 Oracle Boxes Port Forward
+
 EM: https://localhost:5500/
+
 Database Port: 1521
 
 how to use x-windows, comment the lines below from Vagrantfile
