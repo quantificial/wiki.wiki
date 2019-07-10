@@ -1,4 +1,5 @@
-## Spring Boot
+
+## Quick Start
 
 Spring Session Redis - Distributed Model
 
