@@ -26,6 +26,31 @@ Grant Privileges
 
 https://blogs.oracle.com/sql/how-to-create-users-grant-them-privileges-and-remove-them-in-oracle-database
 
+
+Samples
+
+```
+
+ select tablespace_name, con_id from cdb_tablespaces;
+ 
+ show pdbs;
+ 
+ alter session set container=ORCLPDB1;
+ 
+ SHOW CON_NAME;
+ select * from user_tables where table_name like 'abc%';
+ -- create tablespace PDBDATA datafile '/home/oracle/PDBDATA.dbf' size 100M autoextend on next 1M maxsize 1000M extent management local;
+ -- conn u_test/abcd1234@//localhost:1521/ORCLPDB1
+
+grant create table to u_test;
+
+grant select on ORCLPDB1 to u_test;
+
+grant all on abc to u_test;
+ 
+
+```
+
 ### Disk Full Issues
 
 symptom
