@@ -22,6 +22,10 @@ Use SQL Developer to create PDB Database
 
 https://dbaontap.com/2017/03/02/use-sql-developer-to-create-a-pdb-database-12cr2/
 
+Grant Privileges
+
+https://blogs.oracle.com/sql/how-to-create-users-grant-them-privileges-and-remove-them-in-oracle-database
+
 ### Disk Full Issues
 
 symptom
