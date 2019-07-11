@@ -38,3 +38,11 @@ https://dzone.com/articles/creating-an-oracle-database-vagrant-box
 如何安装具有GUI(gnome,kde,…)的Vagrant Linux盒？
 
 https://codeday.me/bug/20190505/1058703.html
+
+Day 26 Vagrant 構建及配置虛擬環境
+
+https://ithelp.ithome.com.tw/articles/10205780
+
+[Day 03] Vagrant 基本設定
+
+https://ithelp.ithome.com.tw/articles/10184915
