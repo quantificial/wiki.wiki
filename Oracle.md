@@ -1,5 +1,17 @@
 ## Information
 
+## Quick Start
+
+Use vagrant to provision the oracle 12c
+
+https://github.com/oracle/vagrant-boxes/tree/master/OracleDatabase
+
+install the oracle step by step
+
+https://blog.xuite.net/towns/hc/318363818-Oracle+DB+12c+%E6%9E%B6%E8%A8%AD%E6%B8%AC%E8%A9%A6
+
+
+
 ### Disk Full Issues
 
 symptom
