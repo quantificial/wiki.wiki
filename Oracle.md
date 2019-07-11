@@ -14,6 +14,8 @@ PDB
 
 https://oracle-base.com/articles/12c/multitenant-default-tablespace-clause-12cr2
 
+https://mistech.pixnet.net/blog/post/290787182-oracle-database-12c-%E5%BB%BA%E7%AB%8B%E5%B8%B3%E8%99%9F
+
 ### Disk Full Issues
 
 symptom
