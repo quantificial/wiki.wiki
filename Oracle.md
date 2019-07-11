@@ -16,6 +16,8 @@ https://oracle-base.com/articles/12c/multitenant-default-tablespace-clause-12cr2
 
 https://mistech.pixnet.net/blog/post/290787182-oracle-database-12c-%E5%BB%BA%E7%AB%8B%E5%B8%B3%E8%99%9F
 
+https://dba.stackexchange.com/questions/159745/ora-00959-tablespace-does-not-exist-but-i-can-see-it-in-select
+
 ### Disk Full Issues
 
 symptom
