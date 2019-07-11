@@ -18,6 +18,10 @@ https://mistech.pixnet.net/blog/post/290787182-oracle-database-12c-%E5%BB%BA%E7%
 
 https://dba.stackexchange.com/questions/159745/ora-00959-tablespace-does-not-exist-but-i-can-see-it-in-select
 
+Use SQL Developer to create PDB Database
+
+https://dbaontap.com/2017/03/02/use-sql-developer-to-create-a-pdb-database-12cr2/
+
 ### Disk Full Issues
 
 symptom
