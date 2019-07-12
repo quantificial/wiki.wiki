@@ -1,6 +1,6 @@
 ## Quick Start
 
-configurate the users
+configure the users
 
 ```
 tomcat-user.xml
