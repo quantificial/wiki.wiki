@@ -64,3 +64,6 @@ Spring Boot中使用LDAP来统一管理用户信息
 
 http://blog.didispace.com/spring-boot-ldap-user/
 
+LDAP Authentication with Spring Boot
+
+https://medium.com/@lejinkr/ldap-authentication-with-spring-boot-7b2d3fd08277
