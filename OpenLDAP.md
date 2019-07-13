@@ -71,3 +71,7 @@ https://medium.com/@lejinkr/ldap-authentication-with-spring-boot-7b2d3fd08277
 Password Encoder
 
 https://dzone.com/articles/password-encoder-migration-with-spring-security-5
+
+Guide to Spring Data LDAP
+
+https://www.baeldung.com/spring-data-ldap
