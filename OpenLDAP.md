@@ -67,3 +67,7 @@ http://blog.didispace.com/spring-boot-ldap-user/
 LDAP Authentication with Spring Boot
 
 https://medium.com/@lejinkr/ldap-authentication-with-spring-boot-7b2d3fd08277
+
+Password Encoder
+
+https://dzone.com/articles/password-encoder-migration-with-spring-security-5
