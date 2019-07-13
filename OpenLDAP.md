@@ -29,6 +29,12 @@ ldappasswd -H ldap://ipaddress -x -D "uid=root,cn=users,dc=localhost" -W -S "uid
 ldappasswd -H ldap://ipadderss -x -D "uid=test2,cn=users,dc=localhost" -W -S "uid=test2,cn=users,dc=localhost"
 ```
 
+List the groups in which the user belongs to
+
+```
+ldapsearch -h ipaddress -x -b "dc=localhost" "(&(cn=*)(memberUid=test2))" dn
+``` 
+
 ## Resources
 
 我花了一个五一终于搞懂了OpenLDAP
