@@ -13,10 +13,11 @@ ldapsearch -xLLL uid=test1 -b dc=localhost -H ldap://192.168.1.188 dn uid gecos 
 
 ```
 
-Lightweight LDAP Browser
+**Lightweight LDAP Browser**
+
 https://www.ldapadministrator.com/download.htm
 
-use ldap admin to change password
+**Use ldap admin to change password**
 
 ```
 vagrant@ubuntu1804:~$ ldappasswd -H ldap://ipaddress -x -D "uid=root,cn=users,dc=localhost" -W -S "uid=test2,cn=users,dc=localhost"
