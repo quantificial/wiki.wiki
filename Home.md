@@ -56,7 +56,7 @@ bash alias
 * [Ambassador](Ambassador)
 * [Go Language](Go-Language)
 * [Kong](Kong)
-* [OpenLDAP](OpenLDAP)
+
 
 ## Database & Servers
 * [NoSQL](NoSQL)
@@ -73,7 +73,7 @@ bash alias
 * [Neo4J](Neo4J)
 * [Nginx](Nginx)
 * [Tomcat](Tomcat)
-* [Synology LDAP](Synology-LDAP)
+* [OpenLDAP](OpenLDAP)
 
 ## DevOps
 
