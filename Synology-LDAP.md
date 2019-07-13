@@ -9,6 +9,9 @@ ldapsearch -xLLL uid=test1 -b dc=localhost -H ldap://192.168.1.188 dn uid gecos 
 
 ```
 
+Lightweight LDAP Browser
+https://www.ldapadministrator.com/download.htm
+
 ## Resources
 
 Using LDAP on Synology
