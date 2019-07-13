@@ -20,9 +20,14 @@ https://www.ldapadministrator.com/download.htm
 **Use LDAP admin to change password**
 
 ```
-vagrant@ubuntu1804:~$ ldappasswd -H ldap://ipaddress -x -D "uid=root,cn=users,dc=localhost" -W -S "uid=test2,cn=users,dc=localhost"
+ldappasswd -H ldap://ipaddress -x -D "uid=root,cn=users,dc=localhost" -W -S "uid=test2,cn=users,dc=localhost"
 ```
 
+**Change LDAP user password by providing the previous password**
+
+```
+ldappasswd -H ldap://ipadderss -x -D "uid=test2,cn=users,dc=localhost" -W -S "uid=test2,cn=users,dc=localhost"
+```
 
 ## Resources
 
