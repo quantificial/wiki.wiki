@@ -47,6 +47,9 @@ Apache Directory
 
 https://directory.apache.org/studio/download/download-windows.html
 
+使用Ubuntu Server架設LDAP伺服器
+
+https://magiclen.org/ubuntu-server-ldap/
 
 Using LDAP on Synology
 
