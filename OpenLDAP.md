@@ -59,3 +59,8 @@ https://www.synology.com/zh-tw/knowledgebase/DSM/help/DirectoryServer/ldap_serve
 How To Change Account Passwords on an OpenLDAP Server
 
 https://www.digitalocean.com/community/tutorials/how-to-change-account-passwords-on-an-openldap-server
+
+Spring Boot中使用LDAP来统一管理用户信息
+
+http://blog.didispace.com/spring-boot-ldap-user/
+
