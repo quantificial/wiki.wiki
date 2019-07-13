@@ -25,6 +25,11 @@ sudo apt-get install xfce4
 sudo startxfce4&
 ```
 
+
+Install landrush that is a simple dns server and is able to help for the lookup of host and guest
+
+https://github.com/vagrant-landrush/landrush
+
 ## Resources
 
 Oracle Boxes
