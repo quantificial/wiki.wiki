@@ -9,8 +9,6 @@ https://github.com/fivetanley/vagrant-ldap-vm
 ```
 ldapsearch -x uid=test1 -b dc=localhost -H ldap://192.168.1.188
 ldapsearch -xLLL uid=test1 -b dc=localhost -H ldap://192.168.1.188 dn uid gecos memberOf gidNumber homeDirectory loginShell
-
-
 ```
 
 **Lightweight LDAP Browser**
