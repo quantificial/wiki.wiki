@@ -1,10 +1,10 @@
 ## Quick Start
 
-Vagrant LDAP VM
+**Vagrant LDAP VM**
 
 https://github.com/fivetanley/vagrant-ldap-vm
 
-LDAP Query
+**LDAP Query**
 
 ```
 ldapsearch -x uid=test1 -b dc=localhost -H ldap://192.168.1.188
@@ -17,7 +17,7 @@ ldapsearch -xLLL uid=test1 -b dc=localhost -H ldap://192.168.1.188 dn uid gecos 
 
 https://www.ldapadministrator.com/download.htm
 
-**Use ldap admin to change password**
+**Use LDAP admin to change password**
 
 ```
 vagrant@ubuntu1804:~$ ldappasswd -H ldap://ipaddress -x -D "uid=root,cn=users,dc=localhost" -W -S "uid=test2,cn=users,dc=localhost"
