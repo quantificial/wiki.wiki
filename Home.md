@@ -5,9 +5,19 @@ Code Sand Box Editor (Front End)
 
 https://codesandbox.io/s/new
 
-bash alias
+bash quick alias
 
 `alias p="cd /home/users/projects"`
+
+netstat
+
+`sudo netstat -tulnp`
+
+dig
+
+`dig aaaa www.google.com @8.8.8.8 +trace +short`
+
+`dig -x 8.8.8.8 +short`
 
 ## Front-End Items
 

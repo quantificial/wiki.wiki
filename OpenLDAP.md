@@ -33,6 +33,13 @@ ldappasswd -H ldap://ipadderss -x -D "uid=test2,cn=users,dc=localhost" -W -S "ui
 ldapsearch -h ipaddress -x -b "dc=localhost" "(&(cn=*)(memberUid=test2))" dn
 ``` 
 
+**slapcat這個指令可以將目前slapd資料庫有的資料輸出，產生出LDIF檔案。LDIF檔案可以再透過slapadd指令來輸入至slapd資料庫中。***
+
+```
+sudo slapcat
+sudo slapcat -a "entryDN:dnSubtreeMatch:=cn=admin,dc=monk,dc=org"
+```
+
 ## Resources
 
 ### LDAP Administration
@@ -82,3 +89,11 @@ https://www.baeldung.com/spring-data-ldap
 OpenLDAP使用疑惑解答及使用Java完成LDAP身份认证
 
 https://www.cnblogs.com/lanxuezaipiao/p/3664676.html
+
+How to configure LDAP Authentication using Spring Boot
+
+https://www.opencodez.com/java/configure-ldap-authentication-using-spring-boot.htm
+
+How to use Spring Security to authenticate users with Microsoft Active Directory
+
+https://medium.com/@viraj.rajaguru/how-to-use-spring-security-to-authenticate-with-microsoft-active-directory-1caff11c57f2
