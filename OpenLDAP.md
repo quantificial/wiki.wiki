@@ -39,9 +39,7 @@ ldapsearch -h ipaddress -x -b "dc=localhost" "(&(cn=*)(memberUid=test2))" dn
 
 https://segmentfault.com/a/1190000014683418
 
-OpenLDAP使用疑惑解答及使用Java完成LDAP身份认证
 
-https://www.cnblogs.com/lanxuezaipiao/p/3664676.html
 
 Apache Directory
 
@@ -63,6 +61,8 @@ How To Change Account Passwords on an OpenLDAP Server
 
 https://www.digitalocean.com/community/tutorials/how-to-change-account-passwords-on-an-openldap-server
 
+### Spring Boot
+
 Spring Boot中使用LDAP来统一管理用户信息
 
 http://blog.didispace.com/spring-boot-ldap-user/
@@ -78,3 +78,7 @@ https://dzone.com/articles/password-encoder-migration-with-spring-security-5
 Guide to Spring Data LDAP
 
 https://www.baeldung.com/spring-data-ldap
+
+OpenLDAP使用疑惑解答及使用Java完成LDAP身份认证
+
+https://www.cnblogs.com/lanxuezaipiao/p/3664676.html
