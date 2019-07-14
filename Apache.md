@@ -13,15 +13,15 @@ LoadModule proxy_http_module modules/mod_proxy_http.so
 Create Virtual Host
 ```
 <VirtualHost *:80>
-ServerName aaa.davidou.org
+ServerName test1.local
 ProxyRequests off
 <Proxy *>
 Order allow,deny
 Allow from all
 </Proxy>
 
-ProxyPass / http://192.168.0.100/
-ProxyPassReverse / http://192.168.0.100/
+ProxyPass /test http://192.168.0.8/test
+ProxyPassReverse /test http://192.168.0.8/test
 ProxyPreserveHost on
 </VirtualHost>
 ```
