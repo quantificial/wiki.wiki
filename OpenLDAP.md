@@ -35,11 +35,11 @@ ldapsearch -h ipaddress -x -b "dc=localhost" "(&(cn=*)(memberUid=test2))" dn
 
 ## Resources
 
+### LDAP Administration
+
 我花了一个五一终于搞懂了OpenLDAP
 
 https://segmentfault.com/a/1190000014683418
-
-
 
 Apache Directory
 
@@ -53,7 +53,7 @@ Using LDAP on Synology
 
 https://blogging.dragon.org.uk/using-ldap-on-synology/
 
-synology tutorial
+Synology tutorial
 
 https://www.synology.com/zh-tw/knowledgebase/DSM/help/DirectoryServer/ldap_server
 
