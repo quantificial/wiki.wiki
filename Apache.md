@@ -1,6 +1,12 @@
 ## Quick Start
 
-Install XAMMP in windows
+Install XAMMP in windows for apache testing
+
+https://www.apachefriends.org/index.html
+
+Windows Host File
+
+`C:\WINDOWS\system32\drivers\etc\hosts`
 
 ### Reverse Proxy
 
@@ -13,22 +19,33 @@ LoadModule proxy_http_module modules/mod_proxy_http.so
 Create Virtual Host
 ```
 <VirtualHost *:80>
-ServerName test1.local
-ProxyRequests off
-<Proxy *>
-Order allow,deny
-Allow from all
-</Proxy>
+	ServerName test1.local
+	ProxyRequests off
+	ProxyVia Off
+	ProxyPreserveHost On
+	AllowEncodedSlashes NoDecode
 
-ProxyPass /test http://192.168.0.8/test
-ProxyPassReverse /test http://192.168.0.8/test
-ProxyPreserveHost on
+	<Proxy *>
+		Order allow,deny
+		Allow from all
+	</Proxy>
+
+ProxyPass /demo/ http://127.0.0.1:8080/demo/ nocanon
+ProxyPassReverse /demo/ http://127.0.0.1:8080/demo/
+
+#ProxyPass / http://127.0.0.1:8080/demo/
+#ProxyPassReverse / http://myserverurl.org:8080/myapplication/
+
 </VirtualHost>
 ```
-
 
 ## Resources
 
 REVERSE PROXY 反向代理設定
 
 http://blog.davidou.org/archives/1334
+
+Using Jetty with an Apache Proxy
+
+https://help.percussion.com/rhythmyx/implementation/jetty/using-jetty-with-an-apache-proxy.html
+
