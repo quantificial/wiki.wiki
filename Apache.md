@@ -49,3 +49,6 @@ Using Jetty with an Apache Proxy
 
 https://help.percussion.com/rhythmyx/implementation/jetty/using-jetty-with-an-apache-proxy.html
 
+Apache as Reverse Proxy with SSL
+
+https://ubuntuforums.org/showthread.php?t=2064909
