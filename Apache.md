@@ -79,7 +79,14 @@ CustomLog "C:/xampp/apache/logs/ssl_request.log" \
 </VirtualHost>   
 ```
 
+### SSL Reverse Proxy
 
+Similar to non-SSL page and just need to set the ProxyPass in the httpd-ssl.conf
+
+```
+    ProxyPass /demo http://127.0.0.1:8080/
+    ProxyPassReverse /demo http://127.0.0.1:8080/
+```
 ## Resources
 
 REVERSE PROXY 反向代理設定
