@@ -101,3 +101,8 @@ https://www.opencodez.com/java/configure-ldap-authentication-using-spring-boot.h
 How to use Spring Security to authenticate users with Microsoft Active Directory
 
 https://medium.com/@viraj.rajaguru/how-to-use-spring-security-to-authenticate-with-microsoft-active-directory-1caff11c57f2
+
+
+trust ssl certificate
+
+http://roufid.com/java-ldap-ssl-authentication/
