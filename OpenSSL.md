@@ -78,7 +78,7 @@ openssl x509 -in cert.crt -inform der -outform pem -out cert.pem
 
 cp id_rsa* to some backup folders
 
-## generate the key
+## generate the key for the ssh access
 
 ```
 ssh-keygen -t rsa -C "your_email@example.com"
