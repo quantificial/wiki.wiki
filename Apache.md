@@ -41,6 +41,44 @@ ProxyPassReverse /demo/ http://127.0.0.1:8080/demo/
 
 ### Enable SSL
 
+Listen 443
+
+and set the private key and also the crt
+
+```
+<VirtualHost _default_:443>
+
+DocumentRoot "C:/xampp/htdocs"
+ServerName www.example.com:443
+ServerAdmin admin@example.com
+ErrorLog "C:/xampp/apache/logs/error.log"
+TransferLog "C:/xampp/apache/logs/access.log"
+
+SSLEngine on
+
+#   Server Certificate:
+SSLCertificateFile "conf/ssl.crt/private.crt"
+
+#   Server Private Key:
+SSLCertificateKeyFile "conf/ssl.key/private.key"
+
+<FilesMatch "\.(cgi|shtml|phtml|php)$">
+    SSLOptions +StdEnvVars
+</FilesMatch>
+<Directory "C:/xampp/apache/cgi-bin">
+    SSLOptions +StdEnvVars
+</Directory>
+
+BrowserMatch "MSIE [2-5]" \
+         nokeepalive ssl-unclean-shutdown \
+         downgrade-1.0 force-response-1.0
+
+CustomLog "C:/xampp/apache/logs/ssl_request.log" \
+          "%t %h %{SSL_PROTOCOL}x %{SSL_CIPHER}x \"%r\" %b"
+
+</VirtualHost>   
+```
+
 
 ## Resources
 
