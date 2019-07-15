@@ -48,6 +48,10 @@ sudo slapcat -a "entryDN:dnSubtreeMatch:=cn=admin,dc=monk,dc=org"
 
 https://segmentfault.com/a/1190000014683418
 
+LDAP 安裝、設定、管理
+
+https://blog.xuite.net/towns/hc/81677540-LDAP+%E5%AE%89%E8%A3%9D%E3%80%81%E8%A8%AD%E5%AE%9A%E3%80%81%E7%AE%A1%E7%90%86+
+
 Apache Directory
 
 https://directory.apache.org/studio/download/download-windows.html
