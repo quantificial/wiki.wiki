@@ -9,6 +9,10 @@ HTTPS using Self-Signed Certificate in Spring Boot
 
 https://www.baeldung.com/spring-boot-https-self-signed-certificate
 
+Configure SSL Certificate with Spring Boot
+
+https://medium.com/@JavaArchitect/configure-ssl-certificate-with-spring-boot-b707a6055f3
+
 Spring Session Redis - Distributed Model
 
 https://my.oschina.net/wangmengjun/blog/816571
