@@ -71,6 +71,11 @@ DER to PEM
 openssl x509 -in cert.crt -inform der -outform pem -out cert.pem
 ```
 
+convert the crt and private key to PKCS12 format
+```
+openssl pkcs12 -export -in certificate.crt -inkey private.key -name testname -out output.p12
+```
+
 * Generate Key for SSH Access
   * existing key in ~/.ssh/id_*
 * it could be re-used
