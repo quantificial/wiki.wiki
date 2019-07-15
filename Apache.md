@@ -52,3 +52,7 @@ https://help.percussion.com/rhythmyx/implementation/jetty/using-jetty-with-an-ap
 Apache as Reverse Proxy with SSL
 
 https://ubuntuforums.org/showthread.php?t=2064909
+
+在Apache上設定安裝SSL憑證(XAMPP)
+
+https://blog.hahasmile.com/%E5%9C%A8apache%E4%B8%8A%E8%A8%AD%E5%AE%9A%E5%AE%89%E8%A3%9Dssl%E6%86%91%E8%AD%89/
