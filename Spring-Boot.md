@@ -1,6 +1,10 @@
 
 ## Quick Start
 
+HTTPS using Self-Signed Certificate in Spring Boot
+
+https://www.baeldung.com/spring-boot-https-self-signed-certificate
+
 Spring Session Redis - Distributed Model
 
 https://my.oschina.net/wangmengjun/blog/816571
