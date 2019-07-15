@@ -93,6 +93,16 @@ Similar to non-SSL page and just need to set the ProxyPass in the httpd-ssl.conf
     ProxyPass /demo http://127.0.0.1:8080/
     ProxyPassReverse /demo http://127.0.0.1:8080/
 ```
+
+Pass the original client ip address by X-Forwarded-For environment variable
+
+https://stackoverflow.com/questions/50308561/apache-proxy-pass-origin-ip-address-to-destination
+
+
+filter client - Apache 2.4 透過 X-Forwarded-For 阻擋特定 location
+
+https://shazi.info/apache-2-4-%E9%80%8F%E9%81%8E-x-forwarded-for-%E9%98%BB%E6%93%8B%E7%89%B9%E5%AE%9A-location/
+
 ## Resources
 
 REVERSE PROXY 反向代理設定
