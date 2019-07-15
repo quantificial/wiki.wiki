@@ -41,7 +41,13 @@ ProxyPassReverse /demo/ http://127.0.0.1:8080/demo/
 
 ### Enable SSL
 
-Listen 443
+single command to generate self signed certificate
+
+`openssl req -x509 -nodes -sha256 -days 365 -newkey rsa:2048 -keyout private.key -out private.crt`
+
+change the apache ssl configuration file 
+
+`Listen 443`
 
 and set the private key and also the crt
 
