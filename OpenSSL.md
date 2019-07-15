@@ -1,6 +1,8 @@
 
 ## X.509 Public and Private Key - Generate the keys
 
+one single command to generate self signed certificate
+
 `openssl req -x509 -nodes -sha256 -days 365 -newkey rsa:2048 -keyout private.key -out private.crt`
 
 https://stackoverflow.com/questions/16480846/x-509-private-public-key
