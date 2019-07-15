@@ -1,6 +1,10 @@
 
 ## Quick Start
 
+Spring Boot Profiles
+
+https://fanlychie.github.io/post/spring-boot-profiles.html
+
 HTTPS using Self-Signed Certificate in Spring Boot
 
 https://www.baeldung.com/spring-boot-https-self-signed-certificate
