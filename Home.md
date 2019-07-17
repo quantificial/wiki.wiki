@@ -131,15 +131,17 @@ dig
 …
 
 ## Operation System
-…
+...
+
+Install Zsh in Linux or MacOS
+
+https://medium.com/statementdog-engineering/prettify-your-zsh-command-line-prompt-3ca2acc967f
+
+
 
 ## Insurance Application
 * [eBaoTech](eBaoTech)
 * [Integral](Integral)
-
-Install Zsh
-
-https://medium.com/statementdog-engineering/prettify-your-zsh-command-line-prompt-3ca2acc967f
 
 ## Artificial Intelligence & Machine Learning
 * [PyTorch](PyTorch)
