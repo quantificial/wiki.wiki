@@ -22,3 +22,7 @@ https://blog.csdn.net/JeamKing/article/details/77826318
 What is Tomcat default administrator password ?
 
 https://www.mkyong.com/tomcat/tomcat-default-administrator-password/
+
+How do I fix a 65535 bytes limit Stacktrace? 
+
+https://support.assetbank.co.uk/hc/en-gb/articles/115005208888-How-do-I-fix-a-65535-bytes-limit-Stacktrace-
