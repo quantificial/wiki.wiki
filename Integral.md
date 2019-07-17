@@ -13,6 +13,8 @@ In the Left Hand Side, remember to click and fill in the FNA information
 Cash Receipt => Banked Cash => DR from CN => CR LP--Receipt Validation for Code LP (Sacs Code) => Sacs Type - S--Contract Suspense
 
 
+### Tables
+
 
 
 
