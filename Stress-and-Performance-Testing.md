@@ -33,7 +33,7 @@ BeanShell PreProcessorCSRFToken
 name: BeanShell PreProcessorCSRFToken
 ```
 
-```
+```java
 import org.apache.jmeter.protocol.http.control.Header;
 
 sampler.getHeaderManager().removeHeaderNamed("X-XSRF-TOKEN");
