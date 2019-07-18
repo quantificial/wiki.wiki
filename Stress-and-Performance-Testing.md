@@ -9,7 +9,7 @@ Web Application Performance Testing Tools
 * setup the cert in firefox and also set the proxy to use JMeter proxy
 * start the recording and JMeter will be able to log down the request
 
-CRSF Handling (for eSmart Phase1B)
+CRSF Handling 
 
 * User Defined Variables
   * add crsfToken
@@ -45,4 +45,7 @@ Need to download and add plugin manager
 
 * add the jp@gc plugin
 
+for more stress test result
+
+> https://blog.csdn.net/ping523/article/details/64122561
 
