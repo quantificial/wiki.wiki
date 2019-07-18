@@ -26,13 +26,13 @@ dig
 * [React Native](React-Native)
 * [RxJS](RxJS)
 * [JSF](JSF)
-* [PHP](PHP)
 * [Struts2](Struts2)
 * [JQuery](JQuery)
 * [JavaScript](JavaScript)
 * [Lodash](Lodash)
 * [Gulp](Gulp)
 * [Webpack](Webpack)
+* [PHP](PHP)
 * [Resources](Resources)
 
 
