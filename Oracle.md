@@ -18,6 +18,12 @@ exec dbms_xdb_config.sethttpsport(5501);
 Then log in to EM Express using port 5501.
 ```
 
+check em port for pdb
+```
+alter session set container=ORCLPDB1;
+select dbms_xdb_config.gethttpsport() from dual;
+```
+
 PDB
 
 http://www.codedata.com.tw/database/oracle-database-12c-new-features-1/
