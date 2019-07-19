@@ -28,3 +28,7 @@ https://gist.github.com/bladeSk/6294d3266370868601a7d2e50285dbf5
 
 ## Resources
 
+PHP教學: 必學-超強套件管理器composer
+
+https://ithelp.ithome.com.tw/articles/10193632
+
