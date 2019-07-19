@@ -11,7 +11,7 @@ install the oracle step by step
 https://blog.xuite.net/towns/hc/318363818-Oracle+DB+12c+%E6%9E%B6%E8%A8%AD%E6%B8%AC%E8%A9%A6
 
 Configure EM Express at PDB level, for example:
-```
+```sql
 connect / as sysdba
 alter session set container=pdb1;
 exec dbms_xdb_config.sethttpsport(5501);
@@ -19,7 +19,7 @@ Then log in to EM Express using port 5501.
 ```
 
 check em port for pdb
-```
+```sql
 alter session set container=ORCLPDB1;
 select dbms_xdb_config.gethttpsport() from dual;
 ```
