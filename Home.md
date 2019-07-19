@@ -21,6 +21,10 @@ dig
 
 `dig -x 8.8.8.8 +short`
 
+Chocolatey - Windows Package Manager
+
+> https://chocolatey.org/packages/ChocolateyGUI
+
 ## Front-End Items
 
 * [Angular](Angular)
