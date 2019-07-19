@@ -8,6 +8,10 @@ JD Story
 
 https://kubernetes.io/blog/2017/02/inside-jd-com-shift-to-kubernetes-from-openstack/
 
+Setting up a distributed Kubernetes cluster along with Istio service mesh locally with Vagrant and VirtualBox
+
+https://github.com/rootsongjc/kubernetes-vagrant-centos-cluster
+
 ### build docker using Dockerfile
 docker build .
 
