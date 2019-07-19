@@ -4,13 +4,6 @@ Vagrant is a tool for building and managing virtual machine environments in a si
 
 https://www.vagrantup.com/downloads.html
 
-
-Oracle Boxes Port Forward
-
-EM: https://localhost:5500/
-
-Database Port: 1521
-
 how to use x-windows, comment the lines below from Vagrantfile
 ```
 config.vm.provider :virtualbox do |vb|
@@ -29,6 +22,13 @@ sudo startxfce4&
 Install landrush that is a simple dns server and is able to help for the lookup of host and guest
 
 https://github.com/vagrant-landrush/landrush
+
+https://blog.jtclark.ca/2015/07/dns-for-vagrant-installing-the-landrush-plugin-for-vagrant/
+
+
+Oracle Boxes EM Port
+
+> EM: https://localhost:5500/, Database Port: 1521
 
 ## Resources
 
