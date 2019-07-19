@@ -1,9 +1,11 @@
 # Application Development
 ## Tools & Environment
 
-Code Sand Box Editor (Front End)
+Code Sand Box Editor (Angular, React, Vue...)
+> https://codesandbox.io/s/new
 
-https://codesandbox.io/s/new
+PHP CLI
+>https://repl.it/languages/php_cli
 
 bash quick alias
 
