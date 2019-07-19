@@ -12,6 +12,8 @@ https://blog.xuite.net/towns/hc/318363818-Oracle+DB+12c+%E6%9E%B6%E8%A8%AD%E6%B8
 
 PDB
 
+http://www.codedata.com.tw/database/oracle-database-12c-new-features-1/
+
 https://oracle-base.com/articles/12c/multitenant-default-tablespace-clause-12cr2
 
 https://mistech.pixnet.net/blog/post/290787182-oracle-database-12c-%E5%BB%BA%E7%AB%8B%E5%B8%B3%E8%99%9F
