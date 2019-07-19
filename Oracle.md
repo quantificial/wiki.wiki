@@ -24,6 +24,14 @@ alter session set container=ORCLPDB1;
 select dbms_xdb_config.gethttpsport() from dual;
 ```
 
+ORA-01950: no privileges on tablespace 'USERS'
+```sql
+grant resource to u_demo;
+alter user u_demo quota unlimited on PDBDATA;
+```
+
+https://blog.csdn.net/qq_24755999/article/details/70828899
+
 PDB
 
 http://www.codedata.com.tw/database/oracle-database-12c-new-features-1/
