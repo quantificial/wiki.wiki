@@ -64,6 +64,9 @@ grant select on ORCLPDB1 to u_test;
 
 grant all on abc to u_test;
  
+Oracle 用戶、對象權限、系統權限
+
+http://fatlinuxguy.blogspot.com/2012/01/oracle.html
 
 ```
 
@@ -92,7 +95,7 @@ Solution
 
 ### check tablespace
 
-```
+```sql
 select df.tablespace_name "Tablespace",
 totalusedspace "Used MB",
 (df.totalspace - tu.totalusedspace) "Free MB",
