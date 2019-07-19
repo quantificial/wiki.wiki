@@ -42,10 +42,13 @@ Grant Privileges
 
 https://blogs.oracle.com/sql/how-to-create-users-grant-them-privileges-and-remove-them-in-oracle-database
 
+Oracle 用戶、對象權限、系統權限
+
+http://fatlinuxguy.blogspot.com/2012/01/oracle.html
 
 Samples
 
-```
+```sql
 
  select tablespace_name, con_id from cdb_tablespaces;
  
@@ -63,10 +66,6 @@ grant create table to u_test;
 grant select on ORCLPDB1 to u_test;
 
 grant all on abc to u_test;
- 
-Oracle 用戶、對象權限、系統權限
-
-http://fatlinuxguy.blogspot.com/2012/01/oracle.html
 
 ```
 
