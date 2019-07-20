@@ -4,6 +4,13 @@ Vagrant is a tool for building and managing virtual machine environments in a si
 
 https://www.vagrantup.com/downloads.html
 
+setup host name 
+
+`config.vm.hostname = "ldap.local"`
+
+setup port forward
+`config.vm.network :forwarded_port, guest: 80, host: 8080`
+
 how to use x-windows, comment the lines below from Vagrantfile
 ```
 config.vm.provider :virtualbox do |vb|
