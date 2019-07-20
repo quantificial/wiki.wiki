@@ -39,6 +39,10 @@ Oracle Boxes EM Port
 
 ## Resources
 
+MSSQL Box
+
+https://github.com/quantificial/vagrant-sqlserver
+
 Oracle Boxes
 
 https://github.com/oracle/vagrant-boxes
