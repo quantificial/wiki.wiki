@@ -4,6 +4,9 @@ Vagrant is a tool for building and managing virtual machine environments in a si
 
 https://www.vagrantup.com/downloads.html
 
+basic tutorial
+> https://vagrantpi.github.io/2018/02/11/vagrant/
+
 setup host name 
 
 `config.vm.hostname = "ldap.local"`
