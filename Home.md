@@ -134,6 +134,7 @@ Chocolatey - Windows Package Manager
 
 ### Virtualization
 * [ESXi](ESXi)
+* [VirtualBox](VirtualBox)
 * [Vagrant](Vagrant)
 
 ## Games Development
