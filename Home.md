@@ -120,7 +120,6 @@ Chocolatey - Windows Package Manager
 * [Coding Standard](Coding-Standard)
 * [Unit and Integration Testing](Unit-and-Integration-Testing)
 * [Functional Programming](Functional-Programming)
-* [Virtualization](Virtualization)
 * [Xpenology](Xpenology)
 * [OpenVPN](OpenVPN)
 * [Notes](Notes)
