@@ -1,18 +1,37 @@
 ## Quick Start
 
+start consul
 
-start consul in windows / linux
+```shell
+consul agent -server -bootstrap-expect=1 -data-dir=consul-data -ui -bind=127.0.0.1
+```
+
+build the spring boot application service and run more than one instance and also set the environment variable CONSUL_PRODUCER
+
+the service will be registered to the consul
+
+> https://github.com/quantificial/demo-consul-producer
+
+build the client for the testing
+
+> https://github.com/quantificial/demo-consul-client
+
+
+---
+
+
+start consul in windows / linux and in default consul will use port 9500
 
 consul agent -server -bootstrap-expect=1 -data-dir=consul-data -ui -bind=127.0.0.1
 
-consul agent -server -bootstrap-expect 1 -data-dir consul-data -node n1 -u1
+consul agent -server -bootstrap-expect=1 -data-dir consul-data -node n1 -u1
 
-consul agent -server -bootstrap-expect 1 -data-dir consul-data -node=n1 -datacenter=dc1 -ui -bind=127.0.0.1
+consul agent -server -bootstrap-expect=1 -data-dir consul-data -node=n1 -datacenter=dc1 -ui -bind=127.0.0.1
 
 consul members
 
 try register services and perform query
-```
+```shell
 curl -X PUT -d '{"Datacenter": "sz-1", "Node": "mysql-1", "Address": \
 "mysql-1.node.consul","Service": {"Service": "mysql", "tags": ["master","v1"], \
 "Port": 3306}}' http://127.0.0.1:8500/v1/catalog/register
@@ -30,7 +49,7 @@ consul join [ip address]
 
 ### perform services registration and discovery by using com.orbitz.consul
 
-```
+```java
 <dependency>  
      <groupId>com.orbitz.consul</groupId>  
       <artifactId>consul-client</artifactId>  
@@ -52,7 +71,7 @@ svHealth.start();//开始监听服务
 
 dns method for the service lookup, set the dns server as consul server in the docker
 
-```
+```yml
 frontend-1:  
     image: josdirksen/demo-service
     container_name: Frontend1
@@ -79,6 +98,11 @@ PING backend-service.service.consul (10.0.9.8): 56 data bytes
 64 bytes from 10.0.9.8: icmp_seq=0 ttl=64 time=0.809 ms  
 
 ```
+
+
+---
+
+
 
 ## Resources
 
