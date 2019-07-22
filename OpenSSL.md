@@ -38,6 +38,8 @@ basicConstraints=CA:FALSE
 keyUsage = digitalSignature, nonRepudiation, keyEncipherment, dataEncipherment
 ```
 
+command to use custom ca to sign
+
 ```
 # use custom ca to sign the cert
 openssl x509 -req -days 365 -in server.csr -extfile v3.ext -CA rootCA.crt -CAkey rootCA.key -CAcreateserial -out server.crt
@@ -48,13 +50,7 @@ add to windows store
 certutil -addstore -f "ROOT" server.crt
 ```
 
-v3.ext
 
-```
-authorityKeyIdentifier=keyid,issuer
-basicConstraints=CA:FALSE
-keyUsage = digitalSignature, nonRepudiation, keyEncipherment, dataEncipherment
-```
 
 ## Quick generate self signed Key and Certificate
 
