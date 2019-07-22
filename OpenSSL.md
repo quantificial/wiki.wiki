@@ -1,7 +1,7 @@
 
 ## X.509 Public and Private Key - Generate the keys
 
-one single command to generate self signed certificate
+**single command to generate self signed certificate**
 
 `openssl req -x509 -nodes -sha256 -days 365 -newkey rsa:2048 -keyout private.key -out private.crt`
 
@@ -15,7 +15,7 @@ openssl genrsa -out private.key 1024
 openssl req -new -x509 -key private.key -out publickey.cer -days 365
 openssl pkcs12 -export -out public_privatekey.pfx -inkey private.key -in publickey.cer
 
-Generate CSR for CA to Sign
+**Generate CSR for CA to Sign**
 
 ```
 # generate ca root key
@@ -29,11 +29,18 @@ openssl req -new -newkey rsa:2048 -nodes -keyout server.key -out server.csr
 openssl req -x509 -new -newkey rsa:2048 -nodes -keyout server.key -out server.csr -days 365
 ```
 
-Self Sign the key
+**Self Sign the key**
+
+create v3.ext file
+```
+authorityKeyIdentifier=keyid,issuer
+basicConstraints=CA:FALSE
+keyUsage = digitalSignature, nonRepudiation, keyEncipherment, dataEncipherment
+```
 
 ```
 # use custom ca to sign the cert
-openssl x509 -req -days 365 -in server.csr -CA rootCA.crt -CAkey rootCA.key -CAcreateserial -out server.crt
+openssl x509 -req -days 365 -in server.csr -extfile v3.ext -CA rootCA.crt -CAkey rootCA.key -CAcreateserial -out server.crt
 ```
 
 add to windows store
