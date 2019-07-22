@@ -16,6 +16,11 @@ build the client for the testing
 
 > https://github.com/quantificial/demo-consul-client
 
+build the zuul api gateway
+
+> https://github.com/quantificial/demo-consul-api-gateway.git
+> http://www.manongjc.com/article/8181.html
+
 Consul 搭建集群 - use vagrant to provision the machine
 
 > https://segmentfault.com/a/1190000015270309
