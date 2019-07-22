@@ -16,7 +16,7 @@ build the client for the testing
 
 > https://github.com/quantificial/demo-consul-client
 
-Consul 搭建集群
+Consul 搭建集群 - use vagrant to provision the machine
 
 > https://segmentfault.com/a/1190000015270309
 
