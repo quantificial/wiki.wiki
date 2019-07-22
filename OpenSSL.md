@@ -18,8 +18,16 @@ openssl pkcs12 -export -out public_privatekey.pfx -inkey private.key -in publick
 Generate CSR for CA to Sign
 
 ```
+# generate ca root key
+openssl genrsa -des3 -out rootCA.key 4096
+
+# generate ca root crt
+openssl req -x509 -new -nodes -key rootCA.key -sha256 -days 1024 -out rootCA.crt
+
+# generate the required csr
 openssl req -new -newkey rsa:2048 -nodes -keyout server.key -out server.csr
 
+# use custom ca to sign the cert
 openssl req -x509 -new -newkey rsa:2048 -nodes -keyout server.key -out server.csr -days 365
 ```
 
