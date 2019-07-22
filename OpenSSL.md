@@ -26,14 +26,13 @@ openssl req -x509 -new -nodes -key rootCA.key -sha256 -days 1024 -out rootCA.crt
 
 # generate the required csr
 openssl req -new -newkey rsa:2048 -nodes -keyout server.key -out server.csr
-
-# use custom ca to sign the cert
 openssl req -x509 -new -newkey rsa:2048 -nodes -keyout server.key -out server.csr -days 365
 ```
 
 Self Sign the key
 
 ```
+# use custom ca to sign the cert
 openssl x509 -req -days 365 -in server.csr -extfile v3.ext -CA ca_crt.pem -CAkey ca.key -CAcreateserial -out server.crt
 ```
 
