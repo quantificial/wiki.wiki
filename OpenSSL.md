@@ -29,6 +29,11 @@ Self Sign the key
 openssl x509 -req -days 365 -in server.csr -extfile v3.ext -CA ca_crt.pem -CAkey ca.key -CAcreateserial -out server.crt
 ```
 
+add to windows store
+```
+certutil -addstore -f "ROOT" server.crt
+```
+
 v3.ext
 
 ```
