@@ -33,7 +33,7 @@ Self Sign the key
 
 ```
 # use custom ca to sign the cert
-openssl x509 -req -days 365 -in server.csr -extfile v3.ext -CA ca_crt.pem -CAkey ca.key -CAcreateserial -out server.crt
+openssl x509 -req -days 365 -in server.csr -CA rootCA.crt -CAkey rootCA.key -CAcreateserial -out server.crt
 ```
 
 add to windows store
