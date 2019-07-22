@@ -6,7 +6,7 @@ start consul server
 consul agent -server -bootstrap-expect=1 -data-dir=consul-data -ui -bind=127.0.0.1
 ```
 
-build the spring boot application service and run more than one instance and also set the environment variable CONSUL_PRODUCER
+Build the spring boot application service, and set the environment variable CONSUL_PRODUCER which will be used in the demo-consul-producer application and then start more than one instance for services load balancing testing
 
 the service will be registered to the consul
 
