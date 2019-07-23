@@ -1,5 +1,7 @@
 ## Quick Start
 
+use nginx as reverse proxy
+
 edit the config file
 
 run nginx to start the application
@@ -27,6 +29,40 @@ server{
         proxy_max_temp_file_size 0;
     }
 }
+```
+
+setup ssl to use as reverse proxy
+
+```
+    # HTTPS server
+    #
+    server {
+        listen       443 ssl;
+        server_name  localhost;
+
+        ssl_certificate      private.crt;
+        ssl_certificate_key  private.key;
+
+        ssl_session_cache    shared:SSL:1m;
+        ssl_session_timeout  5m;
+
+        ssl_ciphers  HIGH:!aNULL:!MD5;
+        ssl_prefer_server_ciphers  on;
+
+        location / {
+            root   html;
+            index  index.html index.htm;
+			
+			proxy_pass http://localhost:8080;
+			
+			proxy_set_header X-Real-IP $remote_addr;
+        
+			proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+	 
+			proxy_set_header X-Forwarded-Proto $http_x_forwarded_proto;
+			proxy_max_temp_file_size 0;
+        }
+    }
 ```
 ## Resources
 
