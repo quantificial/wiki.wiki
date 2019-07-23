@@ -81,6 +81,7 @@ Chocolatey - Windows Package Manager
 * [Redis](Redis)
 * [Oracle](Oracle)
 * [WebSphere](WebSphere)
+* [WebLogic](WebLogic)
 * [Azure Cloud](Azure-Cloud)
 * [Talend](Talend)
 * [MSSQL](MSSQL)
