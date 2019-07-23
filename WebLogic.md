@@ -19,6 +19,10 @@ access the admin console at https://ip-address:9002/console
 
 ## Resources
 
+Deploy WebLogic docker images using Docker Toolbox and Virtual Box on Windows
+
+https://blog.dbi-services.com/deploy-weblogic-docker-images-using-docker-toolbox-virtual-box-windows/
+
 Docker Weblogic : Run Oracle Weblogic 12c on Docker
 
 https://www.middlewareinventory.com/blog/weblogic-docker/
