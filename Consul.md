@@ -1,6 +1,6 @@
 ## Quick Start
 
-start consul server
+**start consul server in single machine**
 
 ```shell
 consul agent -server -bootstrap-expect=1 -data-dir=consul-data -ui -bind=127.0.0.1
@@ -27,6 +27,19 @@ Consul 搭建集群 - use vagrant to provision the machine
 
 ---
 
+**start consul server in docker**
+
+also use fabio as gateway
+
+```shell
+docker run -d -t -p 8300:8300 -p 8301:8301 -p 8302:8302 -p 8500:8500 -p 8600:8600 --name test-consul consul:1.3.0
+
+docker pull fabiolb/fabio:1.5.5-go1.9.2
+
+docker run -d -t -p 9998:9998 -p 9999:9999 --link test-consul:consul -e 'registry_consul_addr=consul:8500' fabiolb/fabio:1.5.5-go1.9.2
+```
+
+---
 
 start consul in windows / linux and in default consul will use port 9500
 
