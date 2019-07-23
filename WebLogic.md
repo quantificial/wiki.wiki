@@ -15,5 +15,11 @@ $ docker run -d -p 7001:7001 -p 9002:9002 \
       -v $PWD:/u01/oracle/properties store/oracle/weblogic:12.2.1.3
 ```
 
+access the admin console at https://ip-address:9002/console
 
 ## Resources
+
+Docker Weblogic : Run Oracle Weblogic 12c on Docker
+
+https://www.middlewareinventory.com/blog/weblogic-docker/
+
