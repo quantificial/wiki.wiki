@@ -1,5 +1,11 @@
 ## Quick Start
 
+**start consul server in dev mode**
+
+```
+./consul agent -dev -ui -bind=192.168.1.88 -client=0.0.0.0
+```
+
 **start consul server in single machine**
 
 ```shell
