@@ -1,5 +1,8 @@
 ## Quick Start
 
+one than one domain could be created in one oracle weblogic and each domain could contain more than one server, the weblogic server instance)
+
+
 start from docker
 
 create domain.properties with the following information
