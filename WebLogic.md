@@ -1,7 +1,12 @@
 ## Quick Start
 
+**Structure**
+
 one than one domain could be created in one oracle weblogic and each domain could contain more than one server, the weblogic server instance)
 
+each domain contain one special weblogic server instance, it's the managed server.
+
+---
 
 start from docker
 
