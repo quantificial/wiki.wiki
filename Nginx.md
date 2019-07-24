@@ -1,14 +1,18 @@
 ## Quick Start
 
-use nginx as reverse proxy
+to how how to configure NGINX as reverse proxy
 
-edit the config file
+edit the config file, in which located at \conf\nginx.conf
 
+basic operations
+
+```
 run nginx to start the application
 
 run nginx -t to check the syntax
 
 run nginx -s reload to reload the configuration
+```
 
 ```
 # basic setup
