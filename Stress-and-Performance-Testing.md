@@ -7,6 +7,9 @@ install
 
 sudo apt-get install apache2-utils
 
+test 50000 request and 1000 concurrent
+
+`ab -n 50000 -c 1000 http://192.168.1.88:9001/hello `
 
 
 https://www.arthurtoday.com/2015/03/Using-ab-command-to-test-web-page-loading-time-in-ubuntu-linux.html
