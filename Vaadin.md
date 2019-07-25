@@ -8,6 +8,9 @@ https://www.sitepoint.com/building-linear-gradient-mixin-sass/
 
 Eclipse CSS editor support for SCSS files: https://stackoverflow.com/questions/7614612/is-there-an-eclipse-editor-for-sasss-scss-files-or-syntax-coloring-plugin
 
+### Session
+
+https://vaadin.com/tutorials/microservices/high-availability
 
 ### ReactJS
 
