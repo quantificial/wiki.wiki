@@ -35,3 +35,7 @@ Docker Weblogic : Run Oracle Weblogic 12c on Docker
 
 https://www.middlewareinventory.com/blog/weblogic-docker/
 
+Create Spring Boot Application and deployed to WebLogic
+
+https://o7planning.org/en/11901/deploying-spring-boot-application-on-oracle-weblogic-server
+
