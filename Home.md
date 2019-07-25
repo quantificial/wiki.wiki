@@ -1,29 +1,34 @@
 # Application Development
 ## Tools & Environment
 
-Code Sand Box Editor (Angular, React, Vue...)
+**Code Sand Box Editor (Angular, React, Vue...)**
 > https://codesandbox.io/s/new
 
-PHP CLI
+**PHP CLI**
 >https://repl.it/languages/php_cli
 
-bash quick alias
+**Bash Shell Quick Alias**
 
 `alias p="cd /home/users/projects"`
 
-netstat
+**netstat**
 
 `sudo netstat -tulnp`
 
-dig
+**Hosts Table**
+
+C:\WINDOWS\system32\drivers\etc\hosts
+
+**dig**
 
 `dig aaaa www.google.com @8.8.8.8 +trace +short`
 
 `dig -x 8.8.8.8 +short`
 
-Chocolatey - Windows Package Manager
+**Chocolatey - Windows Package Manager**
 
 > https://chocolatey.org/packages/ChocolateyGUI
+
 
 ## Front-End Items
 
