@@ -11,7 +11,7 @@
 
 `alias p="cd /home/users/projects"`
 
-**netstat**
+**Netstat**
 
 `sudo netstat -tulnp`
 
@@ -19,7 +19,7 @@
 
 C:\WINDOWS\system32\drivers\etc\hosts
 
-**dig**
+**Dig**
 
 `dig aaaa www.google.com @8.8.8.8 +trace +short`
 
