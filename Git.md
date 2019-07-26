@@ -83,3 +83,7 @@ https://www.sourcetreeapp.com/
 fix clone git:
 
 https://github.com/componentjs/component/issues/610
+
+rebase vs merge
+
+https://medium.com/datadriveninvestor/git-rebase-vs-merge-cc5199edd77c
