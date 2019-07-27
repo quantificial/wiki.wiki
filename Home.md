@@ -1,34 +1,23 @@
 # Application Development
 ## Tools & Environment
 
-**Code Sand Box Editor (Angular, React, Vue...)**
-> https://codesandbox.io/s/new
+**Code Sand Box Editor (Angular, React, Vue...)** - https://codesandbox.io/s/new
 
-**PHP CLI**
->https://repl.it/languages/php_cli
+**PHP CLI** - https://repl.it/languages/php_cli
 
-**Bash Shell Quick Alias**
+**Bash Shell Quick Alias** - `alias p="cd /home/users/projects"`
 
-`alias p="cd /home/users/projects"`
+**Netstat** - `sudo netstat -tulnp`
 
-**Netstat**
+**Check Memory For All Processes** - display %MEM in first column, PID in second and Command in third 
 
-`sudo netstat -tulnp`
+`ps -eo pmem,pid,cmd | sort -k 1 -nr `
 
-**Hosts Table**
+**Hosts Table** - C:\WINDOWS\system32\drivers\etc\hosts
 
-C:\WINDOWS\system32\drivers\etc\hosts
+**Dig** - `dig aaaa www.google.com @8.8.8.8 +trace +short`, `dig -x 8.8.8.8 +short`
 
-**Dig**
-
-`dig aaaa www.google.com @8.8.8.8 +trace +short`
-
-`dig -x 8.8.8.8 +short`
-
-**Chocolatey - Windows Package Manager**
-
-> https://chocolatey.org/packages/ChocolateyGUI
-
+**Chocolatey - Windows Package Manager** - https://chocolatey.org/packages/ChocolateyGUI
 
 ## Front-End Items
 
