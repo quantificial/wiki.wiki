@@ -10,7 +10,7 @@
 **Hosts Table** |  C:\WINDOWS\system32\drivers\etc\hosts
 **Dig** | `dig aaaa www.google.com @8.8.8.8 +trace +short`, `dig -x 8.8.8.8 +short`
 **Chocolatey - Windows Package Manager** | https://chocolatey.org/packages/ChocolateyGUI
-**cmder**|https://cmder.net/
+**cmder**|https://cmder.net , https://blog.miniasp.com/post/2015/09/27/Useful-tool-Cmder/
 
 
 ## Front-End Items
