@@ -31,6 +31,19 @@ docker run --memory 512MB --name nginx3 -d nginx
 docker run --cpu-period=1000000 --cpu-quota=500000 --name cputest2 -it cento
 ```
 
+### Adhoc Port Mapping
+
+```
+// find container
+docker ps
+
+// find container ip address 
+docker inspect container_name | grep IPAddress
+
+// use iptables to map local port to container port, such as 7101
+iptables -t nat -A  DOCKER -p tcp --dport 7101 -j DNAT --to-destination 172.17.0.3:7101
+```
+
 ### 
 
 
