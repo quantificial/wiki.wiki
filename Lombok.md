@@ -11,7 +11,7 @@ use **@Slf4j** annotation and create **logback-spring.xml** for spring boot to u
 
 `logging.config=classpath:logging-config.xml` # for alternative filename and also applied for profile
 
-```
+```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <configuration scan="true" scanPeriod="60 seconds" debug="false">
 
