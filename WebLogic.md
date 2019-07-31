@@ -39,3 +39,6 @@ Create Spring Boot Application and deployed to WebLogic
 
 https://o7planning.org/en/11901/deploying-spring-boot-application-on-oracle-weblogic-server
 
+Spring Boot : how to deploy on oracle weblogic 12c
+
+https://medium.com/@raphaelrodrigues_74842/spring-boot-2-how-to-deploy-on-oracle-weblogic-12-d28ce9f854e
