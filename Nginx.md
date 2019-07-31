@@ -79,3 +79,9 @@ Hot reload configuration
 https://serverfault.com/questions/378581/nginx-config-reload-without-downtime
 
 service nginx reload or /etc/init.d/nginx reload
+
+Nginx 設定反向代理 Reverse Proxy
+
+https://www.opencli.com/linux/nginx-config-reverse-proxy
+
+
