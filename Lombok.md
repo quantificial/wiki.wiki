@@ -15,10 +15,9 @@ use **@Slf4j** annotation and create **logback-spring.xml** for spring boot to u
 <?xml version="1.0" encoding="UTF-8"?>
 <configuration scan="true" scanPeriod="60 seconds" debug="false">
 
-	<!-- read spring properties file -->
-	<springProperty scope="context" name="logName" source="spring.application.name" defaultValue="localhost"/>
-	<springProperty scope="context" name="portNumber" source="server.port" defaultValue="default"/>
-	
+    <!-- read spring properties file -->
+    <springProperty scope="context" name="logName" source="spring.application.name" defaultValue="localhost"/>
+    <springProperty scope="context" name="portNumber" source="server.port" defaultValue="default"/>
 
     <!--  define the log home directory -->
     <property name="LOG_HOME" value="e://logs"/>
