@@ -7,7 +7,9 @@ https://mvnrepository.com/artifact/org.projectlombok/lombok
 Install the Lombok to the eclipse and include the maven setting to the pom
 
 
-use **@Slf4j** annotation and create **logback-spring.xml** for spring boot to use
+use **@Slf4j** annotation and create **logback-spring.xml** for spring boot to use.
+
+logging.config=classpath:logging-config.xml # for alternative filename and also applied for profile
 
 ```
 <?xml version="1.0" encoding="UTF-8"?>
