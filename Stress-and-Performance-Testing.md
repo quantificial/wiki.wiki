@@ -20,6 +20,9 @@ application server testing using wrk
 
 https://www.jianshu.com/p/f7cb40a8ce22
 
+concurrent 5000, last for 10 minutes and timeout set at 30 second
+
+`./wrk -t 8 -c 5000 -d 10m -T 30s "http://yourhostip:3000/api/test"`
 
 ## Apache JMeter
 
