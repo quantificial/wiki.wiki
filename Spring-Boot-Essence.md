@@ -22,7 +22,15 @@ https://github.com/quantificial/springboot-book-essence
 	}
 ```
 
+**Controller**
 
+```java
+	@RequestMapping("/sayhello.html")
+	@Function()
+	public @ResponseBody String say(String name){
+		return "hello "+name;
+	}
+```
 
 ## Resources
 
