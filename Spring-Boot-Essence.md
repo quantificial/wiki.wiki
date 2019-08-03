@@ -32,6 +32,8 @@ https://github.com/quantificial/springboot-book-essence
 	}
 ```
 
+**Useful Annotation**
+
 ```java
 
 // PostConstruct after Spring init
@@ -40,6 +42,16 @@ public void init() {}
 // call the method before the bean has been destroyed
 @PreDestroy
 public void cleanUp() {}
+
+// Qualifier to reference the bean
+@Service
+@Qualifier("apple")
+public class ExampleBean() {}
+
+@Service
+public AnotherBean() {
+@Qualifier("apple") ExampleBean bean
+}
 ```
 
 
