@@ -32,5 +32,16 @@ https://github.com/quantificial/springboot-book-essence
 	}
 ```
 
+```java
+
+// PostConstruct after Spring init
+@PostConstruct
+public void init() {}
+// call the method before the bean has been destroyed
+@PreDestroy
+public void cleanUp() {}
+```
+
+
 ## Resources
 
