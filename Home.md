@@ -33,6 +33,7 @@
 ## Back-End Items
 
 * [Spring Boot](Spring-Boot)
+* [Spring Boot Essence](Spring-Boot-Essence)
 * [Spring Cloud](Spring-Cloud)
 * [Spring Security](Spring-Security)
 * [Spring JPA](Spring-JPA)
