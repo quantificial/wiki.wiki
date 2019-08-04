@@ -87,6 +87,21 @@ public class MyAspect {
 	public @ResponseBody String say(String name){
 		return "hello "+name;
 	}
+
+@GetMapping("/abc")
+@PostMapping("/abc")
+@PutMapping("/abc")
+@DeleteMapping("/abc")
+@PatchMapping("/abc")
+
+@GetMapping(value="/consumes/a.json",consumes="application/json") // specify to allow to consume json only
+$.ajax({
+  type: "get",
+  url: "/consumes/a.json",
+  contentType: "application/json",
+  ...
+});
+
 ```
 
 **Useful Annotation**
