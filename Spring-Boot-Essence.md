@@ -105,9 +105,18 @@ $.ajax({
 @PostMapping(path = "/update.json", params = "action=save") // required params
 
 @PostMapping(path = "/update.json", headers = "action=save") // required headers
+
+@GetMapping(path = "/{userId}.json", produces = "application/json")
+@ResponseBody
+public   User getUserById( @PathVariable Long userId) {}
+
+@GetMapping(path = "/{id}.json", produces = "application/json")
+@ResponseBody
+public   User getUserById( @PathVariable("id") Long userId) {}
+
 ```
 
-**Useful Annotation**
+**Useful Annotation for bean**
 
 ```java
 
