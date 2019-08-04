@@ -102,6 +102,9 @@ $.ajax({
   ...
 });
 
+@PostMapping(path = "/update.json", params = "action=save") // required params
+
+@PostMapping(path = "/update.json", headers = "action=save") // required headers
 ```
 
 **Useful Annotation**
