@@ -82,13 +82,13 @@ public class MyAspect {
 **Controller**
 
 ```java
-	@RequestMapping("/endpoint")
-	@Function()
-	public @ResponseBody String say(String name){
-		return "hello "+name;
-	}
+@RequestMapping("/endpoint") // define end point
+@Function()
+public @ResponseBody String say(String name){
+	return "hello "+name;
+}
 
-@GetMapping("/abc")
+@GetMapping("/abc") // define endpoint for different http request
 @PostMapping("/abc")
 @PutMapping("/abc")
 @DeleteMapping("/abc")
@@ -102,15 +102,15 @@ $.ajax({
   ...
 });
 
-@PostMapping(path = "/update.json", params = "action=save") // required params
+@PostMapping(path = "/update.json", params = "action=save") // specify the required params
 
-@PostMapping(path = "/update.json", headers = "action=save") // required headers
+@PostMapping(path = "/update.json", headers = "action=save") // specify the required headers
 
 @GetMapping(path = "/{userId}.json", produces = "application/json")
 @ResponseBody
-public   User getUserById( @PathVariable Long userId) {}
+public   User getUserById( @PathVariable Long userId) {} // use @PathVarible to map url variable
 
-@GetMapping(path = "/{id}.json", produces = "application/json")
+@GetMapping(path = "/{id}.json", produces = "application/json") // use @PathVariable to map url variable
 @ResponseBody
 public   User getUserById( @PathVariable("id") Long userId) {}
 
