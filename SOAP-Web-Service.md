@@ -25,3 +25,7 @@ https://www.concretepage.com/spring-boot/spring-boot-soap-web-service-example
 SpringBoot + CXF快速实现SOAP WebService（支持Basic Auth）
 
 https://www.cnblogs.com/lichmama/p/8728262.html
+
+SOAP Web Services With Apache CXF and Spring Boot - Contract First
+
+https://dzone.com/articles/soap-web-services-with-apache-cxf-and-spring-boot?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed:%20dzone
