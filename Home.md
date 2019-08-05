@@ -63,7 +63,7 @@
 * [Ambassador](Ambassador)
 * [Go Language](Go-Language)
 * [Kong](Kong)
-
+* [OpenResty](OpenResty)
 
 ## Database & Servers
 * [NoSQL](NoSQL)
