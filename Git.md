@@ -72,6 +72,8 @@ git config http.sslVerify false
 
 ## Basic
 
+https://blog.wu-boy.com/2011/03/git-%E7%89%88%E6%9C%AC%E6%8E%A7%E5%88%B6-branch-model-%E5%88%86%E6%94%AF%E6%A8%A1%E7%B5%84%E5%9F%BA%E6%9C%AC%E4%BB%8B%E7%B4%B9/
+
 ```shell
 # create new branch feature1 from master
 git checkout -b feature1 master  
