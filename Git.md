@@ -76,7 +76,7 @@ git config http.sslVerify false
 # create new branch feature1 from master
 git checkout -b feature1 master  
 
-# merge the feature1 branch to master
+# merge the feature1 branch to master, --no-ff option will keep the information of the merge
 git checkout master
 git merge --no-ff feature1
 
