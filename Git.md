@@ -79,6 +79,10 @@ git checkout -b feature1 master
 # merge the feature1 branch to master
 git checkout master
 git merge --no-ff feature1
+
+# remove git branch
+git branch -d feature1
+
 ```
 
 
