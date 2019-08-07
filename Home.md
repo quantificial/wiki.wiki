@@ -2,14 +2,15 @@
 ## Tools & Environment
 |name|description|
 |---|---|
-**code sand box editor (Angular, React, Vue...)** | https://codesandbox.io/s/new
-**PHP CLI** | https://repl.it/languages/php_cli
+**code sand box editor (angular, react, vue...)** | https://codesandbox.io/s/new
+**php cli** | https://repl.it/languages/php_cli
 **bash shell alias** | `alias p="cd /home/users/projects"`
 **netstat** | `sudo netstat -tulnp`
+**zip** | `unzip -l archive.zip` and `zip -r archive.zip folder-to-be-zip`
 **check memory for all processes** | display %MEM in first column, PID in second and Command in third `ps -eo pmem,pid,cmd \| sort -k 1 -nr `
 **hosts table** |  C:\WINDOWS\system32\drivers\etc\hosts
 **dig** | `dig aaaa www.google.com @8.8.8.8 +trace +short`, `dig -x 8.8.8.8 +short`
-**chocolatey - Windows Package Manager** | https://chocolatey.org/packages/ChocolateyGUI
+**chocolatey - windows package manager** | https://chocolatey.org/packages/ChocolateyGUI
 **cmder**|https://cmder.net , https://blog.miniasp.com/post/2015/09/27/Useful-tool-Cmder/
 
 
