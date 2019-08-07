@@ -70,6 +70,18 @@ If the repository is completely under your control, you can apply the following 
 git config http.sslVerify false
 ```
 
+## Basic
+
+```shell
+# create new branch feature1 from master
+git checkout -b feature1 master  
+
+# merge the feature1 branch to master
+git checkout master
+git merge --no-ff feature1
+```
+
+
 ## Resources
 
 gitkraken
