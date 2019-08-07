@@ -15,6 +15,10 @@ http://puremonkey2010.blogspot.com/2010/12/gossip-in-java-generics.html
 
 https://blog.csdn.net/s10461/article/details/53941091
 
+## GC Tuning
+
+https://medium.com/@hoan.nguyen.it/how-did-g1gc-tuning-flags-affect-our-back-end-web-app-c121d38dfe56
+
 ## Lambda Expression
 http://tutorials.jenkov.com/java/lambda-expressions.html
 
