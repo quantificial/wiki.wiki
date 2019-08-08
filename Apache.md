@@ -17,7 +17,7 @@ LoadModule proxy_http_module modules/mod_proxy_http.so
 ```
 
 Create Virtual Host
-```
+```apache
 <VirtualHost *:80>
 	ServerName test1.local
 	ProxyRequests off
@@ -51,7 +51,7 @@ change the apache ssl configuration file
 
 and set the private key and also the crt
 
-```
+```apache
 <VirtualHost _default_:443>
 
 DocumentRoot "C:/xampp/htdocs"
@@ -102,6 +102,32 @@ https://stackoverflow.com/questions/50308561/apache-proxy-pass-origin-ip-address
 filter client - Apache 2.4 透過 X-Forwarded-For 阻擋特定 location
 
 https://shazi.info/apache-2-4-%E9%80%8F%E9%81%8E-x-forwarded-for-%E9%98%BB%E6%93%8B%E7%89%B9%E5%AE%9A-location/
+
+## Enable Server Side Include
+
+need to add output filter for files
+
+`AddOutputFilter INCLUDES .shtml .html`
+
+need to enable the modules
+
+`LoadModule include_module "{APACHEPATH}/modules/mod_include.so"`
+
+need to enable the server side include in the directory by using "Includes"
+
+```apache
+<VirtualHost 127.0.0.1:80>
+	DocumentRoot "{DOCUMENTPATH}/website/"
+	ServerName "localost"
+	<Directory "{DOCUMENTPATH}/website/">
+		AllowOverride All
+		Options FollowSymLinks Includes Indexes 
+		{ONLINE_MODE}		
+	</Directory>
+</VirtualHost>
+```
+
+
 
 ## Resources
 
