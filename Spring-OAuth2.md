@@ -24,6 +24,8 @@ https://medium.com/@akourtim.ahmed/oauth-2-centralized-authorization-with-spring
 
 https://hackernoon.com/build-your-own-oauth2-server-in-go-7d0f660732c3
 
+https://github.com/authlete/java-oauth-server
+
 ## Resources
 
 https://www.cnblogs.com/cjsblog/p/9296361.html
