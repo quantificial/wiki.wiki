@@ -21,6 +21,9 @@ https://stackoverflow.com/questions/45579623/what-the-configuration-of-spring-se
 
 https://medium.com/@akourtim.ahmed/oauth-2-centralized-authorization-with-spring-boot-2-0-2-and-spring-security-5-and-jdbc-token-store-8dbc063bd5d4
 
+
+https://hackernoon.com/build-your-own-oauth2-server-in-go-7d0f660732c3
+
 ## Resources
 
 https://www.cnblogs.com/cjsblog/p/9296361.html
