@@ -41,7 +41,7 @@ elastic search return
 }
 ```
 
-use get to retrieve the data
+use http get to retrieve the data
 
 ```json
 {
@@ -59,6 +59,20 @@ use get to retrieve the data
       "message": "this is a testing"
    }
 }
+```
+
+use /product/book/_search for the searching
+
+```json
+{
+	"query" : {
+		"match": {
+			"message" : "this"
+		}
+	}
+}
+
+
 ```
 
 ### Log Analysis
