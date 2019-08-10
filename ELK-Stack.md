@@ -41,6 +41,26 @@ elastic search return
 }
 ```
 
+use get to retrieve the data
+
+```json
+{
+   "_index": "product",
+   "_type": "book",
+   "_id": "1",
+   "_version": 1,
+   "_seq_no": 0,
+   "_primary_term": 1,
+   "found": true,
+   "_source":    {
+      "name": "dim sum",
+      "type": "food",
+      "postDate": "2019-08-10",
+      "message": "this is a testing"
+   }
+}
+```
+
 ### Log Analysis
 
 ELK 教學 - 從無到有安裝 ELK (CentOS/Red Hat)
