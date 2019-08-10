@@ -7,11 +7,11 @@ download
 
 https://www.elastic.co/downloads/elasticsearch
 
-after start up, access http://localhost:9200/
+after start up, access http://localhost:9200/ to check for the health
 
-simple post testing
+simple http post testing to add the document
 
-/product/book/1 with json body, where product is the index, book is the type, 1 is the key
+for example, post to /product/book/1 with json body, where product is the index, book is the type, 1 is the key
 
 ```json
 {
@@ -22,7 +22,7 @@ simple post testing
 }
 ```
 
-elastic search return
+elasticsearch will return it is successful to create the document
 
 ```
 {
