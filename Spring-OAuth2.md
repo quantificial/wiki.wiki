@@ -35,6 +35,10 @@ Spring Boot 2 And OAuth 2 - A Complete Guide, use jdbc token store
 
 https://pattern-match.com/blog/2018/10/17/springboot2-with-oauth2-integration/
 
+Oauth 2 Centralized Authorization with Spring Boot 2.0.2 and Spring Security 5 and JDBC token store
+
+https://medium.com/@akourtim.ahmed/oauth-2-centralized-authorization-with-spring-boot-2-0-2-and-spring-security-5-and-jdbc-token-store-8dbc063bd5d4
+
 https://www.cnblogs.com/cjsblog/p/9296361.html
 
 
