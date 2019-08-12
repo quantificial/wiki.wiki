@@ -5,11 +5,11 @@
 
 `openssl req -x509 -nodes -sha256 -days 365 -newkey rsa:2048 -keyout secure.key -out secure.crt`
 
-convert to pkcs12
+convert to PKCS12
 
 `openssl pkcs12 -export -in secure.crt -inkey secure.key -name testlocal -out secure.p12`
 
-convert to jks
+convert to JKS
 
 `keytool -importkeystore -destkeystore secure.jks -srckeystore secure.p12 -srcstoretype pkcs12 -alias testlocal`
 
