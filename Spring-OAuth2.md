@@ -27,6 +27,10 @@ Spring Boot and OAuth2, simple tutorial to teach how to implement oauth2 faceboo
 
 https://spring.io/guides/tutorials/spring-boot-oauth2/#_social_login_simple
 
+Centralized Authorization with OAuth2 + JWT using Spring Boot 2
+
+https://blog.marcosbarbero.com/centralized-authorization-jwt-spring-boot2/
+
 https://www.cnblogs.com/cjsblog/p/9296361.html
 
 
