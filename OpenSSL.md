@@ -5,6 +5,14 @@
 
 `openssl req -x509 -nodes -sha256 -days 365 -newkey rsa:2048 -keyout secure.key -out secure.crt`
 
+convert to pkcs12
+
+`openssl pkcs12 -export -in secure.crt -inkey secure.key -name testlocal -out secure.p12`
+
+convert to jks
+
+`keytool -importkeystore -destkeystore secure.jks -srckeystore secure.p12 -srcstoretype pkcs12 -alias testlocal`
+
 https://stackoverflow.com/questions/16480846/x-509-private-public-key
 
 https://community.microfocus.com/microfocus/corba/visibroker_-_world_class_middleware/w/knowledge_base/14104/how-to-generate-x509-certificates-used-in-the-bank-ssl-example
