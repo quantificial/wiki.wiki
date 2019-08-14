@@ -43,6 +43,10 @@ Spring Boot and OAuth2: Getting the Authorization Code, demo to use authorizatio
 
 https://dzone.com/articles/spring-boot-oauth2-getting-the-authorization-code
 
+OAuth2 Authorization and Resource Server, use authorization_code and also manual get the auth code and use postman to get the token
+
+https://howtodoinjava.com/spring5/security5/oauth2-auth-server/
+
 https://www.cnblogs.com/cjsblog/p/9296361.html
 
 
