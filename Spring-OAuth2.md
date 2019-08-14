@@ -51,6 +51,10 @@ How to configure an OAuth2 Authentication with Spring-Security-Oauth2 using diff
 
 https://blog.couchbase.com/spring-security-oauth2_authentication/
 
+How to create a custom Token Store for Spring-securtiy-oauth2 | OAuth Part 2
+
+https://blog.couchbase.com/custom-token-store-spring-securtiy-oauth2/
+
 https://www.cnblogs.com/cjsblog/p/9296361.html
 
 
