@@ -47,6 +47,10 @@ OAuth2 Authorization and Resource Server, use authorization_code and also manual
 
 https://howtodoinjava.com/spring5/security5/oauth2-auth-server/
 
+How to configure an OAuth2 Authentication with Spring-Security-Oauth2 using different data sources | OAuth Part 1, allow CORS
+
+https://blog.couchbase.com/spring-security-oauth2_authentication/
+
 https://www.cnblogs.com/cjsblog/p/9296361.html
 
 
