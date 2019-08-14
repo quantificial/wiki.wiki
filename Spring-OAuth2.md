@@ -39,6 +39,10 @@ Oauth 2 Centralized Authorization with Spring Boot 2.0.2 and Spring Security 5 a
 
 https://medium.com/@akourtim.ahmed/oauth-2-centralized-authorization-with-spring-boot-2-0-2-and-spring-security-5-and-jdbc-token-store-8dbc063bd5d4
 
+Spring Boot and OAuth2: Getting the Authorization Code, demo to use authorization_code and in memory auth
+
+https://dzone.com/articles/spring-boot-oauth2-getting-the-authorization-code
+
 https://www.cnblogs.com/cjsblog/p/9296361.html
 
 
