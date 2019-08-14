@@ -29,3 +29,7 @@ https://stackoverflow.com/questions/35708682/composite-primary-key-usage-in-rest
 Join Tables
 
 https://gigsterous.github.io/engineering/2016/09/25/spring-boot-2.html
+
+A beginner’s guide to JPA and Hibernate Cascade Types
+
+https://vladmihalcea.com/a-beginners-guide-to-jpa-and-hibernate-cascade-types/
