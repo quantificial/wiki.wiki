@@ -31,6 +31,10 @@ Centralized Authorization with OAuth2 + JWT using Spring Boot 2
 
 https://blog.marcosbarbero.com/centralized-authorization-jwt-spring-boot2/
 
+Using JWT with Spring Security OAuth, demo jwt and key gen
+
+https://www.baeldung.com/spring-security-oauth-jwt
+
 Create your own custom OAuth2 configuration and play with spring-boot and spring-oauth
 
 https://github.com/exteso/oauth2-step-by-step
