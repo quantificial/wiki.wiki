@@ -174,6 +174,22 @@ public class SecurityConfig extends WebSecurityConfigurerAdapter {
 }
 ```
 
+Sample redirection
+
+```java
+@Configuration
+public class WelcomePageRedirect implements WebMvcConfigurer {
+
+  @Override
+  public void addViewControllers(ViewControllerRegistry registry) {
+    registry.addViewController("/")
+        .setViewName("forward:/helloworld.xhtml");
+    registry.setOrder(Ordered.HIGHEST_PRECEDENCE);
+  }
+}
+
+```
+
 ## Resources
 
 This project enables JSF usage inside Spring Boot Application.
