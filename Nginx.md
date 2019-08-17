@@ -70,6 +70,10 @@ setup ssl to use as reverse proxy
 ```
 ## Resources
 
+將 Nginx 註冊成 windows service
+
+https://chaosweys.blogspot.com/2018/06/nginx-windows-service.html
+
 Setting hash ip and pass client ip through the loading balance to down stream
 
 https://serverfault.com/questions/832790/sticky-sessions-with-nginx-proxy
