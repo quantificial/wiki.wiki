@@ -145,6 +145,34 @@ Sample helloworld.xhtml
 </html>
 ```
 
+Sample Spring Security Setting
+
+```java
+@EnableWebSecurity
+public class SecurityConfig extends WebSecurityConfigurerAdapter {
+
+  @Override
+  protected void configure(HttpSecurity http) throws Exception {
+    // require all requests to be authenticated except for the resources
+    http.authorizeRequests().antMatchers("/javax.faces.resource/**")
+        .permitAll().anyRequest().authenticated();
+    // login
+    http.formLogin().loginPage("/login.xhtml").permitAll()
+        .failureUrl("/login.xhtml?error=true");
+    // logout
+    http.logout().logoutSuccessUrl("/login.xhtml");
+    // not needed as JSF 2.2 is implicitly protected against CSRF
+    http.csrf().disable();
+  }
+
+  @Autowired
+  public void configureGlobal(AuthenticationManagerBuilder auth)
+      throws Exception {
+    auth.inMemoryAuthentication()
+    	.withUser("user").password("{noop}abcd1234").roles("USER").and()
+  }
+}
+```
 
 ## Resources
 
