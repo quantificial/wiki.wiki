@@ -11,6 +11,41 @@
 ```shell
 consul agent -server -bootstrap-expect=1 -data-dir=consul-data -ui -bind=127.0.0.1
 ```
+consul config sample config.json
+
+```json
+{
+    "bootstrap_expect": 3,
+    "client_addr": "0.0.0.0",
+    "datacenter": "Us-Central",
+    "data_dir": "consul-data",
+    "domain": "consul",
+    "enable_script_checks": true,
+    "dns_config": {
+        "enable_truncate": true,
+        "only_passing": true
+    },
+    "enable_syslog": true,
+    "encrypt": "DLsT2sQlPjT34VUeeNXeBA==",
+    "leave_on_terminate": true,
+    "log_level": "INFO",
+    "rejoin_after_leave": true,
+    "server": true,
+    "start_join": [
+        "192.168.1.88"
+    ],
+    "ui": true
+}
+
+```
+
+start consul in clustering mode
+
+```
+/consul agent -config-dir consul.d -ui -bind=192.168.1.88 -client=0.0.0.0
+```
+
+
 
 Build the spring boot application service, and set the environment variable CONSUL_PRODUCER which will be used in the demo-consul-producer application and then start more than one instance for services load balancing testing
 
