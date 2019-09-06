@@ -13,6 +13,10 @@ https://www.katacoda.com/openshift/courses/introduction
 ```
 oc login
 oc whoami
+
+ip addr # check ip
+systemctl stop firewalld # stop firewall
+
 ```
 
 ### Using Dashboard
