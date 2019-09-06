@@ -14,6 +14,8 @@ https://www.katacoda.com/openshift/courses/introduction
 oc login
 oc whoami
 
+minishift.exe start --vm-driver virtualbox --memory 8GB
+
 ip addr # check ip
 systemctl stop firewalld # stop firewall
 
