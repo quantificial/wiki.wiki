@@ -8,6 +8,14 @@ Foundations of OpenShift
 
 https://www.katacoda.com/openshift/courses/introduction
 
+Getting Started of using minishift
+
+https://www.novatec-gmbh.de/en/blog/getting-started-minishift-openshift-origin-one-vm/
+
+Run Spring boot Application in Openshift
+
+https://dzone.com/articles/how-to-run-java-microservices-on-openshift-using-s
+
 ### Console Command
 
 ```
@@ -15,6 +23,7 @@ oc login
 oc whoami
 
 minishift.exe start --vm-driver virtualbox --memory 8GB
+
 
 ip addr # check ip
 systemctl stop firewalld # stop firewall
