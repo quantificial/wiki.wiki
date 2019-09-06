@@ -141,7 +141,9 @@ Install Zsh in Linux or MacOS
 
 https://medium.com/statementdog-engineering/prettify-your-zsh-command-line-prompt-3ca2acc967f
 
+Local System, Local Service and Network Service
 
+https://blog.darkthread.net/blog/local-system-local-service-network-service/
 
 ## Insurance Application
 * [eBaoTech](eBaoTech)
