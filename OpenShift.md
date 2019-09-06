@@ -109,3 +109,9 @@ https://www.katacoda.com/openshift/courses/introduction
 DevOps with OpenShift
 
 https://www.openshift.com/devops-with-openshift/
+
+
+Getting Started: MiniShift - An OpenShift Origin All-in-One VM
+
+https://www.novatec-gmbh.de/en/blog/getting-started-minishift-openshift-origin-one-vm/
+
