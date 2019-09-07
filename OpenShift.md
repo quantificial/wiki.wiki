@@ -16,6 +16,10 @@ Run Spring boot Application in Openshift
 
 https://dzone.com/articles/how-to-run-java-microservices-on-openshift-using-s
 
+Node.js sample app on OpenShift!
+
+https://github.com/quantificial/brain/wiki/OpenShift/_edit
+
 ### Console Command
 
 ```
