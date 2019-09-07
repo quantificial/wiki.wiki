@@ -20,6 +20,10 @@ Node.js sample app on OpenShift!
 
 https://github.com/quantificial/brain/wiki/OpenShift/_edit
 
+docker hello wolrd sample image
+
+https://github.com/crccheck/docker-hello-world
+
 ### Console Command
 
 ```
