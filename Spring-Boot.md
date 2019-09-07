@@ -5,6 +5,11 @@ Spring Boot Actuator
 
 https://www.amitph.com/spring-boot-actuator-spring-boot-2/
 
+Spring Boot as a Windows Service in 5 minutes
+
+https://www.javabullets.com/running-spring-boot-windows-service-5-minutes/
+
+
 Spring Boot Register Servlet
 
 https://www.baeldung.com/register-servlet
