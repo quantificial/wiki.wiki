@@ -23,7 +23,8 @@ https://github.com/quantificial/brain/wiki/OpenShift/_edit
 ### Console Command
 
 ```
-oc login
+oc login -u developer 
+oc login -u system:admin
 oc whoami
 
 minishift.exe start --vm-driver virtualbox --memory 8GB
