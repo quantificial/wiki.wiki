@@ -35,6 +35,10 @@ minishift.exe start --vm-driver virtualbox --memory 8GB
 
 oc policy add-role-to-user edit system:serviceaccount:ci:jenkins -n mybank # assign edit role for jenkins to modify mybank
 
+oc tag mybank-dev/mybank-demo-maven:latest mybank-sit/mybank-demo-maven:latest # tag image to another project
+
+oc new-app -i mybank-demo-maven:latest # create project from image stream
+
 ip addr # check ip
 systemctl stop firewalld # stop firewall
 
