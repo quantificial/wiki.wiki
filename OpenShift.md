@@ -33,6 +33,7 @@ oc whoami
 
 minishift.exe start --vm-driver virtualbox --memory 8GB
 
+oc policy add-role-to-user edit system:serviceaccount:ci:jenkins -n mybank # assign edit role for jenkins to modify mybank
 
 ip addr # check ip
 systemctl stop firewalld # stop firewall
