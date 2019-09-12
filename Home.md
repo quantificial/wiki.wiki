@@ -6,6 +6,7 @@
 **php cli** | https://repl.it/languages/php_cli
 **bash shell alias** | `alias p="cd /home/users/projects"`
 **netstat** | `sudo netstat -tulnp`
+**iptable** | `iptables -L -v -n`
 **zip** | `unzip -l archive.zip` and `zip -r archive.zip folder-to-be-zip`
 **check memory for all processes** | display %MEM in first column, PID in second and Command in third `ps -eo pmem,pid,cmd \| sort -k 1 -nr `
 **hosts table** |  C:\WINDOWS\system32\drivers\etc\hosts
