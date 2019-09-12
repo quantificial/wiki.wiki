@@ -4,6 +4,10 @@ How To Setup Local OpenShift Origin (OKD) Cluster on CentOS 7
 
 https://computingforgeeks.com/setup-openshift-origin-local-cluster-on-centos/
 
+OpenShift Origin (OKD) 3.11 : Install
+
+https://www.server-world.info/en/note?os=CentOS_7&p=openshift311&f=1
+
 Foundations of OpenShift
 
 https://www.katacoda.com/openshift/courses/introduction
