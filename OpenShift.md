@@ -8,6 +8,10 @@ OpenShift Origin (OKD) 3.11 : Install
 
 https://www.server-world.info/en/note?os=CentOS_7&p=openshift311&f=1
 
+Downgrade Ansible Engine
+
+https://www.unixarena.com/2019/06/downgrading-ansible-engine-on-centos-7-rhel-7.html/
+
 Setup IP Address for Two Network Card
 
 https://blog.csdn.net/l1028386804/article/details/77487639
