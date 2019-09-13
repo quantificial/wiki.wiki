@@ -8,6 +8,10 @@ OpenShift Origin (OKD) 3.11 : Install
 
 https://www.server-world.info/en/note?os=CentOS_7&p=openshift311&f=1
 
+Setup IP Address for Two Network Card
+
+https://blog.csdn.net/l1028386804/article/details/77487639
+
 Foundations of OpenShift
 
 https://www.katacoda.com/openshift/courses/introduction
