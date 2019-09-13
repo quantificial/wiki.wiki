@@ -7,7 +7,7 @@
 **bash shell alias** | `alias p="cd /home/users/projects"`
 **netstat** | `sudo netstat -tulnp`
 **iptable** | `iptables -L -v -n`
-**zip** | `unzip -l archive.zip` and `zip -r archive.zip folder-to-be-zip`
+**zip** | `unzip -l archive.zip` and `zip -r archive.zip foflder-to-be-zip`
 **check memory for all processes** | display %MEM in first column, PID in second and Command in third `ps -eo pmem,pid,cmd \| sort -k 1 -nr `
 **hosts table** |  C:\WINDOWS\system32\drivers\etc\hosts
 **dig** | `dig aaaa www.google.com @8.8.8.8 +trace +short`, `dig -x 8.8.8.8 +short`
@@ -87,7 +87,7 @@
 * [OpenLDAP](OpenLDAP)
 * [Apache](Apache)
 * [Linux](Linux)
-* [dnsmasq)(dnsmasq)
+* [dnsmasq](dnsmasq)
 
 ## DevOps
 
