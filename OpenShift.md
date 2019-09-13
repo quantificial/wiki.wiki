@@ -1,5 +1,9 @@
 ## Quick Start
 
+```
+openshift_disable_check=disk_availability,docker_storage,memory_availability
+```
+
 How To Setup Local OpenShift Origin (OKD) Cluster on CentOS 7
 
 https://computingforgeeks.com/setup-openshift-origin-local-cluster-on-centos/
