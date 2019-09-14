@@ -1,6 +1,8 @@
 ## Quick Start
 
 ```
+hostnamectl set-hostname master.monk.local
+
 openshift_disable_check=disk_availability,docker_storage,memory_availability
 
 yum -y install wget git net-tools bind-utils yum-utils iptables-services bridge-utils bash-completion kexec-tools sos psacct
