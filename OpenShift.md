@@ -3,7 +3,9 @@
 ```
 openshift_disable_check=disk_availability,docker_storage,memory_availability
 
-yum install wget git net-tools bind-utils yum-utils iptables-services bridge-utils bash-completion kexec-tools sos psacct
+yum -y install wget git net-tools bind-utils yum-utils iptables-services bridge-utils bash-completion kexec-tools sos psacct
+
+yum -y install centos-release-openshift-origin311 epel-release docker git pyOpenSSL
 ```
 
 How To Setup Local OpenShift Origin (OKD) Cluster on CentOS 7
