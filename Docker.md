@@ -63,12 +63,24 @@ services:
   remote_host:
     container_name: remote-host
     image: remote-host
+    volumes:
+      - $PWD/aws-s3.sh:/tmp/script.sh
     build:
       context: centos7
     networks:
       - net
+  db_host:
+    container_name: db
+    image: mysql:5.7
+    environment:
+      - MYSQL_ROOT_PASSWORD=abcd1234
+    volumes:
+      - $PWD/db_data:/var/lib/mysql
+    networks:
+      - net
 networks:
   net:
+
 
 $ ssh-keygen -f remote_key
 
@@ -90,7 +102,15 @@ RUN chown remote_user:remote_user -R /home/remote_user/.ssh/ && \
 
 RUN /usr/sbin/sshd-keygen
 
+RUN yum -y install mysql
+
+RUN curl -O https://bootstrap.pypa.io/get-pip.py && \
+    python get-pip.py && \
+    pip install awscli --upgrade
+
+
 CMD /usr/sbin/sshd -D
+
 
 
 $ ssh -i remote_key -o "StrictHostKeyChecking no" user@host
