@@ -44,7 +44,56 @@ docker inspect container_name | grep IPAddress
 iptables -t nat -A  DOCKER -p tcp --dport 7101 -j DNAT --to-destination 172.17.0.3:7101
 ```
 
-### 
+### provision jenkins through docker-compose
+
+```
+
+[origin@master jenkins-data]$ cat docker-compose.yml
+version: '3'
+services:
+  jenkins:
+    container_name: jenkins
+    image: jenkins/jenkins
+    ports:
+      - 8080:8080
+    volumes:
+      - $PWD/jenkins_home:/var/jenkins_home
+    networks:
+      - net
+  remote_host:
+    container_name: remote-host
+    image: remote-host
+    build:
+      context: centos7
+    networks:
+      - net
+networks:
+  net:
+
+
+
+[origin@master centos7]$ cat Dockerfile
+FROM centos
+
+RUN yum -y install openssh-server
+RUN yum -y install openssh-clients
+
+RUN useradd remote_user && \
+    echo "1234" | passwd remote_user --stdin && \
+    mkdir /home/remote_user/.ssh && \
+    chmod 700 /home/remote_user/.ssh
+
+COPY remote-key.pub /home/remote_user/.ssh/authorized_keys
+
+RUN chown remote_user:remote_user -R /home/remote_user/.ssh/ && \
+    chmod 600 /home/remote_user/.ssh/authorized_keys
+
+RUN /usr/sbin/sshd-keygen
+
+CMD /usr/sbin/sshd -D
+```
+
+
 
 
 ### Resources
