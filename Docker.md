@@ -91,6 +91,9 @@ RUN chown remote_user:remote_user -R /home/remote_user/.ssh/ && \
 RUN /usr/sbin/sshd-keygen
 
 CMD /usr/sbin/sshd -D
+
+
+$ ssh -i remote_key -o "StrictHostKeyChecking no" user@host
 ```
 
 
