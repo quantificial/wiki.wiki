@@ -46,7 +46,7 @@ iptables -t nat -A  DOCKER -p tcp --dport 7101 -j DNAT --to-destination 172.17.0
 
 ### provision jenkins through docker-compose
 
-```
+```yml
 
 [origin@master jenkins-data]$ cat docker-compose.yml
 version: '3'
