@@ -70,7 +70,7 @@ services:
 networks:
   net:
 
-
+$ ssh-keygen -f remote_key
 
 [origin@master centos7]$ cat Dockerfile
 FROM centos
