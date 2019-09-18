@@ -15,6 +15,10 @@ firewall-cmd --reload
 systemctl start docker
 systemctl enable docker
 
+-- k8s
+
+yum install wget net-tools nano -y
+
 ```
 
 How To Setup Local OpenShift Origin (OKD) Cluster on CentOS 7
