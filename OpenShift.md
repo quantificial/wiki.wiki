@@ -15,7 +15,7 @@ firewall-cmd --reload
 systemctl start docker
 systemctl enable docker
 
--- k8s
+-- k8s => quick setup https://blog.tomy168.com/2019/08/centos-76-kubernetes.html
 
 yum install wget net-tools nano -y
 
