@@ -19,6 +19,8 @@ systemctl enable docker
 
 yum install wget net-tools nano -y
 
+access remote kube cluster, scp the .kube from the master node to current user
+allow access docker $sudo usermod -aG docker origin
 ```
 
 How To Setup Local OpenShift Origin (OKD) Cluster on CentOS 7
