@@ -95,7 +95,7 @@
 * [GitLab](GitLab)
 * [Build Tools](Build-Tools)
 * [Maven](Maven)
-* [CI CD Pipeline](CI-CD-Pipeline)
+* [CI CD Pipeline, Jenkins](CI-CD-Pipeline) 
 * [Puppet](Puppet)
 * [ELK Stack](ELK-Stack)
 * [Visual Studio Code](Visual-Studio-Code)
