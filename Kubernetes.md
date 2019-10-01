@@ -12,6 +12,10 @@ Setting up a distributed Kubernetes cluster along with Istio service mesh locall
 
 https://github.com/rootsongjc/kubernetes-vagrant-centos-cluster
 
+using helm
+
+https://medium.com/@C.W.Hu/kubernetes-helm-chart-tutorial-fbdad62a8b61
+
 ### build docker using Dockerfile
 docker build .
 
