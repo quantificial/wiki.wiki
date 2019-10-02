@@ -1,6 +1,9 @@
 ## Quick Start
+Kubernetes 30天學習筆記
 
 https://ithelp.ithome.com.tw/articles/10193232
+
+15 分鐘學習系列 - 第一次學 Kubernetes 就上手系列
 
 https://ithelp.ithome.com.tw/articles/10202177
 
@@ -619,6 +622,23 @@ maybe classify ingress as load balancing is not very correct
 it should be used to route the inbound traffic according to the rules to the specific services
 
 route /test to the service test 
+
+need to install ingress to cluster, in bare-metal environment, we could only expose the ingress through a NodePort
+
+from ingress site, install the mandatory.yaml and then install service-nodeport.yaml, ingress service could be used through the node port.
+
+```
+#k get svc -n ingress-nginx
+NAME            TYPE       CLUSTER-IP       EXTERNAL-IP   PORT(S)                      AGE
+ingress-nginx   NodePort   10.110.197.107   <none>        80:30096/TCP,443:31198/TCP   22h
+
+#k get ingress
+NAME                 HOSTS                            ADDRESS          PORTS   AGE
+helloworld-ingress   helloworld.192.168.1.60.nip.io   10.110.197.107   80      22h
+web                  blue.demo.com,purple.demo.com    10.110.197.107   80      22h
+
+access through blue.demo.com:30096 or purple.demo.com:30096 or helloworld.192.168.1.60.nip.io:30096
+```
 
 ```
 apiVersion: extensions/v1beta1
