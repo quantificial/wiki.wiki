@@ -611,6 +611,13 @@ spec:
         path: my-nginx.conf
 ```
 
+```
+mount single file
+    - name: nginx-conf-volume
+      mountPath: /etc/nginx/conf.d/my-nginx.conf
+      subPath: my-nginx.conf
+```
+
 expose the svc for of port 80
 
 kubectl expose pod apiserver --port=80 --type=NodePort
