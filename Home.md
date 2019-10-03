@@ -14,6 +14,11 @@
 **chocolatey - windows package manager** | https://chocolatey.org/packages/ChocolateyGUI
 **cmder**|https://cmder.net , https://blog.miniasp.com/post/2015/09/27/Useful-tool-Cmder/
 
+## Completed Online Courses
+
+[Docker and Kubernetes, the complete guide](https://www.udemy.com/course/docker-and-kubernetes-the-complete-guide/learn/)
+
+[Jenkins From Zero To Hero](https://www.udemy.com/course/jenkins-from-zero-to-hero/learn/lecture/13624054#content)
 
 ## Front-End Items
 
