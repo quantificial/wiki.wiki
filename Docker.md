@@ -1,6 +1,35 @@
 ## Quick Start
 
-### Docker Basic
+### Installation for Centos 7
+
+```
+[root@server ~]# yum install wget net-tools nano -y
+[root@server ~]# hostnamectl set-hostname XXXXXX
+[root@server ~]# nano /etc/hosts
+[root@server ~]# setenforce 0
+[root@server ~]# sed -i 's@SELINUX=enforcing@SELINUX=disabled@' /etc/sysconfig/selinux
+[root@server ~]# swap -a
+[root@server ~]# nano /etc/fstab
+[root@server ~]# systemctl disable firewalld && systemctl stop firewalld
+[root@server ~]# echo 1 > /proc/sys/net/ipv4/ip_forward
+[root@server ~]# echo "net.ipv4.ip_forward = 1" >> /etc/sysctl.conf
+[root@server ~]# echo "net.bridge.bridge-nf-call-iptables = 1" >> /etc/sysctl.conf
+[root@server ~]# modprobe br_netfilter
+[root@server ~]# echo "br_netfilter" > /etc/modules-load.d/br_netfilter.conf
+[root@server ~]# sysctl -p
+[root@server ~]# lsmod | grep br_netfilter
+[root@server ~]# yum install -y yum-utils device-mapper-persistent-data lvm2
+[root@server ~]# yum-config-manager --add-repo https://download.docker.com/linux/centos/docker-ce.repo
+[root@server ~]# nano /etc/yum.repos.d/kubernetes.repo
+[root@server ~]# yum clean all && yum repolist
+[root@server ~]# yum install docker-ce-18.09.8 --nogpgcheck
+[root@server ~]# systemctl enable docker && systemctl start docker
+[root@server ~]# yum install kubelet-1.15.2 kubectl-1.15.2 kubeadm-1.15.2 --nogpgcheck --disableexcludes=kubernetes
+[root@server ~]# systemctl enable kubelet.service
+
+```
+
+### Basic Command
 
 ```
 docker run -it ubuntu
@@ -117,7 +146,7 @@ $ ssh -i remote_key -o "StrictHostKeyChecking no" user@host
 ```
 
 
-### dockerfile ENTRYPOINT vs CMD 
+### Dockerfile ENTRYPOINT vs CMD 
 
 RUN executes command(s) in a new layer and creates a new image. E.g., it is often used for installing software packages.
 
