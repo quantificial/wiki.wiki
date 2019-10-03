@@ -2,6 +2,8 @@
 
 ### Installation for Centos 7
 
+https://blog.tomy168.com/2019/08/centos-76-kubernetes.html
+
 ```
 [root@server ~]# yum install wget net-tools nano -y
 [root@server ~]# hostnamectl set-hostname XXXXXX
