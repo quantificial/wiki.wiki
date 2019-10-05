@@ -49,6 +49,7 @@
 * [Enterprise JavaBeans](Enterprise-JavaBeans)
 * [SOAP Web Service](SOAP-Web-Service)
 * [Swagger](Swagger)
+* [RPC](RPC)
 * [Java](Java)
 * [Vaadin](Vaadin)
 * [Python](Python)
