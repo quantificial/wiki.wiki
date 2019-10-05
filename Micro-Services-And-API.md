@@ -1,3 +1,20 @@
+## Reference Projects
+
+Staffjoy in GO Language
+
+https://github.com/quantificial/v2
+
+eShopOnContainers - dotNet implmentation with Azure
+
+https://github.com/dotnet-architecture/eShopOnContainers
+
+piggy metrics - spring cloud implementation
+
+https://github.com/sqshq/piggymetrics
+
+google microservices demo with different language backend
+
+https://github.com/GoogleCloudPlatform/microservices-demo
 
 ## Resources
 API Design
