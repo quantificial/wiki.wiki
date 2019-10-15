@@ -7,7 +7,7 @@ create-react-app demo-react-app
 npm start
 ```
 
-sample code for showing how to use state and props
+###sample code for showing how to use state and props
 
 ```js
 import React from 'react';
@@ -56,6 +56,22 @@ class InnerApp extends Component {
     }
 }
 export default InnerApp;
+```
+
+### quick component
+```js
+import React, { Component } from 'react';
+class App extends Component {
+  render() {
+    return (
+      <div>
+        <Greeting greeting="Welcome to React" />
+      </div>
+    );
+  }
+}
+const Greeting = ({ greeting }) => <h1>{greeting}</h1>;
+export default App
 ```
 
 ## Resources
