@@ -1,4 +1,12 @@
 # Quick Start
+
+create application
+```
+create-react-app demo-react-app
+
+npm start
+```
+
 ## Resources
 ### React Tutorial
 
