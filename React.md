@@ -41,6 +41,23 @@ class App extends Component {
 export default App;
 ```
 
+```
+import React from 'react';
+import {Component} from 'react';
+
+class InnerApp extends Component {
+    render() {
+        const {name} = this.props;
+        return (
+            <div>
+                InnerApp: {name}
+            </div>
+        );
+    }
+}
+export default InnerApp;
+```
+
 ## Resources
 ### React Tutorial
 
