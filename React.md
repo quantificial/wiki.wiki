@@ -1,13 +1,13 @@
 # Quick Start
 
-create application
+### create application
 ```
 create-react-app demo-react-app
 
 npm start
 ```
 
-###sample code for showing how to use state and props
+### sample code for showing how to use state and props
 
 ```js
 import React from 'react';
