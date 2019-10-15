@@ -7,6 +7,40 @@ create-react-app demo-react-app
 npm start
 ```
 
+sample code for showing how to use state and props
+
+```react
+import React from 'react';
+import {Component} from 'react';
+import logo from './logo.svg';
+import './App.css';
+import InnerApp from './InnerApp';
+
+class App extends Component {
+
+  state = { name: 'hello tom' }
+  test = 10;
+
+  componentDidMount() {
+    this.setState({name: 'tom x'});
+    this.setState( s => ( {name: `${s.name} chen`}));
+  }
+
+  render() {
+    var {name} = this.state;
+
+    return (
+      <div className="App">
+        <header className="App-header">{name}</header>
+        <InnerApp name="{name}"></InnerApp>
+       </div>
+    )
+  }
+}
+
+export default App;
+```
+
 ## Resources
 ### React Tutorial
 
