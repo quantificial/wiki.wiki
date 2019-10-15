@@ -26,13 +26,20 @@ class App extends Component {
     this.setState( s => ( {name: `${s.name} chen`}));
   }
 
+  clickMe() {
+    alert("clicked");
+  }
+
   render() {
     var {name} = this.state;
 
     return (
       <div className="App">
-        <header className="App-header">{name}</header>
-        <InnerApp name="{name}"></InnerApp>
+        <header className="App-header">
+          {name}
+          <InnerApp name={name}></InnerApp>
+          <button onClick={this.clickMe}>click me!</button>
+        </header>
        </div>
     )
   }
