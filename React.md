@@ -41,7 +41,7 @@ class App extends Component {
 export default App;
 ```
 
-```
+```js
 import React from 'react';
 import {Component} from 'react';
 
