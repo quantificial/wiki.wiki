@@ -9,7 +9,7 @@ npm start
 
 sample code for showing how to use state and props
 
-```react
+```js
 import React from 'react';
 import {Component} from 'react';
 import logo from './logo.svg';
