@@ -25,4 +25,36 @@ $(document).ready(function(){
 });
 ```
 
+get self defined attributes
+```
+alert(JSON.stringify(product_data));
+var min_age = $('#applicant_product_code option:selected').attr('min-age');
+var max_age = $('#applicant_product_code option:selected').attr('max-age');
+```
+
+parse int
+```
+min_age = parseInt(min_age);
+max_age = parseInt(max_age);
+```
+
+check properties, such as checked
+```
+$('#date_of_birth').prop("checked", false);
+$('#age_of_applicant').prop("checked", false);			
+
+```
+
+change css block
+```
+$('#date_of_birth').prop("checked", true);
+$("#ageRangeMessage").css('display', 'none')
+```
+
+add class and remove class
+```
+$("#day").removeAttr("disabled");
+
+```
+
 Resources
