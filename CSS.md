@@ -13,7 +13,7 @@ clear fix for container with float elements
 ```
 
 clear fix for odd element
-```
+```css
     .media {
       float: left;
       width: 50%;
