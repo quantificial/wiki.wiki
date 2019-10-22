@@ -12,5 +12,22 @@ clear fix for container with float elements
     }
 ```
 
+clear fix for odd element
+```
+    .media {
+      float: left;
+      width: 50%;
+      padding: 1.5em;
+      background-color: #eee;
+      border-radius: 0.5em;
+    }
+
+    .media:nth-child(odd) {
+      clear: left;
+    }
+```
+
+
+
 
 ## Resources
