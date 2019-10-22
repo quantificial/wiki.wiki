@@ -51,10 +51,12 @@ $('#date_of_birth').prop("checked", true);
 $("#ageRangeMessage").css('display', 'none')
 ```
 
-add class and remove class
+add/remove attribute and add/remove class
 ```
+$("#day").attr('disabled','disabled');
 $("#day").removeAttr("disabled");
-
+$('.init_age_box1').addClass('block_opacity is-filled');
+$('.init_age_box2').removeClass('block_opacity is-filled');
 ```
 
-Resources
+## Resources
