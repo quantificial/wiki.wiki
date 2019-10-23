@@ -43,7 +43,19 @@ clear fix for odd element
     }
 ```
 
+apply row break to float items
+```css
+    .row {
+      margin-left: -0.75em;
+      margin-right: -0.75em;
+    }
 
+    .row::after {
+      content: " ";
+      display: block;
+      clear: both;
+    }
+```
 
 
 ## Resources
