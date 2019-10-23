@@ -3,6 +3,19 @@
 ### float sample
 https://raw.githubusercontent.com/quantificial/css-in-depth/master/ch04/listing-4.18.html
 
+apply border-box
+```css
+    :root {
+      box-sizing: border-box;
+    }
+
+    *,
+    ::before,
+    ::after {
+      box-sizing: inherit;
+    }
+```
+
 clear fix for container with float elements
 ```css
     .clearfix::before,
