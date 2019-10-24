@@ -1,5 +1,3 @@
-## CSS
-
 ### float sample
 https://raw.githubusercontent.com/quantificial/css-in-depth/master/ch04/listing-4.18.html
 
