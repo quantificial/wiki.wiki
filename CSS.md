@@ -1,5 +1,4 @@
-### float sample
-https://raw.githubusercontent.com/quantificial/css-in-depth/master/ch04/listing-4.18.html
+### standard
 
 apply border-box
 ```css
@@ -13,6 +12,10 @@ apply border-box
       box-sizing: inherit;
     }
 ```
+
+### float sample
+https://raw.githubusercontent.com/quantificial/css-in-depth/master/ch04/listing-4.18.html
+
 
 clear fix for container with float elements
 ```css
@@ -54,6 +57,28 @@ apply row break to float items
       clear: both;
     }
 ```
+
+### flex box
+
+flex container, such as nav bar
+```css
+    .site-nav {
+      display: flex;
+      padding: .5em;
+      background-color: #5f4b44;
+      list-style-type: none;
+      border-radius: .2em;
+    }
+```
+
+another flex container sample
+```
+    .flex > * + * {
+      margin-top: 0;
+      margin-left: 1.5em;
+    }
+```
+
 
 
 ## Resources
