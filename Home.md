@@ -18,9 +18,9 @@
 
 ## Completed Online Courses
 
-[Docker and Kubernetes, the complete guide](https://www.udemy.com/course/docker-and-kubernetes-the-complete-guide/learn/)
+*  [Docker and Kubernetes, the complete guide](https://www.udemy.com/course/docker-and-kubernetes-the-complete-guide/learn/)
 
-[Jenkins From Zero To Hero](https://www.udemy.com/course/jenkins-from-zero-to-hero/learn/lecture/13624054#content)
+* [Jenkins From Zero To Hero](https://www.udemy.com/course/jenkins-from-zero-to-hero/learn/lecture/13624054#content)
 
 ## Front-End Items
 
