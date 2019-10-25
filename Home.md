@@ -3,6 +3,7 @@
 |name|description|
 |---|---|
 **code sand box editor (angular, react, vue...)** | https://codesandbox.io/s/new
+**jsfiddle** | https://jsfiddle.net/foosi/9p57orLy/5/
 **php cli** | https://repl.it/languages/php_cli
 **bash shell alias** | `alias p="cd /home/users/projects"`
 **netstat** | `sudo netstat -tulnp / ss -ta`
