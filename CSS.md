@@ -72,7 +72,7 @@ flex container, such as nav bar
 ```
 
 another flex container sample
-```
+```css
     .flex > * + * {
       margin-top: 0;
       margin-left: 1.5em;
