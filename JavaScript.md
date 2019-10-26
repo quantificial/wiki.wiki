@@ -12,6 +12,11 @@ classes
 let + const, etc…
 please refer to https://medium.com/@madasamy/javascript-brief-history-and-ecmascript-es6-es7-es8-features-673973394df4
 
+
+demo programs
+
+https://github.com/quantificial/demo-javascript
+
 ### Class in JavaScript
 
 ```
