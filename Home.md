@@ -84,6 +84,7 @@
 * [Oracle](Oracle)
 * [WebSphere](WebSphere)
 * [WebLogic](WebLogic)
+* [JBoss](JBoss)
 * [Azure Cloud](Azure-Cloud)
 * [Talend](Talend)
 * [MSSQL](MSSQL)
