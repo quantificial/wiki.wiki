@@ -15,6 +15,7 @@
 **chocolatey - windows package manager** | https://chocolatey.org/packages/ChocolateyGUI
 **cmder**|https://cmder.net , https://blog.miniasp.com/post/2015/09/27/Useful-tool-Cmder/
 **JsonPlaceHolder**| fake online api for testing, https://jsonplaceholder.typicode.com/ 
+**SWAPI - The Star Wars API**| https://swapi.co/
 
 ## Completed Online Courses
 
