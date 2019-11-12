@@ -23,6 +23,8 @@
 
 * [Jenkins From Zero To Hero](https://www.udemy.com/course/jenkins-from-zero-to-hero/learn/lecture/13624054#content)
 
+* [Advanced JavaScript Concept](https://www.udemy.com/course/advanced-javascript-concepts/)
+ 
 ## Front-End Items
 
 * [Angular](Angular)
