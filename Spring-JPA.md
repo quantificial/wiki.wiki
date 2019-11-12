@@ -101,6 +101,20 @@ Table Item
     private Cart cart;
 ```
 
+Many to Many (normal)
+```java
+table student
+    @ManyToMany
+    @JoinTable(
+      name = "course_like", 
+      joinColumns = @JoinColumn(name = "student_id"), 
+      inverseJoinColumns = @JoinColumn(name = "course_id"))
+    Set<Course> likedCourses;
+table course
+    @ManyToMany(mappedBy = "likedCourses")
+    Set<Student> likes;
+```
+
 ## Resources
 
 Hibernate large records set handling
