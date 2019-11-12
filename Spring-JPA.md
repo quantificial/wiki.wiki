@@ -28,6 +28,22 @@ Table Address
     private User user;
 ```
 
+One to One (Join Table) employee to workstation
+```java
+employee
+    @OneToOne(cascade = CascadeType.ALL)
+    @JoinTable(name = "emp_workstation", 
+      joinColumns = 
+        { @JoinColumn(name = "employee_id", referencedColumnName = "id") },
+      inverseJoinColumns = 
+        { @JoinColumn(name = "workstation_id", referencedColumnName = "id") })
+    private WorkStation workStation;
+workstation
+    @OneToOne(mappedBy = "workStation")
+    private Employee employee;
+
+```
+
 ## Resources
 
 Hibernate large records set handling
