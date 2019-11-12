@@ -20,7 +20,7 @@ UUID
 ```
 
 Insertable and Updatable
-```
+```java
 @Entity
 public class Person {
 
@@ -45,7 +45,11 @@ public class Address {
     private Person person;
 }
 
-You would do that when the responsibility of creating/updating the related entity in question isn't in the current entity. E.g. you have a Person and an Address. You'd like to add insertable=false, updatable=false to the @OneToMany relationship with the Person entity in the Address entity, simply because it's not the responsibility of the Address entity to create or update a Person. It's the other way round.
+You would do that when the responsibility of creating/updating the 
+related entity in question isn't in the current entity. E.g. you have a Person and an Address. 
+You'd like to add insertable=false, updatable=false to the @OneToMany relationship 
+with the Person entity in the Address entity, simply because it's not the responsibility 
+of the Address entity to create or update a Person. It's the other way round.
 ```
 
 One to One
