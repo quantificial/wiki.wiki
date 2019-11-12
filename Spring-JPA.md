@@ -15,7 +15,17 @@ Table User (address_id is used in table user and id is in the table Address)
 Table Address
     @OneToOne(mappedBy = "address")
     private User user;
+```
 
+One To One - Shared Primary Key (user id used in address id as a key)
+```java
+Table User
+    @OneToOne(mappedBy = "user", cascade = CascadeType.ALL)
+    private Address address;
+Table Address
+    @OneToOne
+    @MapsId
+    private User user;
 ```
 
 ## Resources
