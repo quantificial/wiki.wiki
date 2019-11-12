@@ -19,6 +19,35 @@ UUID
 
 ```
 
+Insertable and Updatable
+```
+@Entity
+public class Person {
+
+    @Id
+    @GeneratedValue(strategy = GenerationType.AUTO)
+    private Long id;
+
+    @OneToMany(mappedBy="person", cascade=CascadeType.ALL)
+    private List<Address> addresses;
+}
+
+@Entity
+public class Address {
+
+    @Id
+    @GeneratedValue(strategy = GenerationType.AUTO)
+    private Long id;
+
+    @ManyToOne
+    @JoinColumn(name="ADDRESS_FK")
+    @Column(insertable=false, updatable=false)
+    private Person person;
+}
+
+You would do that when the responsibility of creating/updating the related entity in question isn't in the current entity. E.g. you have a Person and an Address. You'd like to add insertable=false, updatable=false to the @OneToMany relationship with the Person entity in the Address entity, simply because it's not the responsibility of the Address entity to create or update a Person. It's the other way round.
+```
+
 One to One
 ```java
 Table User (address_id is used in table user and id is in the table Address)
