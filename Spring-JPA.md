@@ -7,7 +7,9 @@ UUID
 @Id
 @GeneratedValue(generator="uuid2")
 
+// https://www.jianshu.com/p/1fd8330404cc
 @GenericGenerator(name="jpa-uuid", strategy="uuid")
+@Id
 @GeneratedValue(generator="uuid2")
 
 ```
