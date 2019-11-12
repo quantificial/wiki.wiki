@@ -2,7 +2,12 @@
 
 UUID
 ```java
+// contain "-"
+@GenericGenerator(name = "uuid", strategy = "uuid2")
+@Id
+@GeneratedValue(generator="uuid")
 
+// contain "-"
 @GenericGenerator(name="uuid2", strategy = "org.hibernate.id.UUIDGenerator")
 @Id
 @GeneratedValue(generator="uuid2")
