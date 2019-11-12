@@ -2,7 +2,14 @@
 
 UUID
 ```java
+
 @GenericGenerator(name="uuid2", strategy = "org.hibernate.id.UUIDGenerator")
+@Id
+@GeneratedValue(generator="uuid2")
+
+@GenericGenerator(name="jpa-uuid", strategy="uuid")
+@GeneratedValue(generator="uuid2")
+
 ```
 
 One to One
@@ -30,7 +37,7 @@ Table Address
 
 One to One (Join Table) employee to workstation
 ```java
-employee
+table employee
     @OneToOne(cascade = CascadeType.ALL)
     @JoinTable(name = "emp_workstation", 
       joinColumns = 
@@ -38,10 +45,20 @@ employee
       inverseJoinColumns = 
         { @JoinColumn(name = "workstation_id", referencedColumnName = "id") })
     private WorkStation workStation;
-workstation
+table workstation
     @OneToOne(mappedBy = "workStation")
     private Employee employee;
+```
 
+One To Many
+```java
+Table Cart
+    @OneToMany(mappedBy="cart")
+    private Set<Items> items;
+Table Item
+    @ManyToOne
+    @JoinColumn(name="cart_id", nullable=false)
+    private Cart cart;
 ```
 
 ## Resources
