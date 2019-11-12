@@ -1,3 +1,23 @@
+## Quick Start
+
+UUID
+```java
+@GenericGenerator(name="uuid2", strategy = "org.hibernate.id.UUIDGenerator")
+```
+
+One to One
+```java
+Table User (address_id is used in table user and id is in the table Address)
+    @OneToOne(cascade = CascadeType.ALL)
+    @JoinColumn(name = "address_id", referencedColumnName = "id")
+    private Address address;
+
+Table Address
+    @OneToOne(mappedBy = "address")
+    private User user;
+
+```
+
 ## Resources
 
 Hibernate large records set handling
