@@ -115,6 +115,61 @@ table course
     Set<Student> likes;
 ```
 
+### Many to Many (Composition Key)
+```java
+@Embeddable
+class CourseRatingKey implements Serializable {
+ 
+    @Column(name = "student_id")
+    Long studentId;
+ 
+    @Column(name = "course_id")
+    Long courseId;
+ 
+    // standard constructors, getters, and setters
+    // hashcode and equals implementation
+}
+
+@Entity
+class CourseRating {
+ 
+    @EmbeddedId
+    CourseRatingKey id;
+ 
+    @ManyToOne
+    @MapsId("student_id")
+    @JoinColumn(name = "student_id")
+    Student student;
+ 
+    @ManyToOne
+    @MapsId("course_id")
+    @JoinColumn(name = "course_id")
+    Course course;
+ 
+    int rating;
+     
+    // standard constructors, getters, and setters
+}
+```
+
+### Many to Many (New Entity)
+```java
+table student
+    @OneToMany(mappedBy = "student")
+    Set<CourseRegistration> registrations;
+table course
+    @OneToMany(mappedBy = "courses")
+    Set<CourseRegistration> registrations;
+table course_registration
+    @ManyToOne
+    @JoinColumn(name = "student_id")
+    Student student;
+ 
+    @ManyToOne
+    @JoinColumn(name = "course_id")
+    Course course;
+```
+
 ## Resources
 
 Hibernate large records set handling
