@@ -1,6 +1,6 @@
 ## Quick Start
 
-UUID
+### UUID
 ```java
 // contain "-"
 @GenericGenerator(name = "uuid", strategy = "uuid2")
@@ -19,7 +19,7 @@ UUID
 
 ```
 
-Insertable and Updatable
+### Insertable and Updatable
 ```java
 @Entity
 public class Person {
@@ -52,7 +52,7 @@ with the Person entity in the Address entity, simply because it's not the respon
 of the Address entity to create or update a Person. It's the other way round.
 ```
 
-One to One
+### One to One
 ```java
 Table User (address_id is used in table user and id is in the table Address)
     @OneToOne(cascade = CascadeType.ALL)
@@ -64,7 +64,7 @@ Table Address
     private User user;
 ```
 
-One To One - Shared Primary Key (user id used in address id as a key)
+### One To One - Shared Primary Key (user id used in address id as a key)
 ```java
 Table User
     @OneToOne(mappedBy = "user", cascade = CascadeType.ALL)
@@ -75,7 +75,7 @@ Table Address
     private User user;
 ```
 
-One to One (Join Table) employee to workstation
+### One to One (Join Table) employee to workstation
 ```java
 table employee
     @OneToOne(cascade = CascadeType.ALL)
@@ -90,7 +90,7 @@ table workstation
     private Employee employee;
 ```
 
-One To Many
+### One To Many
 ```java
 Table Cart
     @OneToMany(mappedBy="cart")
@@ -101,7 +101,7 @@ Table Item
     private Cart cart;
 ```
 
-Many to Many (normal)
+### Many to Many (normal)
 ```java
 table student
     @ManyToMany
