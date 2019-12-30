@@ -1,6 +1,16 @@
 
 ## Quick Start
 
+Spring Boot JPA Audit Table
+
+https://vladmihalcea.com/how-to-inherit-properties-from-a-base-class-entity-using-mappedsuperclass-with-jpa-and-hibernate/
+
+https://vladmihalcea.com/how-to-audit-entity-modifications-using-the-jpa-entitylisteners-embedded-and-embeddable-annotations/
+
+https://vladmihalcea.com/prepersist-preupdate-embeddable-jpa-hibernate/
+
+https://matthung0807.blogspot.com/2018/06/jpa-onetoone-onetomanyorphanremoval.html
+
 Spring Boot Actuator
 
 https://www.amitph.com/spring-boot-actuator-spring-boot-2/
