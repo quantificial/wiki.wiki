@@ -12,6 +12,13 @@ run nginx to start the application
 run nginx -t to check the syntax
 
 run nginx -s reload to reload the configuration
+
+run nginx -s stop to stop the server
+```
+
+```
+import cert to java keystore for nginx
+keytool -importcert -keystore cacerts -storepass changeit -file c:\xxxxxx\secure.crt
 ```
 
 ```
