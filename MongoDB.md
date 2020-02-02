@@ -53,6 +53,45 @@ db.restaurants.find().sort( { "borough": 1, "address.zipcode": 1 } )
 show dbs
 ```
 
+more testing scripts
+```
+
+var user1 = {
+	name : "Mark",
+	age : 18,
+	bmi : 10
+},
+count = 1000,
+users = [];
+
+for (var i=0;i<count;i++){
+	users.push(user1);
+}
+
+db.user.insert(users,{ordered:false})
+
+var bulk = db.collection.initializeOrderedBulkOp();
+bulk.insert( { name: "mark"} );
+bulk.insert( { name: "hoho"} );
+bulk.execute();
+
+db.user.insert({"name":"mark","age":23});
+db.user.insert({"name":"steven","age":23});
+db.user.insert({"name":"jj","age":23});
+
+db.user.update({"name":"mark"},{"name":"mark","age":18})
+db.user.update({"name":"mark"},{"$set" : { "age" : 18} })
+db.user.updateMany({"name":"mark"},{"$set" : { "age" : 18} })
+
+db.home.insert({"id" : 1 ,"like" : 0})
+
+db.home.update({"id" : 1},{"$inc" : {"like" : 1}})
+db.home.update({"id" : 1},{"$inc" : {"like" : 1}})
+db.home.update({"id" : 1},{"$inc" : {"like" : 1}})
+
+
+```
+
 ## Resources
 
 Mutiple Mongodb connection
