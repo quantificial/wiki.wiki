@@ -1,2 +1,3 @@
 * freemarker
 * thymeleaf
+* JMX (jconsole)
