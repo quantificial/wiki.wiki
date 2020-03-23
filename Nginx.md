@@ -78,6 +78,20 @@ setup ssl to use as reverse proxy
         }
     }
 ```
+
+spring boot integration in application.yml
+
+```
+server:
+  port: 8080
+  use-forward-headers: true
+  tomcat:
+    remote-ip-header: "X-Forwarded-For"
+    protocol-header: "X-Forwarded-Proto"
+
+
+```
+
 ## Resources
 
 將 Nginx 註冊成 windows service
