@@ -106,6 +106,28 @@ location / {
 
 ```
 
+```
+cache control in spring
+
+@Configuration
+@Slf4j
+public class NoCacheFilter implements Filter {
+
+	@Override
+	public void doFilter(ServletRequest request, ServletResponse response, FilterChain chain)
+			throws IOException, ServletException {
+		
+		
+	    HttpServletRequest req = (HttpServletRequest) request;
+	    HttpServletResponse res = (HttpServletResponse) response;
+	    res.setHeader("Cache-Control", "no-cache, no-store, must-revalidate;");
+		
+		chain.doFilter(request, response);	
+	}
+}
+
+```
+
 ## Resources
 
 將 Nginx 註冊成 windows service
