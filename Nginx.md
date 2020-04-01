@@ -107,6 +107,14 @@ location / {
 ```
 
 ```
+redirection
+
+		location = / {
+			return 301 /auth/admin/index.xhtml;
+		}
+```
+
+```
 cache control in spring
 
 @Configuration
