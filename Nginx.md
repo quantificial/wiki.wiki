@@ -92,6 +92,20 @@ server:
 
 ```
 
+```
+add SameSite to cookie
+
+https://serverfault.com/questions/849888/add-samesite-to-cookies-using-nginx-as-reverse-proxy
+
+location / {
+        # your usual config ...
+        # hack, set all cookies to secure, httponly and samesite (strict or lax)
+        proxy_cookie_path / "/; secure; HttpOnly; SameSite=strict";
+        proxy_cookie_path /auth "/auth; secure; HttpOnly; SameSite=strict";
+    }
+
+```
+
 ## Resources
 
 將 Nginx 註冊成 windows service
