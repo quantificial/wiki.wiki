@@ -10,10 +10,15 @@ https://stackoverflow.com/questions/18189980/how-do-annotations-like-override-wo
 
 http://travisdazell.blogspot.com/2012/10/writing-annotation-based-processor-in.html
 
+
 ## Generic
 http://puremonkey2010.blogspot.com/2010/12/gossip-in-java-generics.html
 
 https://blog.csdn.net/s10461/article/details/53941091
+
+G1GC
+
+`java -Xmx50m -Xms50m -XX:+UseG1GC -XX:MaxGCPauseMillis=200 -jar`
 
 ## GC Tuning
 
