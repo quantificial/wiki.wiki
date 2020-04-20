@@ -20,6 +20,12 @@ G1GC
 
 `java -Xmx50m -Xms50m -XX:+UseG1GC -XX:MaxGCPauseMillis=200 -jar`
 
+Enable JMX
+
+https://www.techrunnr.com/how-to-enable-jmx-remote-in-java-spring-boot/
+
+`-Dcom.sun.management.jmxremote -Dcom.sun.management.jmxremote.port=8000 -Dcom.sun.management.jmxremote.authenticate=false -Dcom.sun.management.jmxremote.ssl=false`
+
 ## GC Tuning
 
 https://medium.com/@hoan.nguyen.it/how-did-g1gc-tuning-flags-affect-our-back-end-web-app-c121d38dfe56
