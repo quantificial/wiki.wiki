@@ -16,6 +16,10 @@ http://puremonkey2010.blogspot.com/2010/12/gossip-in-java-generics.html
 
 https://blog.csdn.net/s10461/article/details/53941091
 
+Javascript Object Signing and Encryption (JOSE)
+
+https://jose.readthedocs.io/en/latest/
+
 G1GC
 
 `java -Xmx50m -Xms50m -XX:+UseG1GC -XX:MaxGCPauseMillis=200 -jar`
