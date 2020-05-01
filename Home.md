@@ -24,6 +24,8 @@
 * [Jenkins From Zero To Hero](https://www.udemy.com/course/jenkins-from-zero-to-hero/learn/lecture/13624054#content)
 
 * [Advanced JavaScript Concept](https://www.udemy.com/course/advanced-javascript-concepts/)
+
+* [Tableau 2020, 19, 18 & 10: Certified Associate certification](https://www.udemy.com/course/tableau-2018-tableau-10-qualified-associate-certification/)
  
 ## Front-End Items
 
