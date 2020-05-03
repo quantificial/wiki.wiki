@@ -17,3 +17,11 @@ in spring boot application set the VM, for example,
 -Dskywalking.agent.service_name=application-name
 -Dskywalking.collector.backend_service=localhost:11800
 ```
+
+## Reference
+
+https://www.jianshu.com/p/04a52983b5f2
+
+https://cloud.tencent.com/developer/article/1584190
+
+
