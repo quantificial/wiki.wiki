@@ -12,6 +12,7 @@
 **check memory for all processes** | display %MEM in first column, PID in second and Command in third `ps -eo pmem,pid,cmd \| sort -k 1 -nr `
 **hosts table** |  C:\WINDOWS\system32\drivers\etc\hosts
 **dig** | `dig aaaa www.google.com @8.8.8.8 +trace +short`, `dig -x 8.8.8.8 +short`
+**sync fork**| git remote -v<br /> git remote add upstream url<br /> git fetch upstream; git merge upstream/master; git push origin master
 **chocolatey - windows package manager** | https://chocolatey.org/packages/ChocolateyGUI
 **cmder**|https://cmder.net , https://blog.miniasp.com/post/2015/09/27/Useful-tool-Cmder/
 **JsonPlaceHolder**| fake online api for testing, https://jsonplaceholder.typicode.com/ 
