@@ -1,4 +1,12 @@
 ## Quick Start
+你的第一次轻量级K8S体验 —— 记一次Rancher 2.2 + K3S集成部署过程
+
+https://blog.ilemonrain.com/docker/rancher-with-k3s.html
+
+CentOS 7.6上安裝 Kubernetes（一）叢集佈署
+
+https://blog.tomy168.com/2019/08/centos-76-kubernetes.html
+
 Kubernetes 30天學習筆記
 
 https://ithelp.ithome.com.tw/articles/10193232
