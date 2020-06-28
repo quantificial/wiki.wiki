@@ -6,11 +6,13 @@ use admin
 > db.createUser(
 {
 user: "useradmin",
-pwd: "thepianohasbeendrinking",
+pwd: "basic_user_admin",
 roles: [ { role: "userAdminAnyDatabase", db: "admin" } ]
 }
 )
 
+
+need to edit the configuration file to enable the authorization
 
 mongod.conf
 
