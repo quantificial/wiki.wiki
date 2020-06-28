@@ -1,4 +1,4 @@
-## Admin
+## create User Admin and Root Admin
 
 ```
 use admin
