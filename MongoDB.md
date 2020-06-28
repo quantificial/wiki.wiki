@@ -1,6 +1,8 @@
 ## create User Admin and Root Admin
 
 ```
+basic command
+
 > mongo
 > db.auth("admin","admin")
 > use admin
@@ -11,6 +13,8 @@
 ```
 
 ```
+create user admin account for any database
+
 use admin
 
 > db.createUser(
@@ -39,7 +43,7 @@ $ mongo mongodb://<host>:<port>
 > db.auth("admin", "adminpassword")
 
 
-create normal user
+create normal user, need to use "admin" account to create the normal account
 
 > use test
 > db.createUser(
