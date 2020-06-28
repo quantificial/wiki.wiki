@@ -4,6 +4,7 @@
 > mongo
 > db.auth("admin","admin")
 > use admin
+> show databases
 > show collections
 > ...
 
