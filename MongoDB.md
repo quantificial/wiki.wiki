@@ -41,6 +41,12 @@ roles: [ { role: "readWrite", db: "test" } ]
 )
 
 
+grant role to users
+
+db.grantRolesToUser('admin',[{ role: "root", db: "admin" }])
+
+db.grantRolesToUser('admin',[{ role: "readWrite", db: "test" }])
+
 ```
 
 
