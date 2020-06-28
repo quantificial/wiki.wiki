@@ -47,6 +47,17 @@ roles: [ { role: "readWrite", db: "test" } ]
 ```
 create root role
 
+use admin
+
+db.createUser(
+{
+user: 'admin',
+pwd: 'password',
+roles: [ { role: 'root', db: 'admin' } ]
+}
+);
+exit;
+
 
 use admindb.createUser(
 {
