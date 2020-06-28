@@ -1,6 +1,15 @@
 ## create User Admin and Root Admin
 
 ```
+> mongo
+> db.auth("admin","admin")
+> use admin
+> show collections
+> ...
+
+```
+
+```
 use admin
 
 > db.createUser(
