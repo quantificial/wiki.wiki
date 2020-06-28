@@ -1,3 +1,65 @@
+## Admin
+
+```
+use admin
+
+> db.createUser(
+{
+user: "useradmin",
+pwd: "thepianohasbeendrinking",
+roles: [ { role: "userAdminAnyDatabase", db: "admin" } ]
+}
+)
+
+
+mongod.conf
+
+security:
+    authorization: "disabled" => enabled and restart
+
+```
+
+
+```
+
+$ mongo mongodb://<host>:<port>
+
+> db.auth("admin", "adminpassword")
+
+
+create normal user
+
+> use test
+> db.createUser(
+{
+user: "test",
+pwd: "test123",
+roles: [ { role: "readWrite", db: "test" } ]
+}
+)
+
+
+```
+
+
+```
+create root role
+
+
+use admindb.createUser(
+{
+user: 'admin',
+pwd: 'password',
+roles: [ { role: 'root', db: 'admin' } ]
+}
+);
+exit;
+
+
+```
+
+
+
 ## Testing Scripts
 
 use test
