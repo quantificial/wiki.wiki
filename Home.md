@@ -18,7 +18,7 @@
 **JsonPlaceHolder**| fake online api for testing, https://jsonplaceholder.typicode.com/ 
 **SWAPI - The Star Wars API**| https://swapi.co/
 
-## Completed Online Courses
+## Completed Courses
 
 *  [Docker and Kubernetes, the complete guide](https://www.udemy.com/course/docker-and-kubernetes-the-complete-guide/learn/)
 
