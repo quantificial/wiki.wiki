@@ -187,6 +187,10 @@ db.home.update({"id" : 1},{"$inc" : {"like" : 1}})
 
 ## MongoDB Connection
 
+need to install the pymongo through pip first
+
+python -m pip install pymongo
+
 ```
 
 from pymongo import MongoClient
