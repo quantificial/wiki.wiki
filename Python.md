@@ -9,13 +9,13 @@ test class
 
 class Test(object):
     
-    x = 10
+    x = 10 # class variable
 
-    def __init__(self):
+    def __init__(self): # constructor
         print("init")
-        self.y = 20
+        self.y = 20 # another class variable
 
-    def query_info(self):
+    def query_info(self): # method
         print("query")
         return [{"id": "1"}, {"id":"10"}]
 
