@@ -1,12 +1,29 @@
+## Servers
+
+run redis-server.exe on windows
+
 ## Commands
 
 GET<key>
 
 SET <key> <value>
 
+```
+set a a123
+set b b123
+append a 999
+```
+
 ### increase the count of the key and it's atomic
 
 INCR <key>
+
+```
+incr counter
+incr counter
+decr counter
+incrby counter 10
+```
 
 ### expire after 120 seconds
 
