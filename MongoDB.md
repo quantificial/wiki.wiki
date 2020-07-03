@@ -91,8 +91,6 @@ exit;
 
 ```
 
-
-
 ## Testing Scripts
 
 use test
@@ -183,6 +181,59 @@ db.home.insert({"id" : 1 ,"like" : 0})
 db.home.update({"id" : 1},{"$inc" : {"like" : 1}})
 db.home.update({"id" : 1},{"$inc" : {"like" : 1}})
 db.home.update({"id" : 1},{"$inc" : {"like" : 1}})
+
+
+```
+
+## MongoDB Connection
+
+```
+
+from pymongo import MongoClient
+client = MongoClient('mongodb://test:test@localhost:27017/test')
+
+print ("test123")
+
+database = client.test
+
+collection = database.books
+rows = collection.find({})
+for row in rows:
+    print(row)
+    print(row['_id'])
+    print(row['name'])
+
+print ("test")
+
+
+collection = database.test
+result = collection.delete_many({'name':'test'})
+
+print(result)
+
+collection.insert_one({'name':'test'})
+
+rows = collection.find({})
+print("----- test -----")
+
+for row in rows:
+    print(row)
+
+print("----- update -----")
+
+collection.update_many(
+    {'name':'test'},
+    {'$set': {'score': '50'}} 
+)
+
+
+rows = collection.find({})
+
+for row in rows:
+    print(row)
+
+
+print("---- end test -----")
 
 
 ```
