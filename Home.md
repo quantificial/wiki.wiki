@@ -17,6 +17,7 @@
 **cmder**|https://cmder.net , https://blog.miniasp.com/post/2015/09/27/Useful-tool-Cmder/
 **JsonPlaceHolder**| fake online api for testing, https://jsonplaceholder.typicode.com/ 
 **SWAPI - The Star Wars API**| https://swapi.co/
+**CSS**|div p (select p under div) <br /> div > p (select p where parent is div) <br /> div + p (select p where previous adjacent node is div) <br /> body \*+\* (select the nodes within body and after the first child node in the body)
 
 ## Completed Courses
 
