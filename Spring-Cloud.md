@@ -6,6 +6,7 @@
   * create more than one Eureka servers and register each others and enable high availability.
   * in the client side, it's required to add more than one registry server url in the eureka.client.serviceUrl.defaultZone
   * https://www.jianshu.com/p/12a70993e321
+  * alterative: https://nacos.io/en-us/docs/quick-start-spring-cloud.html
 
 * Consumption - Robbin
   * use Ribbon - https://www.baeldung.com/spring-cloud-rest-client-with-netflix-ribbon
