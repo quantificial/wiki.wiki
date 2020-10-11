@@ -29,7 +29,9 @@
 
 * [Tableau 2020, 19, 18 & 10: Certified Associate certification](https://www.udemy.com/course/tableau-2018-tableau-10-qualified-associate-certification/)
  
-* [ 微服务架构实战160讲 ](https://time.geekbang.org/course/detail/100007001-73953)
+* [微服务架构实战160讲](https://time.geekbang.org/course/detail/100007001-73953)
+
+* [从0开始学架构](https://time.geekbang.org/column/article/215790)
 
 ## Front-End Items
 
