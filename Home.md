@@ -33,7 +33,7 @@
 
 * [从0开始学架构](https://time.geekbang.org/column/article/215790)
 
-## Front-End Items
+## Frontend Technology Stack
 
 |item|item|item|
 |---|---|---|
@@ -54,7 +54,7 @@
 * [Resources](Resources)
 
 
-## Back-End Items
+## Backend Technology Stack
 
 * [Spring Boot](Spring-Boot)
 * [Spring Boot Essence](Spring-Boot-Essence)
