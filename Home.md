@@ -20,6 +20,7 @@
 **CSS**|div p (select all p inside div) <br /> div > p (select all p where parent is div) <br /> div + p (select all p where previous adjacent node is div) <br /> body \*+\* (select all the nodes within body and after the first child node in the body)
 
 ## Completed Courses
+* [Ultimate AWS Certified Solutions Architect Associate 2020](https://www.udemy.com/course/aws-certified-solutions-architect-associate-saa-c02/)
 
 *  [Docker and Kubernetes, the complete guide](https://www.udemy.com/course/docker-and-kubernetes-the-complete-guide/learn/)
 
