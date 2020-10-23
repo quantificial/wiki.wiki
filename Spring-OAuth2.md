@@ -2,6 +2,8 @@
 
 https://www.baeldung.com/sso-spring-security-oauth2
 
+https://vkuzel.com/configuration-of-a-nginx-reverse-proxy-in-front-of-a-spring-boot-2-1-application-protected-by-oauth-2-0
+
 Simple Spring OAuth2 Tutorial
 * setup an authorization server
 * setup the client ui
