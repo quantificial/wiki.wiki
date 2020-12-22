@@ -16,6 +16,7 @@
 **git sync fork**| git remote -v<br /> git remote add upstream url<br /> git fetch upstream; git merge upstream/master; git push origin master
 **chocolatey - windows package manager** | https://chocolatey.org/packages/ChocolateyGUI
 **cmder**|https://cmder.net , https://blog.miniasp.com/post/2015/09/27/Useful-tool-Cmder/
+**mobaxterm**|https://mobaxterm.mobatek.net/
 **JsonPlaceHolder**| fake online api for testing, https://jsonplaceholder.typicode.com/ 
 **SWAPI - The Star Wars API**| https://swapi.co/
 **CSS**|div p (select all p inside div) <br /> div > p (select all p where parent is div) <br /> div + p (select all p where previous adjacent node is div) <br /> body \*+\* (select all the nodes within body and after the first child node in the body)
