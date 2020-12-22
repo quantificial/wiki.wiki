@@ -6,6 +6,7 @@
 **jsfiddle** | https://jsfiddle.net/foosi/9p57orLy/5/
 **php cli** | https://repl.it/languages/php_cli
 **bash shell alias** | `alias p="cd /home/users/projects"`
+**python env** | virtualenv, pipenv, conda
 **netstat** | `sudo netstat -tulnp / ss -ta`
 **iptable** | `iptables -L -v -n`
 **zip** | `unzip -l archive.zip` and `zip -r archive.zip foflder-to-be-zip`
