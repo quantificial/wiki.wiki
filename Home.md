@@ -40,9 +40,6 @@
 
 ## Frontend Technology Stack
 
-|item|item|item|
-|---|---|---|
-
 * [Angular](Angular)
 * [React](React)
 * [React Native](React-Native)
