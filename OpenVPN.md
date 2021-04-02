@@ -28,6 +28,18 @@ netstat -uapn | grep openvpn
 
 if the server is behind firewall, need to open the port forward 1194
 
+
+if hit the message
+
+Starting openvpn error: “Please enter password with the systemd-tty-ask-password-agent”
+
+```
+sudo systemd-tty-ask-password-agent
+
+sudo service openvpn start
+```
+
+
 ## Resources
 
 Quick setup your own VPN server and clients
