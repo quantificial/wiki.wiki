@@ -2,6 +2,8 @@
 
 React / React Router / Redux / Redux Saga / CSS
 
+Hooks / Context API / GraphQL API
+
 Firebase / Payments - stripe
 
 Redux Saga for handling async call
