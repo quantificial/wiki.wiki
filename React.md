@@ -1,3 +1,12 @@
+# Components
+
+React / React Router / Redux / Redux Saga / CSS
+
+Firebase / Payments - stripe
+
+Redux Saga for handling async call
+
+
 # Quick Start
 
 ### create application
