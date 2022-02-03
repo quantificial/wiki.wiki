@@ -1,3 +1,9 @@
+# Fundamental 
+
+Imperative => handle all the changes actively
+
+Declarative => changes based on status updated passively
+
 # Remarks
 
 **install yarn**
