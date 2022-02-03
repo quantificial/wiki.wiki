@@ -1,5 +1,12 @@
 # Remarks
-update react-scripts
+
+**install yarn**
+
+npm install --global yarn
+
+**update react-scripts**
+
+ yarn upgrade --latest react-scripts
 
 https://stackoverflow.com/questions/48727922/how-to-upgrade-a-react-project-built-with-create-react-app-to-the-next-create-re
 
