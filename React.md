@@ -1,3 +1,9 @@
+# remarks
+update react-scripts
+
+https://stackoverflow.com/questions/48727922/how-to-upgrade-a-react-project-built-with-create-react-app-to-the-next-create-re
+
+
 # Components
 
 React / React Router / Redux / Redux Saga / CSS
