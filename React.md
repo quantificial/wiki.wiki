@@ -4,6 +4,8 @@ Imperative => handle all the changes actively
 
 Declarative => changes based on status updated passively
 
+VS Code Setup https://www.udemy.com/course/complete-react-developer-zero-to-mastery/learn/lecture/15462544#overview
+
 # Remarks
 
 **install yarn**
