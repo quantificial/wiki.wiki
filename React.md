@@ -10,6 +10,12 @@ Declarative => changes based on status updated passively
 
 VS Code Setup https://www.udemy.com/course/complete-react-developer-zero-to-mastery/learn/lecture/15462544#overview
 
+babel + webpack during build
+
+babel => convert code to native javascript understood by browser
+
+webpack => to pack all the code into chunk
+
 # Remarks
 
 **install yarn**
