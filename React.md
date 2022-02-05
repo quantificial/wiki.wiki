@@ -16,11 +16,13 @@ babel => convert code to native javascript understood by browser
 
 webpack => to pack all the code into chunk
 
+## fetch
+
 fetch => return a promise object and promise means to have a value returned, promise object takes a function with resolve and reject as parameters, new Promise((resolve,reject) => resolve("value")) or reject("failure"), 
 
 fetch syntax => fetch(url).then(...).then(...).catch(...)
 
-async await syntax => const func = async() => { const result = await fetch(url)... }
+async await syntax => const func = async() => { const responseResult = await fetch(url)... const json = await responseResult.json()... }
 
 
 
