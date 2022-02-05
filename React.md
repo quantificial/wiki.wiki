@@ -2,6 +2,8 @@
 
 Refer to demo-react-monster
 
+state management: https://github.com/pmndrs/zustand
+
 # Fundamental 
 
 Imperative => handle all the changes actively
