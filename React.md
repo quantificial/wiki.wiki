@@ -79,6 +79,7 @@ class App extends Component {
         <header className="App-header">
           {name}
           <InnerApp name={name}></InnerApp>
+// or using onClick={()=> this.setState({xxx: 'message'})}
           <button onClick={this.clickMe}>click me!</button>
         </header>
        </div>
