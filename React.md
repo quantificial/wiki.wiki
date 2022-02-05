@@ -20,7 +20,7 @@ fetch => return a promise object and promise means to have a value returned, pro
 
 fetch syntax => fetch(url).then(...).then(...).catch(...)
 
-
+async await syntax => const func = async() => { const result = await fetch(url)... }
 
 
 
