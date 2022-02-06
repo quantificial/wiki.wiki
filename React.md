@@ -26,6 +26,13 @@ fetch syntax => fetch(url).then(...).then(...).catch(...)
 
 async await syntax => const func = async() => { const responseResult = await fetch(url)... const json = await responseResult.json()... }
 
+## life cycle in class
+https://github.com/ZhangMYihua/lifecycles-lesson
+
+https://projects.wojtekmaj.pl/react-lifecycle-methods-diagram/
+
+componentDidMount / componentDidUpdate / componentWillUnmount
+
 
 
 # Remarks
