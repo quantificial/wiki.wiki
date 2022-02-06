@@ -33,7 +33,14 @@ https://projects.wojtekmaj.pl/react-lifecycle-methods-diagram/
 
 componentDidMount / componentDidUpdate / componentWillUnmount
 
+## component based
+break the ui elements into component and using sass to design the css, need to use node-sass package
 
+refer to https://github.com/quantificial/lesson-3
+
+## react router
+
+react-dom, there are big differences between v5 and v6
 
 # Remarks
 
@@ -45,7 +52,7 @@ npm install --global yarn
 
 yarn upgrade --latest react-scripts
 
-yarn add react-scripts@latest react-dom@latest react@latest node-sass@latest
+or using yarn add react-scripts@latest react-dom@latest react@latest node-sass@latest
 
 https://stackoverflow.com/questions/48727922/how-to-upgrade-a-react-project-built-with-create-react-app-to-the-next-create-re
 
