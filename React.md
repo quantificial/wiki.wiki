@@ -47,11 +47,11 @@ this.setState((prevState, props) => ({
 
 ## this issue
 
-function in class, such as function add(a,b) { return this.states.c + a + b }
+function in class, such as function add(a,b) { return this.state.c + a + b }
 
 "this" is not accessible, need to bind this in the constructor to refer to the current object, such as this.add = this.add.bind(this);
 
-or else use arrow function, such as const add = (a, b) => { return this.states.c + a + b; )
+or else use arrow function, such as const add = (a, b) => { return this.state.c + a + b; )
 
 ## life cycle in class
 https://github.com/ZhangMYihua/lifecycles-lesson
