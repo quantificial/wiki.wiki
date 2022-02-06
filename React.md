@@ -28,6 +28,23 @@ async await syntax => const func = async() => { const responseResult = await fet
 
 async await combination wait until the function process complete before move into next step
 
+## setState issue
+
+this.setState({counter: this.state.counter + 1} )
+
+console.log(this.state.counter) <== not expected, the counter is old value
+
+this.setState({counter: this.state.counter + 1}, () => {console.log(this.state.counter} ) <== correct
+
+as setState is async function, callback function is required to use to get the correct value
+
+
+using prevState and props =>
+
+this.setState((prevState, props) => ({
+    counter: prevState.counter + 1
+})); 
+
 ## this issue
 
 function in class, such as function add(a,b) { return this.states.c + a + b }
