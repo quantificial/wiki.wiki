@@ -26,6 +26,16 @@ fetch syntax => fetch(url).then(...).then(...).catch(...)
 
 async await syntax => const func = async() => { const responseResult = await fetch(url)... const json = await responseResult.json()... }
 
+async await combination wait until the function process complete before move into next step
+
+## this issue
+
+function in class, such as function add(a,b) { return this.states.c + a + b }
+
+"this" is not accessible, need to bind this in the constructor to refer to the current object, such as this.add = this.add.bind(this);
+
+or else use arrow function, such as const add = (a, b) => { return this.states.c + a + b; )
+
 ## life cycle in class
 https://github.com/ZhangMYihua/lifecycles-lesson
 
@@ -40,7 +50,7 @@ refer to https://github.com/quantificial/lesson-3
 
 ## react router
 
-react-dom, there are big differences between v5 and v6
+react-dom, there are big differences between v5 and v6, need to ensure which version needed to use in the development
 
 # Remarks
 
