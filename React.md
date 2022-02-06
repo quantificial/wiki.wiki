@@ -52,11 +52,15 @@ refer to https://github.com/quantificial/lesson-3
 
 react-dom, there are big differences between v5 and v6, need to ensure which version needed to use in the development
 
-props contains history, location and match objects which are useful for the routing
+react-dom : use switch, route, link component for the navagation.
+
+the route child's props contains history, location and match objects which are useful for the routing
 
 this.props.history.push('/url')
 
-react-dom : use switch, route, link component for the navagation.
+we won't pass the history props down to the child of child (props tunneling) and use withRouter instead.
+
+withRouter is higher order component, apply to for example, export default withRouter(childComponent) so it is able to access history props
 
 # Remarks
 
