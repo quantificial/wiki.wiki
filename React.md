@@ -56,6 +56,8 @@ props contains history, location and match objects which are useful for the rout
 
 this.props.history.push('/url')
 
+react-dom : use switch, route, link component for the navagation.
+
 # Remarks
 
 **install yarn**
