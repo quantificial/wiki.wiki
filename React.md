@@ -81,6 +81,30 @@ we won't pass the history props down to the child of child (props tunneling) and
 
 **withRouter **is higher order component,for example, export default withRouter(childComponent) so it is able to access history props
 
+## firebase integration
+
+refer to https://github.com/quantificial/lesson-11
+
+if using v9, need to use compat
+
+```js
+import firebase from 'firebase/compat/app';
+import 'firebase/compat/firestore';
+import 'firebase/compat/auth';
+
+firebase.initializeApp(config);
+export const auth = firebase.auth();
+export const firestore = firebase.firestore();
+
+const provider = new firebase.auth.GoogleAuthProvider();
+provider.setCustomParameters({ prompt: 'select_account' });
+export const signInWithGoogle = () => auth.signInWithPopup(provider);
+
+export default firebase;
+```
+
+
+
 # Remarks
 
 **install yarn**
