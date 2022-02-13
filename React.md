@@ -192,6 +192,43 @@ const mapStateToProps = state => ({
 export default connect(mapStateToProps)(Component);
 ```
 
+## sample redux project
+
+refer to https://github.com/quantificial/lesson-21
+
+integrated with redux, used reselect package
+
+need to understand createSelector function (cached the value)
+
+need to understand createStructuredSelector which auto pass the state object to the selector function
+
+```js
+const mapStateToProps = createStructuredSelector({
+  currentUser: selectCurrentUser
+});
+```
+
+or using below, where state is the objects returned from reducer
+```js
+const mapStateToProps = (state) => ({
+  currentUser: selectCurrentUser(state)
+});
+```
+
+reducer... so the return object state is state.user and state.cart in mapStateToProps function
+```js
+import { combineReducers } from 'redux';
+
+import userReducer from './user/user.reducer';
+import cartReducer from './cart/cart.reducer';
+
+export default combineReducers({
+  user: userReducer,
+  cart: cartReducer
+});
+
+```
+ 
 
 # Remarks
 
