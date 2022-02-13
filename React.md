@@ -103,6 +103,94 @@ export const signInWithGoogle = () => auth.signInWithPopup(provider);
 export default firebase;
 ```
 
+## redux integration
+
+create store
+
+```js
+import { createStore, applyMiddleware } from 'redux';
+import logger from 'redux-logger';
+
+import rootReducer from './root-reducer';
+
+const middlewares = [logger];
+
+const store = createStore(rootReducer, applyMiddleware(...middlewares));
+
+export default store;
+```
+
+pass the reducer function to the store and the reducer should be looked like...
+
+```js
+import { combineReducers } from 'redux';
+
+import userReducer from './user/user.reducer';
+
+export default combineReducers({
+  user: userReducer
+});
+
+
+const INITIAL_STATE = {
+  currentUser: null
+};
+
+const userReducer = (state = INITIAL_STATE, action) => {
+  switch (action.type) {
+    case 'SET_CURRENT_USER':
+      return {
+        ...state,
+        currentUser: action.payload
+      };
+    default:
+      return state;
+  }
+};
+
+export default userReducer;
+
+```
+
+
+need to dispatch action to trigger the state update by reducer in store
+
+###need to map action to props.
+
+```js
+const mapDispatchToProps = dispatch => ({
+  setCurrentUser: user => dispatch(setCurrentUser(user))
+});
+
+export default connect(
+  null,
+  mapDispatchToProps
+)(App);
+
+```
+
+if not mapping the action to props, it is required to call props.dispatch({type: 'ACTION'}) directly
+
+setCurrentUser Action function is just to return the dispatch object
+```js
+export const setCurrentUser = user => ({
+  type: 'SET_CURRENT_USER',
+  payload: user
+});
+
+```
+
+### map state to props
+
+where state is the state in the store, the currentUser object could be accessed by this.currentUser in the Component object
+
+```js
+const mapStateToProps = state => ({
+  currentUser: state.user.currentUser
+});
+
+export default connect(mapStateToProps)(Component);
+```
 
 
 # Remarks
