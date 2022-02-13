@@ -115,7 +115,11 @@ npm install --global yarn
 
 yarn upgrade --latest react-scripts
 
-or using yarn add react-scripts@latest react-dom@latest react@latest node-sass@latest
+or using 
+
+```
+yarn add react-scripts@latest react-dom@latest react@latest node-sass@latest firebase@latest
+```
 
 https://stackoverflow.com/questions/48727922/how-to-upgrade-a-react-project-built-with-create-react-app-to-the-next-create-re
 
