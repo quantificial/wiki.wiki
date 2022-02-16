@@ -229,6 +229,43 @@ export default combineReducers({
 
 ```
  
+## Local Storage and Redux Persist
+
+need to use redux-persist package and create the persistor object
+
+```js
+import { createStore, applyMiddleware } from 'redux';
+import { persistStore } from 'redux-persist';
+import logger from 'redux-logger';
+
+import rootReducer from './root-reducer';
+
+const middlewares = [logger];
+
+export const store = createStore(rootReducer, applyMiddleware(...middlewares));
+
+export const persistor = persistStore(store);
+
+export default { store, persistStore };
+
+```
+
+## Nested Routing
+
+need to use match object to determine the location and also pass the key to child component
+
+```js
+    <Route exact path={`${match.path}`} component={CollectionsOverview} />
+    <Route path={`${match.path}/:collectionId`} component={CollectionPage} />
+```
+
+```js
+const mapStateToProps = (state, ownProps) => ({
+  collection: selectCollection(ownProps.match.params.collectionId)(state)
+});
+```
+
+
 
 # Remarks
 
