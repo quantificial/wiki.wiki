@@ -265,6 +265,13 @@ const mapStateToProps = (state, ownProps) => ({
 });
 ```
 
+## use Stripe
+
+need to create stripe account and use some react components for the payment from npm
+
+## use heroku to deploy static react app
+
+refer to https://github.com/mars/create-react-app-buildpack
 
 
 # Remarks
