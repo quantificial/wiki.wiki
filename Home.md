@@ -42,7 +42,7 @@
 
 * [Angular](Angular)
 * [React](React)
-* [React Advance](React-Advance]
+* [React Advance](React-Advance)
 * [React Native](React-Native)
 * [RxJS](RxJS)
 * [JSF](JSF)
