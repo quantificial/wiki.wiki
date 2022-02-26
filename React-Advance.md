@@ -64,3 +64,57 @@ const CollectionsOverviewWithSpinner = WithSpinner(CollectionsOverview);
           )}
         />
 ```
+
+
+## React Sagas
+
+need to use generator in which yield keyword is used for async call and effect management in Sagas
+
+load saga function
+
+```js
+import createSagaMiddleware from 'redux-saga';
+sagaMiddleware.run(rootSaga);
+```
+
+load sub saga function
+```js
+export default function* rootSaga() {
+  yield all([call(shopSagas), call(userSagas), call(cartSagas)]);
+}
+```
+
+write sagas function, takeLatest will monitor the action fired and execute the function
+
+use put to dispatch action
+
+async call is handled in sagas function
+
+```js
+import { takeLatest, put, all, call } from 'redux-saga/effects';
+import UserActionTypes from './user.types';
+
+export function* onSignUpSuccess() {
+  yield takeLatest(UserActionTypes.SIGN_UP_SUCCESS, signInAfterSignUp);
+}
+
+export function* signInAfterSignUp({ payload: { user, additionalData } }) {
+  yield getSnapshotFromUserAuth(user, additionalData);
+}
+
+export function* getSnapshotFromUserAuth(userAuth, additionalData) {
+  try {
+    const userRef = yield call(
+      createUserProfileDocument,
+      userAuth,
+      additionalData
+    );
+    const userSnapshot = yield userRef.get();
+    yield put(signInSuccess({ id: userSnapshot.id, ...userSnapshot.data() }));
+  } catch (error) {
+    yield put(signInFailure(error));
+  }
+}
+
+```
+
