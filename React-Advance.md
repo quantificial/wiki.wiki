@@ -68,6 +68,8 @@ const CollectionsOverviewWithSpinner = WithSpinner(CollectionsOverview);
 
 ## React Sagas
 
+refer to project lesson-30
+
 need to use generator in which yield keyword is used for async call and effect management in Sagas
 
 load saga function
