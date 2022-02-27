@@ -120,3 +120,46 @@ export function* getSnapshotFromUserAuth(userAuth, additionalData) {
 
 ```
 
+## use hook and effect
+
+use hook in functional components to set state
+
+```js
+const UseStateExample = () => {
+  const [name, setName] = useState('Yihua');
+  const [address, setAddress] = useState('Amsterdam');
+
+  return (
+    <Card>
+      <h1> {name} </h1>
+      <h1> {address} </h1>
+      <button onClick={() => setName('Andrei')}>Set Name to Andrei</button>
+      <button onClick={() => setAddress('Canada')}>Set Address</button>
+    </Card>
+  );
+};
+```
+
+use effect to trigger function when component change or first time rendering
+
+```js
+const UseEffectExample = () => {
+  const [user, setUser] = useState(null);
+  const [searchQuery, setSearchQuery] = useState('Bret');
+
+  useEffect(() => {
+    const fetchFunc = async () => {
+      const response = await fetch(
+        `https://jsonplaceholder.typicode.com/users?username=${searchQuery}`
+      );
+      const resJson = await response.json();
+      setUser(resJson[0]);
+    };
+
+    fetchFunc();
+  }, [searchQuery]);
+
+// [searchQuery] array is used to trigger the effect function when the searchQuery state change, empty array [] means to trigger one time at the beginning of rendering
+
+
+```
