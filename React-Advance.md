@@ -208,3 +208,129 @@ export const UseLayoutEffectExample = () => {
 
 ```
 
+## Context API
+
+Provider and Consumer
+
+central store of states and adata
+
+create context
+
+```js
+import { createContext } from 'react';
+
+import SHOP_DATA from './shop.data';
+
+const CollectionsContext = createContext(SHOP_DATA);
+
+export default CollectionsContext;
+
+```
+
+use context to get data from context
+
+```js
+import React, { useContext } from 'react';
+
+import CollectionPreview from '../collection-preview/collection-preview.component';
+import CollectionsContext from '../../contexts/collections/collections.context';
+
+import './collections-overview.styles.scss';
+
+const CollectionsOverview = () => {
+  const collectionsMap = useContext(CollectionsContext);
+  const collections = Object.keys(collectionsMap).map(
+    key => collectionsMap[key]
+  );
+
+  return (
+    <div className='collections-overview'>
+      {collections.map(({ id, ...otherCollectionProps }) => (
+        <CollectionPreview key={id} {...otherCollectionProps} />
+      ))}
+    </div>
+  );
+};
+
+export default CollectionsOverview;
+
+```
+
+provider and such that Header Component could be able to get the currentUser value through Context
+
+```
+import CurrentUserContext from './contexts/current-user/current-user.context';
+
+
+  render() {
+    return (
+      <div>
+        <CurrentUserContext.Provider value={this.state.currentUser}>
+          <Header />
+        </CurrentUserContext.Provider>
+
+```
+
+
+Provider Pattern, so the child component could be able to get the context value and use the function
+
+```js
+import React, { createContext, useState, useEffect } from 'react';
+
+import {
+  addItemToCart,
+  removeItemFromCart,
+  filterItemFromCart,
+  getCartItemsCount,
+  getCartTotal
+} from './cart.utils';
+
+export const CartContext = createContext({
+  hidden: true,
+  toggleHidden: () => {},
+  cartItems: [],
+  addItem: () => {},
+  removeItem: () => {},
+  clearItemFromCart: () => {},
+  cartItemsCount: 0,
+  cartTotal: 0
+});
+
+const CartProvider = ({ children }) => {
+  const [hidden, setHidden] = useState(true);
+  const [cartItems, setCartItems] = useState([]);
+  const [cartItemsCount, setCartItemsCount] = useState(0);
+  const [cartTotal, setCartTotal] = useState(0);
+
+  const addItem = item => setCartItems(addItemToCart(cartItems, item));
+  const removeItem = item => setCartItems(removeItemFromCart(cartItems, item));
+  const toggleHidden = () => setHidden(!hidden);
+  const clearItemFromCart = item =>
+    setCartItems(filterItemFromCart(cartItems, item));
+
+  useEffect(() => {
+    setCartItemsCount(getCartItemsCount(cartItems));
+    setCartTotal(getCartTotal(cartItems));
+  }, [cartItems]);
+
+  return (
+    <CartContext.Provider
+      value={{
+        hidden,
+        toggleHidden,
+        cartItems,
+        addItem,
+        removeItem,
+        clearItemFromCart,
+        cartItemsCount,
+        cartTotal
+      }}
+    >
+      {children}
+    </CartContext.Provider>
+  );
+};
+
+export default CartProvider;
+
+```
