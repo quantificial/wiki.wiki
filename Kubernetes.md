@@ -1,4 +1,8 @@
 ## Quick Start
+Install microk8s by using snap
+
+https://microk8s.io/
+
 你的第一次轻量级K8S体验 —— 记一次Rancher 2.2 + K3S集成部署过程
 
 https://blog.ilemonrain.com/docker/rancher-with-k3s.html
