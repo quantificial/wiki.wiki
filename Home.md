@@ -40,6 +40,8 @@
  
 * [微服务架构实战160讲](https://time.geekbang.org/course/detail/100007001-73953)
 
+* [Spring Boot 与 Kubernetes 云原生微服务实践](https://time.geekbang.org/course/detail/100031401-131497)
+
 * [从0开始学架构](https://time.geekbang.org/column/article/215790)
 
 * [Deep Learning A-Z: Hands-On Artificial Neural Networks](https://www.udemy.com/course/deeplearning/)
