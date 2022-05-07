@@ -747,3 +747,8 @@ https://cloud.tencent.com/developer/article/1367191
 Kubernetes的三种外部访问方式：NodePort、LoadBalancer和Ingress
 
 https://www.cnblogs.com/blogabc/p/10037301.html
+
+mutiple containers in a pod
+
+https://linchpiner.github.io/k8s-multi-container-pods.html
+
