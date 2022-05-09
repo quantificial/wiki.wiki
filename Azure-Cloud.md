@@ -1,5 +1,3 @@
-## Azure Cloud
-
 ### Pipeline
 
 Stages > Jobs > Steps > Tasks
