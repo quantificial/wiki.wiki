@@ -1,4 +1,6 @@
-### Pipeline
+## Pipeline
+
+### The execution steps
 
 Stages > Jobs > Steps > Tasks
 
@@ -58,7 +60,47 @@ stages:
     - bash: echo $(MyName)
 ```
 
-### APIM
+### Pipeline Approval
+
+Define in the environment and add the approver, for example, in the qa environment, add the approver and need to be approved before going into the stage of DevDeploy
+
+https://docs.microsoft.com/en-us/azure/devops/pipelines/process/approvals?view=azure-devops&tabs=check-pass
+
+```yaml
+trigger:
+- master
+
+pool:
+  vmImage: 'ubuntu-latest'
+
+stages:
+- stage: Build
+  jobs:
+  - job: BuildJob
+    steps:
+    - bash: echo "Do the build"
+- stage: DevDeploy
+  jobs:
+  - deployment: DevDeployJob
+    environment: Dev
+    strategy:
+      runOnce:
+        deploy:
+          steps:
+          - script: echo deploy to Dev
+- stage: QADeploy
+  jobs:
+  - deployment: QADeployJob
+    environment: QA
+    strategy:
+      runOnce:
+        deploy:
+          steps:
+          - script: echo deploy to QA
+
+```
+
+## APIM
 In APIM, to define Product and APIs
 
 one for external
