@@ -100,6 +100,38 @@ stages:
 
 ```
 
+### Deploy to Docker Hub Registry
+
+need to define the service connection in Azure Pipeline Project for connecting to the docker hub
+
+```
+trigger:
+- master
+
+resources:
+- repo: self
+
+variables:
+  tag: '$(Build.BuildId)'
+
+stages:
+- stage: Build
+  displayName: Build image
+  jobs:  
+  - job: Build
+    displayName: Build
+    pool:
+      vmImage: 'ubuntu-latest'
+    steps:
+    - task: Docker@2
+      inputs:
+        containerRegistry: 'Docker-Hub'
+        repository: 'foosi/demo-react-app'
+        command: 'buildAndPush'
+        Dockerfile: '**/Dockerfile'
+        tags: '$(tag)'
+```
+
 ## APIM
 In APIM, to define Product and APIs
 
