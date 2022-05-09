@@ -58,6 +58,12 @@ docker run --memory 512MB --name nginx3 -d nginx
 
 ### Restrict CPU
 
+setting cpu-quota to 25000 limits a container to 25% of CPU resource
+
+combine with cpu-period, such as cpu-period = 100ms and cpu=quota = 200ms ~ at most use 2 cpu
+
+1000000 (1 second) cpu-quota = 200000 => within 1 second, to use 0.2 cpu
+
 ```
 docker run --cpu-period=1000000 --cpu-quota=500000 --name cputest2 -it cento
 ```
