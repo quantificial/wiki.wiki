@@ -486,6 +486,61 @@ import { store } from './store/redux/store';
 </Provider>
 ```
 
+### use Context API
+
+create the provider and create the states and functions
+
+```js
+import { createContext, useState } from 'react';
+
+export const FavoritesContext = createContext({
+  ids: [],
+  addFavorite: (id) => {},
+  removeFavorite: (id) => {},
+});
+
+function FavoritesContextProvider({ children }) {
+  const [favoriteMealIds, setFavoriteMealIds] = useState([]);
+
+  function addFavorite(id) {
+    setFavoriteMealIds((currentFavIds) => [...currentFavIds, id]);
+  }
+
+  function removeFavorite(id) {
+    setFavoriteMealIds((currentFavIds) =>
+      currentFavIds.filter((mealId) => mealId !== id)
+    );
+  }
+
+  const value = {
+    ids: favoriteMealIds,
+    addFavorite: addFavorite,
+    removeFavorite: removeFavorite,
+  };
+
+  return (
+    <FavoritesContext.Provider value={value}>
+      {children}
+    </FavoritesContext.Provider>
+  );
+}
+
+export default FavoritesContextProvider;
+```
+
+use the context
+
+```js
+import { FavoritesContext } from '../store/context/favorites-context';
+
+const favoriteMealsCtx = useContext(FavoritesContext);
+const mealIsFavorite = favoriteMealsCtx.ids.includes(mealId);
+favoriteMealsCtx.removeFavorite(mealId);
+favoriteMealsCtx.addFavorite(mealId);
+
+```
+
+
 ## Resources
 ### React Tutorial
 
