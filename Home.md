@@ -22,6 +22,8 @@
 **CSS**|div p (select all p inside div) <br /> div > p (select all p where parent is div) <br /> div + p (select all p where previous adjacent node is div) <br /> body \*+\* (select all the nodes within body and after the first child node in the body)
 
 ## Completed Courses
+* [React Native - The Practical Guide 2022](https://www.udemy.com/course/react-native-the-practical-guide/)
+
 * [Learn DevOps: Docker, Kubernetes, Terraform and Azure DevOps](https://www.udemy.com/course/devops-with-docker-kubernetes-and-azure-devops/)
 
 * [Blockchain A-Z™: Learn How To Build Your First Blockchain](https://www.udemy.com/course/build-your-blockchain-az/)
