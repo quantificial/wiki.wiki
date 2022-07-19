@@ -2,3 +2,6 @@
 * thymeleaf
 * JMX (jconsole)
 * ZeroMQ
+* microk8s
+* multipass
+* 
