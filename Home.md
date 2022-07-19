@@ -21,6 +21,10 @@
 **SWAPI - The Star Wars API**| https://swapi.co/
 **CSS**|div p (select all p inside div) <br /> div > p (select all p where parent is div) <br /> div + p (select all p where previous adjacent node is div) <br /> body \*+\* (select all the nodes within body and after the first child node in the body)
 
+## Obtained Certification
+
+* [Microsoft Certified: Azure Fundamentals](https://docs.microsoft.com/en-us/certifications/azure-fundamentals/)
+
 ## Completed Courses
 * [React Native - The Practical Guide 2022](https://www.udemy.com/course/react-native-the-practical-guide/)
 
