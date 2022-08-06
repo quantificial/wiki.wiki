@@ -26,6 +26,8 @@
 
 * [Microsoft Certified: Azure Fundamentals](https://docs.microsoft.com/en-us/certifications/azure-fundamentals/)
 
+* [Microsoft Certified: Azure Administrator Associate](https://docs.microsoft.com/en-us/certifications/azure-administrator/)
+
 ## Completed Courses
 * [React Native - The Practical Guide 2022](https://www.udemy.com/course/react-native-the-practical-guide/)
 
