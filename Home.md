@@ -29,6 +29,8 @@
 * [Microsoft Certified: Azure Administrator Associate](https://docs.microsoft.com/en-us/certifications/azure-administrator/)
 
 ## Completed Courses
+* [Event-Driven Microservices: Spring Boot, Kafka and Elastic](https://www.udemy.com/course/event-driven-microservices-spring-boot-kafka-and-elasticsearch/)
+
 * [React Native - The Practical Guide 2022](https://www.udemy.com/course/react-native-the-practical-guide/)
 
 * [Learn DevOps: Docker, Kubernetes, Terraform and Azure DevOps](https://www.udemy.com/course/devops-with-docker-kubernetes-and-azure-devops/)
