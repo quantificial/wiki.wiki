@@ -4,4 +4,4 @@
 * ZeroMQ
 * microk8s
 * multipass
-* 
+* pwsh (powershell)
