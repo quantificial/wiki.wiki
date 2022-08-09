@@ -20,7 +20,8 @@
 **JsonPlaceHolder**| fake online api for testing, https://jsonplaceholder.typicode.com/ 
 **SWAPI - The Star Wars API**| https://swapi.co/
 **CSS**|div p (select all p inside div) <br /> div > p (select all p where parent is div) <br /> div + p (select all p where previous adjacent node is div) <br /> body \*+\* (select all the nodes within body and after the first child node in the body)
-**Powershell**| Get-Service \| findstr Stopped <br/> Get-Command <br/> Get-ChildItem|
+**Powershell**| sudo snap install powershell --classic <br/> sudo apt install dotnet-sdk-5.0 <br/>Get-Service \| findstr Stopped <br/> Get-Command <br/> Get-ChildItem |
+**Microk8s**| snap install microk8s --classic --channel=1.24/stable |
 
 ## Obtained Certification
 
