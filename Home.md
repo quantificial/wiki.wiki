@@ -31,6 +31,8 @@
 
 ## Completed Courses
 
+* [Azure Databricks & Spark Core For Data Engineers](https://www.udemy.com/course/azure-databricks-spark-core-for-data-engineers/)
+
 * [Microservices: Clean Architecture](https://www.udemy.com/course/microservices-clean-architecture-ddd-saga-outbox-kafka-kubernetes/)
 
 * [Event-Driven Microservices: Spring Boot, Kafka and Elastic](https://www.udemy.com/course/event-driven-microservices-spring-boot-kafka-and-elasticsearch/)
