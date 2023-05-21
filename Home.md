@@ -9,6 +9,7 @@
 **python env** | virtualenv, pipenv, conda
 **netstat** | `sudo netstat -tulnp / ss -ta`
 **iptable** | `iptables -L -v -n`
+**check stroage** | `du -h . \| sort -n -r \| head -n 10`
 **zip** | `unzip -l archive.zip` and `zip -r archive.zip foflder-to-be-zip`
 **check memory for all processes** | display %MEM in first column, PID in second and Command in third `ps -eo pmem,pid,cmd \| sort -k 1 -nr `
 **hosts table** |  C:\WINDOWS\system32\drivers\etc\hosts
